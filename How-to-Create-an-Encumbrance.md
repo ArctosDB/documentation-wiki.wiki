@@ -10,8 +10,8 @@ Encumbrances restrict certain aspects of specimen/lot records from the public vi
 * Select an **Expiration Date** that will void the encumbrance. If the termination of an encumbrance is premised on an unpredictable date or an uncertain event (e.g., discretion of curator, death of Encumberer or Collector, expiration or retraction of encumbering legislation, eradication of critical habitat where specimen/lot(s) collected), the event description should be entered under Expiration Event.
 **NOTE:** Encumbrances MUST have either an Expiration Date or an Expiration Event, but CANNOT have both.
 * Describe the **Expiration Event**. This is a conditional event that voids the Encumbrance when a discrete Expiration Date is unpredictable (e.g., "when data are published," "expires per curatorial release").
-* **Name** the Encumbrance. This name should be as general as possible with the aim of avoiding separate encumbrances when the encumbrancer and/or the encumbering action are the same.
-* Select an **Encumbrance Action** from the drop-down menu to initiate the restriction of specimen/lot data from the public view in Arctos. 
+* **Name** the Encumbrance (required). This name should be as general as possible with the aim of avoiding separate encumbrances when the encumbrancer and/or the encumbering action are the same.
+* Select an **Encumbrance Action** from the drop-down menu to initiate the restriction of specimen/lot data from the public view in Arctos (required). 
 **NOTE: **A locality encumbrance (i.e. "Mask Coordinates") will mask data below the County level only. If a higher degree of discretion is necessary, an encumbrance must be created for the entire record.
 * Describe any **Remarks** regarding the Encumbrance amd/or specimen/lots to be encumbered.
 * Click “Create New Encumbrance.”
