@@ -7,7 +7,7 @@
 
 * [How to Create Agents](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents)
 
-* How to Create Address
+* How to Create an Agent Address
 
 **Attributes**
 
@@ -36,8 +36,6 @@
 **Containers /Object Tracking**
 
 * [How to Asssign a Barcode to an Individual Specimen](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Assign-a-Barcode-to-an-Individual-Specimen)
-
-* How to Manually Barcode a Single Part (duplicated with the above?)
 
 * [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
