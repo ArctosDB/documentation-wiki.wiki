@@ -35,7 +35,7 @@
 
 **Containers /Object Tracking**
 
-* How to Assign a Barcodes to Individual Specimens
+* [How to Asssign a Barcode to an Individual Specimen](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Assign-a-Barcode-to-an-Individual-Specimen)
 
 * How to Manually Barcode a Single Part (duplicated with the above?)
 
