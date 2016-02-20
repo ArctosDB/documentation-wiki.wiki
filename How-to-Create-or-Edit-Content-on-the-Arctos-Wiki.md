@@ -1,6 +1,6 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
-#Add Content to the Arctos Wiki
+#Add Content to the Arctos "How-to Guides" Wiki
 
 ## I. Edit or Create Text:
 1. Login to GitHub. 
@@ -8,7 +8,7 @@
 * Go to Edit. 
 * Please add the Arctos header to all new Wiki Pages. 
 * Using text box, create or edit as needed. You will need to use icon edit tools and headers (h1,h2 etc) at top of text box, and html editing tools. Click on the help (question mark) icon to get some suggestions for doing headers, lists etc.
-* Formatting: Start all titles with "How to .." to distinguish tutorials from other Arctos documentation. Add link to "Guides" page (alphabeticall) and to sidebar: both places.
+* Formatting: Start all titles with "How to .." to distinguish tutorials from other Arctos documentation. Keep titles short and avoid punctuation or special characters because the page title is used to format the URL. Add a link to the new page from the "[Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides)" page (alphabetically). The linked page will automatically show up in the sidebar.
 *Save.
 
 ## II. Add Images:
