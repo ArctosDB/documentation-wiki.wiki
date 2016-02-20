@@ -156,7 +156,7 @@
 
 **Specimen Search**
 
-* How to Search for Specimens
+* [How to Search for Specimens](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Search-for-Specimens)
 
 * Refine Widget
 
