@@ -102,6 +102,8 @@
 
 * [How to Merge Duplicate Localities](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Merge-Duplicate-Localities)
 
+* [How to Reassign Specimens to Another Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Reassign-Specimens-to-Another-Locality)
+
 * Verbatim Locality
 
 **Loans /Transactions**
