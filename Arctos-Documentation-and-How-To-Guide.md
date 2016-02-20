@@ -100,6 +100,8 @@
     
 * How to Edit a Specific Locality
 
+* [How to Merge Duplicate Localities](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Merge-Duplicate-Localities)
+
 * Verbatim Locality
 
 **Loans /Transactions**
