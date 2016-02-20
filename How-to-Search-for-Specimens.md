@@ -1,0 +1,38 @@
+### **1. Searching for Specimens**
+
+The key to getting the most out of Arctos is learning to search effectively. More often than not, a task will specify a specimen by MVZ number, or a group of specimens by their Accession. In these cases, your search will consist of only one step. Occasionally, however, you will be asked to find a list of specimens without using these numbers. Fortunately, Arctos’ powerful search feature will help you get there.
+* The homepage of Arctos is also its search feature. That is your signal that you will be seeing this page a lot, so you will very quickly grow familiar with it.
+ * At the most basic level, Arctos has nine categories of search criteria that are analogous to the basic search feature of other sites. You can enter one criterion to execute a broad search, or you could enter multiple criteria to perform a more specific one.
+ * Although you are provided with these nine different options, you will find that you will use some fields more often than others. There are also some fields you may never have to use at all.
+
+* Note that in the grey header of each section, there’s is a button to “Show More Options”. Clicking on it will expand the section and display more fields to help you narrow down your search. Although each section has this feature, only the most relevant sections to locality edits will be discussed in this section.
+ * Identifiers
+  * The list of options supplied in the field “Collection” allows you to limit your search to only one vertebrate taxon. Ignoring this field will return multiple results, each sharing the same MVZ number, but from different taxa.
+  * The “Catalog Number” is about as specific as you can get since each Catalog Number is tied directly to one specimen within each collection. If this number is supplied in a task, you will not have to do any additional searching.
+  * “Accession” is another numerical field that may be given by a curator. Instead of being tied to one specimen, an Accession is a group that contains multiple specimens, including those from different collections.
+ * Locality
+  * Although this section provides so many fields, take heart in the fact that you will not have to fill them all out. The fields you will likely use most often is “Any Geographic Element”, which performs a broad search incorporating the other fields in this section. If for any reason, you need to be more specific, you can search in the appropriate category.
+  * Occasionally, you may be asked to survey some of the entries on Arctos to figure out how many records have been georeferenced or how precise the georeferences are. For these tasks, there are two relevant fields near the bottom of the section. The drop-down menu for “Georeferenced?” has just two options: “Is Georeferenced” and “Not Georeferenced”. To evaluate how precise existing georeferences are, you can use the fields for “Coordinate Precision”.
+
+### **2. Customizing Results of a Search**
+
+The default Specimens Result page provides a pretty comprehensive overview of each specimen and its relevant locality information. The most important fields you will pay the most attention to are GUID, Identification, Specific Locality, Dec. Lat., Dec. Long., and Max Error. Even though these are already present on the page, different tasks may require you to modify your results out of convenience or necessity.
+* The modification to your results that you will probably perform most frequently is reordering the specimens to group similar entries together. By default, these specimens are initially sorted by GUID. There is usually some rhyme or reason to how they are assigned, but it may still make more sense to sort them in another order.
+ * On top of the specimen results and on the left side of the screen, you will find a drop-down menu under the header “Order by…” listing different fields used to identify the specimen. Simply select the criterion by which to organize your results.
+ * Eagle-eyed readers may have noticed the neighboring drop-down menu “...then order by”. It has the same list of options as the first field. As its header suggests, it is a secondary criterion to order the specimens.
+ * In the example above, the specimens from the same locality will be grouped together, and within each locality grouping, they will then be arranged according to their date of collection. You can change whether these specimens are arranged in increasing order or decreasing order by clicking on the respective arrows to the right.
+* For most tasks, the GUID, Identification, Specific Locality, and Date will be all that you need to identify specimens in need of correction. Some odd tasks may require you to add another field. This can be done by clicking on the “Add/Remove Data Fields” button in the middle of the screen above the specimen results.
+ * This brings up a window with a huge list of options. As you may have guessed, you will mainly be working with the Locality section. The other fields are worth looking at, however, whether out of utility or curiosity. The Random section has an option for “collectors” which you may find useful on occasion. Lastly, the Attribute section is interesting, even if not directly applicable for the tasks we are concerned with. It contains a variety of biological information about the specimen including size, wingspan, parasite information, and reproductive status.
+ * Once you have selected the additional options, you can click “Close and Refresh” in the top right corner to refresh the page and add the new data fields to your specimen results. 
+ * You can return to this window later on to remove any unnecessary fields in order to keep your results from becoming too cluttered.
+* One other way to customize your results is to remove specimens from your search that do not require attention or edits. In order to do this, return to the “Add/Remove Data Fields” window and look for the “Row-Removal Option” in the top left corner. Set this option to “Yes” then click “Close and Refresh” in the top right corner. Doing so will add a new column on the left side of your specimen results.
+ * All that is left to do is check the boxes for the specimens you want to remove. Once you have made your selection, click the glaring red “Remove Checked Rows” button above the specimen results to refresh the page.
+
+### **3. Saving Searches**
+
+Occasionally, you will be assigned a task that you may not be able to complete in one session. If the search parameters are simple, it would be easy to execute the search the next time and resume working. If you have modified the results or wish to share your search with someone, it would be helpful to save your search.
+* On the search results page, the “Save Search” button can be found in the center of the screen above the list of specimens.
+ * Clicking on the button will bring up a little dialog window. All you are required to do is name your search. Make sure it is informative so that you can easily recall what the point of the search was. It might also be helpful to include the date. Click “OK” when you have named your search.
+ * Clicking “OK” does not seem to do anything immediately. It closes the dialog and returns you to the specimen results so that you can make the edits that you originally intended. In order to access your saved search, locate the “Saved Searches” button in the drop-down menu “My Stuff” at the top of the page. This button will bring you to a page where you can access or manage all of the searches you have saved.
+  * Clicking on the red X’s in the column on the left will delete the saved search.
+  * Clicking “Mail” on the right hand column will allow you to send the link to an email address.
