@@ -68,7 +68,7 @@
     
 * [How to Edit Coordinates and Max Error for a Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Coordinates-and-Max-Error-of-a-Locality)
     
-* How Edit Coordinates and Max Error for One Specimen
+* [How to Edit Coordinates for One Specimen](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Coordinates-for-One-Specimen)
     
 * How to Use GEOLocate
 
