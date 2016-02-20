@@ -1,1 +1,1 @@
-Welcome to the documentation wiki! This include Arctos Documentation and How-To Guides.
+Welcome to the documentation wiki! This Wiki includes all the [Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation/wiki/Arctos-Documentation-and-How-To-Guide)
