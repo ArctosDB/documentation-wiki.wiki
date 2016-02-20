@@ -30,7 +30,7 @@ In order to link records to a newly created or existing Encumbrance, perform a S
 
 **Review Encumbrance**
 
-From the Encumbrance search results page, there are several management actions.
+Use the Encumbrance Search Results page to access several management tools to modify or review an Encumbrance:
 
 * Add items to an Encumbrance
 * Remove listed items from an Encumbrance
