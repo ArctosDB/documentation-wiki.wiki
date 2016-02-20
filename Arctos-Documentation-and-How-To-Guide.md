@@ -5,7 +5,7 @@
 
 **Agent**
 
-* How to Create Agents
+* [How to Create Agents](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents)
 
 * How to Create Address
 
