@@ -19,7 +19,7 @@
 
 * [How to Bulkload Specimen Data Parts](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
 
-* [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
+* [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
 * Relationships
 
@@ -38,6 +38,8 @@
 * [How to Asssign a Barcode to an Individual Specimen](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Assign-a-Barcode-to-an-Individual-Specimen)
 
 * How to Manually Barcode a Single Part (duplicated with the above?)
+
+* [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
 * How to Assign Specimens to Positions Within a Container
 
