@@ -1,11 +1,12 @@
-'''Navigation:'''
-:'''Manage Data Menu → Agent Menu → "Agents"''' 
-----
+****Navigation:****
+****Manage Data Menu → Agent Menu → "Agents"****
+
 
 Agents are people (individuals or groups) and organizations. To create a new agent profile, first confirm that the profile does not already exist in Arctos using the Agent Search function.
 
-*At the bottom of the "Search for an agent" screen click on "Create Person" button for individuals or the "Create Agent" button for groups, organizations, or other agent types. 
-*Populate the fields which appear with the appropriate information and click on the "Add Person" button. 
+* * *After you have confirmed that an agent profile does not exist in Arctos, click the "Create Person" button (for individuals) or the "Create Agent" button (for groups, organizations, or other agent types) at the bottom of the "Search for an agent" screen.
+* * *Populate the fields which appear with the appropriate information and click on the "Add Person" button. 
+****Note: Preferred Name**** should be formatted as First Middle Last and free of abbreviations when possible. If abbreviations are necessary, use periods and spacing between initials (e.g., J. J. Smith vs. J.J. Smith). Other versions of a name (e.g., maiden name, nick name, initials + last name) can be added to the profile, but should not be an agent's Preferred Name.
 **Omit prefixes such as Dr., Mrs., ''etc.'' unless they are needed to differentiate between two people with exactly the same name.
 **Fill out first, middle, and last name fields to the fullest extent possible. 
 **If known, diacritic (accent) marks should be used in capturing all data and should not be left out intentionally. If a name contains accents, also record the name "stripped" of all diacritic marks in the '''Other Name''' field using the "aka" value. This will make both versions of the name searchable to internal users.
@@ -21,6 +22,3 @@ Agents are people (individuals or groups) and organizations. To create a new age
 :NOTE: The related agent must already have a profile in MCZbase in order to enter his/her name in this field. 
 *Enter street and electronic addresses in appropriate fields. This contact information should be current and must include the proper shipping information if the Agent is to be indicated in a Loan.
 *Save all updates. 
-
-
-TIP: To make life easier when entering a new Agent from the Data Entry screen, scroll over the ''Manage Data'' drop-down menu, go to "Agents Menu" and right click on "Agents" from the options list. Select "Open link in New Tab." This will open a new tab where the Agent profile can be entered directly without disturbing any data already entered to the Data Entry screen.
