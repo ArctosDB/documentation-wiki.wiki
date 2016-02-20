@@ -43,6 +43,8 @@
 
 * How to Assign Specimens to Positions Within a Container
 
+* [How to Install Tissue Cryovials into a Freezer Box](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)
+
 * [How to Create and Edit Containers](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-and-Edit-Containers)
 
 **Data Entry**
