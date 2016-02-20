@@ -43,7 +43,7 @@
 
 * How to Assign Specimens to Positions Within a Container
 
-* How to Make and Edit Containers
+* [How to Create and Edit Containers](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-and-Edit-Containers)
 
 **Data Entry**
 
