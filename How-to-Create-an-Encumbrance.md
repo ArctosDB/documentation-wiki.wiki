@@ -19,7 +19,9 @@ _NOTE:_ A locality encumbrance (i.e. "Mask Coordinates") will mask data below th
 
 **Attach Specimen Record(s) to an Encumbrance**
 In order to link records to a newly created or existing Encumbrance, perform a Specimen Search for the record(s).
-     _TIP:_ If multiple records are to be Encumbered, enter catalog number ranges into the search field so that these records can be encumbered at the same time rather than individually.
+
+_TIP:_ If multiple records are to be Encumbered, enter catalog number ranges into the search field so that these records can be encumbered at the same time rather than individually.
+
 * Enter appropriate specimen/lot search parameters or catalog number(s) on the Specimen Search screen to retrieve desired specimen/lot record(s).
 *On the Specimen Results screen check that all retrieved records are correct, then select "Encumbrances" from the ''Manage...'' drop-down menu at the top of the results list and select “Go.” 
 * “Cataloged Items Being Encumbered” will appear at bottom of screen, showing the retrieved records to be attached to an Encumbrance.
