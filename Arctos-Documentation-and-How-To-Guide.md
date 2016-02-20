@@ -54,6 +54,7 @@
 * How to Enter Data for a Single Record
 
 **Delete/Encumber Records**
+* [How to Create an Encumbrance] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Encumbrance)
 
 **Documentation**
 
