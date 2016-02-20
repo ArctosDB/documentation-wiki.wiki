@@ -10,9 +10,9 @@ Select "person," "group," "organization," or "other agent"
 
 **Preferred Name**
 Preferred Name is the agent's display name and should be as complete as possible, formatted as "First Middle Last" 
-*It should be free of abbreviations when possible. If abbreviations are necessary, use periods and spacing between initials (e.g., J. J. Smith vs. J.J. Smith)
-*Other versions of a name (e.g., maiden name, nick name, initials + last name) can be added to the profile as nonpreferred names.
-*Omit prefixes and suffixes such as Dr., Mrs., Ph.D.
+* It should be free of abbreviations when possible. If abbreviations are necessary, use periods and spacing between initials (e.g., J. J. Smith vs. J.J. Smith)
+* Other versions of a name (e.g., maiden name, nick name, initials + last name) can be added to the profile as nonpreferred names.
+* Omit prefixes and suffixes such as Dr., Mrs., Ph.D.
 * Populate **First Name, Middle Name,** and **Last Name** fields to the extent possible (or click "overwrite" to auto-populate Preferred Name into these fields), then click on the "Create Agent" button. 
 
 
