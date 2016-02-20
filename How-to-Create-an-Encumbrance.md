@@ -5,7 +5,7 @@ Encumbrances restrict certain aspects of specimen/lot records from the public vi
 
 **Create an Encumbrance**
 * From the Encumbrances screen, click on the “Create an Encumbrance” hyperlink at the top of the page.
-* Enter the person or organization requesting an Encumbrance into the **Encumbering Agent**field (required).
+* Enter the person or organization requesting an Encumbrance into the **Encumbering Agent** field (required).
 * Select the current date or the day the Encumbrance was created as the **Made Date** (required).
 * Select an **Expiration Date** that will terminate the encumbrance. If the termination of an encumbrance is premised on an unpredictable date or an uncertain event (e.g., discretion of curator, death of Encumberer or Collector, expiration or retraction of encumbering legislation, eradication of critical habitat where specimen/lot(s) collected), the event description should be entered under Expiration Event.
 **NOTE:** Encumbrances MUST have either an Expiration Date or an Expiration Event, but CANNOT have both.
