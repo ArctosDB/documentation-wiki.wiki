@@ -1,27 +1,33 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
-#Create New Content on the Arctos Wiki
+## I. Create New Text:
+* Login to GitHub. You Need to have Owner privileges; file an issue on GitHub to gain access. 
+* Go to the [documentation-wiki repository](https://github.com/ArctosDB/documentation-wiki/wiki).
+* Click "Create Page" in upper right.
+* Give the page a title. All "How-to Guide" titles should start with "How to .." to distinguish tutorials from other Arctos documentation. Keep titles short and avoid punctuation or special characters because the page title is used to format the URL.
+* Using the text box, create your new content. Use the icon edit tools and headers (h1,h2 etc) at the top of the text box. Edit mode should be "Markdown" (see [Markdown definition](https://en.wikipedia.org/wiki/Markdown) and [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). Click on the help (question mark) icon to get some suggestions for doing headers, lists etc.
+* Add the Arctos header to all new Wiki Pages by entering this code at the top of the text page (before your content):
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+* Save the page!
+* Add a link to the new page from the "[Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides)" page (alphabetically). The linked page will automatically show up in the sidebar.
 
-## I. Edit or Create Text:
-1. Login to GitHub. 
-* Need to have Owner privileges; file an issue on GitHub to gain access. 
-* Go to Edit. 
-* Please add the Arctos header to all new Wiki Pages. 
-* Using text box, create or edit as needed. You will need to use icon edit tools and headers (h1,h2 etc) at top of text box, and html editing tools. Click on the help (question mark) icon to get some suggestions for doing headers, lists etc.
-* Formatting: Start all titles with "How to .." to distinguish tutorials from other Arctos documentation. Keep titles short and avoid punctuation or special characters because the page title is used to format the URL. Add a link to the new page from the "[Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides)" page (alphabetically). The linked page will automatically show up in the sidebar.
-*Save.
+## II. Edit Existing Content:
+* Login to GitHub. You Need to have Owner privileges; file an issue on GitHub to gain access.
+* Go to the [documentation-wiki repository](https://github.com/ArctosDB/documentation-wiki/wiki).
+* Find the page you want to edit.
+* Click on "Edit" in the upper right.
+* Make your changes on the page. DO NOT EDIT a title because that will change the URL and thus affect linked pages.
+* Save the page!
 
-## II. Add Images:
-First, give the image a URL: 
-Go back out to GitHub Home and go to Code: find folder named Tutorial_images. Open folder. Click upload files.
-Drag and drop. Click on desired image, copy URL.
+## III. Add Images:
+* Give the image a URL: Go back out to GitHub Home and go to Code, find the folder named Tutorial_images, open the folder, and click "upload files".
+* Drag and drop the image.
+* Click on the desired image and copy the URL.
+* Go to the page where you want to add the image (see above), and click on the image icon above the text box. Insert the URL. Only the URL (not the image) will show up in the text box.
+* Hit the preview button.
+* Save the page! Note: if you start an entry, and need to add an image, make sure you save your text entry before you leave to go copy the URL.
 
-Back to Text box: 
-Click on image icon above text box. Insert URL. URL but not image will show up in text box;  hit preview button.
-Note: if you start an entry, and need to add an image, make sure you save your text entry before you leave to go copy the URL.
-
-## III. Add Videos:
-
-Create a YouTube Video using Arctos login: arctos.database@gmail.com. 
-Email database administrator for password.
-Add link to Wiki.
+## IV. Add Videos:
+* Create a YouTube Video using the Arctos login: arctos.database@gmail.com. 
+* Email the database administrator for the password.
+* Add the link to the page.
