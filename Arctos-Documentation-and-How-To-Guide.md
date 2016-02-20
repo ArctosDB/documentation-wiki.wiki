@@ -93,9 +93,7 @@
     
 * Higher Geography
 
-* **Specific Locality**
-
-* How to Create a New Specific Locality
+* [How to Create a New Specific Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Specific-Locality)
     
 * How to Edit a Specific Locality
 
