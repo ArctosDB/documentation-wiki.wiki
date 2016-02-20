@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+
 **Accessions (Transactions)**
 * [How to Make an Accession](https://github.com/ArctosDB/arctos/wiki/How-to-make-an-Accession)
 
