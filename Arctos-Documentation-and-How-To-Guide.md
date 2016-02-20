@@ -17,7 +17,7 @@
 
 **Bulkloading**
 
-* [How to Bulkload Specimen Data Parts](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
+* [How to Bulkload Specimen Data](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Specimen-Data)
 
 * [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
