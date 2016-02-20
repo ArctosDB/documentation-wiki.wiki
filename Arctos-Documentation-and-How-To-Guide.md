@@ -170,7 +170,7 @@
 
 **Users** 
 
-* How to Create a New User and Invite an Operator
+* [How to Invite an Operator](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Invite-an-Operator)
 
 * Delete a User
     
