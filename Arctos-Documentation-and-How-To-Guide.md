@@ -47,7 +47,7 @@
 
 **Data Entry**
 
-* How to Bulkload Specimens
+* How to Bulkload Specimen Data
 
 * How to Enter Specimens in the Field
 
