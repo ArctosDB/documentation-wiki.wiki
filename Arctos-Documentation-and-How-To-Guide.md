@@ -76,7 +76,7 @@
 
 **Identifiers**
 
-* Changing catalog number of a specimen
+* [How to Edit Catalog Numbers for Individual Specimens](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Catalog-Numbers-for-Individual-Specimens)
 
 * GUID
 
