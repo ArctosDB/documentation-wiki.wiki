@@ -6,8 +6,7 @@
 * Click "Create Page" in upper right.
 * Give the page a title. All "How-to Guide" titles should start with "How to .." to distinguish tutorials from other Arctos documentation. Keep titles short and avoid punctuation or special characters because the page title is used to format the URL.
 * Using the text box, create your new content. Use the icon edit tools and headers (h1,h2 etc) at the top of the text box. Edit mode should be "Markdown" (see [Markdown definition](https://en.wikipedia.org/wiki/Markdown) and [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). Click on the help (question mark) icon to get some suggestions for doing headers, lists etc.
-* Add the Arctos header to all new Wiki Pages by entering this code at the top of the text page (before your content):
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+* Add the Arctos header to all new Wiki Pages by entering the Arctos banner at the top of the text page (before your content). The file is found at /github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png. See instructions below for adding an image.
 * Save the page!
 * Add a link to the new page from the "[Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides)" page (alphabetically). The linked page will automatically show up in the sidebar.
 
