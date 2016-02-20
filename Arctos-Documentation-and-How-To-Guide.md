@@ -51,7 +51,7 @@
 
 * [How to Bulkload Specimen Data](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Specimen-Data)
 
-* How to Enter Specimens in the Field
+* [How to Enter Specimens in the Field](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Enter-Specimens-in-the-Field)
 
 * How to Enter Data for a Single Record
 
