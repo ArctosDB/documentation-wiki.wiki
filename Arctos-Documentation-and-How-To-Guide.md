@@ -160,7 +160,7 @@
 
 **Transactions**
 
-* Accessions
+* [How to Create an Accession](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Accession)
 
 * How to Create, Edit and Find Loans
     
