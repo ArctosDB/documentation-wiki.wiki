@@ -4,9 +4,9 @@
 
 Agents are people (individuals or groups) and organizations. To create a new agent profile, first confirm that the profile does not already exist in Arctos using the Agent Search function.
 
-*After you have confirmed that an agent profile does not exist in Arctos, click the "Create Person" button (for individuals) or the "Create Agent" button (for groups, organizations, or other agent types) at the bottom of the "Search for an agent" screen.
-*Populate the fields which appear with the appropriate information and click on the "Add Person" button. 
-**Preferred Name**** should be formatted as First Middle Last and free of abbreviations when possible. If abbreviations are necessary, use periods and spacing between initials (e.g., J. J. Smith vs. J.J. Smith). Other versions of a name (e.g., maiden name, nick name, initials + last name) can be added to the profile, but should not be an agent's Preferred Name.
+* After you have confirmed that an agent profile does not exist in Arctos, click the "Create Person" button (for individuals) or the "Create Agent" button (for groups, organizations, or other agent types) at the bottom of the "Search for an agent" screen.
+* Populate the fields which appear with the appropriate information and click on the "Add Person" button. 
+* *Preferred Name should be formatted as First Middle Last and free of abbreviations when possible. If abbreviations are necessary, use periods and spacing between initials (e.g., J. J. Smith vs. J.J. Smith). Other versions of a name (e.g., maiden name, nick name, initials + last name) can be added to the profile, but should not be an agent's Preferred Name.
 **Omit prefixes such as Dr., Mrs., ''etc.'' unless they are needed to differentiate between two people with exactly the same name.
 **Fill out first, middle, and last name fields to the fullest extent possible. 
 **If known, diacritic (accent) marks should be used in capturing all data and should not be left out intentionally. If a name contains accents, also record the name "stripped" of all diacritic marks in the '''Other Name''' field using the "aka" value. This will make both versions of the name searchable to internal users.
