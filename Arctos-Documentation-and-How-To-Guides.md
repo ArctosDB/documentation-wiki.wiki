@@ -108,6 +108,8 @@
 
 * [How to Create a New Loan](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Loan)
 
+* [How to Find and Edit Loans](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Find-and-Edit-Loans)
+
 **Linking Data (External Links)**
 
 * GenBank
@@ -169,6 +171,8 @@
 * [How to Create an Accession](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Accession)
 
 * [How to Create a New Loan](* [How to Create a New Loan](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Loan))
+
+* [How to Find and Edit Loans](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Find-and-Edit-Loans)
     
 * Permits
 
