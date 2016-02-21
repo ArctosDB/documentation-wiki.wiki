@@ -55,7 +55,7 @@
 
 **Delete/Encumber Records**
 * [How to Create an Encumbrance] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Encumbrance)
-* [How to Delete Specimen Records] (
+* [How to Delete Specimen Records] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Delete-Specimen-Records)
 
 **Documentation**
 
