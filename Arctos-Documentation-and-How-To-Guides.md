@@ -104,7 +104,9 @@
 
 * Verbatim Locality
 
-**Loans /Transactions**
+**Loans (Transactions)**
+
+* [How to Create a New Loan](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Loan)
 
 **Linking Data (External Links)**
 
