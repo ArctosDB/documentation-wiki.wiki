@@ -19,5 +19,5 @@ From the Encumbrances screen, click on the “Create an Encumbrance” hyperlink
 * You will be navigated to the Encumbrance page where you will see all of the specimen records that you just queried listed at the bottom of the screen. Use the search fields to find your generic "delete" encumbrance.
 * On the next screen, click on the "Add all Items to this Encumbrance" hypertext.
 * You will now see all the records listed again, with an option to "Remove from this Encumbrance." If everything is OK, click "Return to this Encumbrance."
-* Now click the "Delete Encumbered Specimens" and they will be deleted from Arctos. NOTE: records with citations or media cannot be immediately deleted - you must first detach citations or media objects from the record before you can delete it.
+* Now click the "Delete Encumbered Specimens" hypertext and all records included in the encumbrance will be deleted from Arctos. NOTE: records with citations or media cannot be immediately deleted - you must first detach citations or media objects from the record before you can delete it.
 * **NOTE:** you can also access Encumbrances through the Specimen Detail page of a specimen record ("Encumbrances" tab). Follow the above steps to delete the individual specimen record.
