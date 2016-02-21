@@ -15,8 +15,9 @@ From the Encumbrances screen, click on the “Create an Encumbrance” hyperlink
 **Delete Specimen Records**
 
 * Now you can search for specimen record(s) that you would like to delete. Enter your query from the Specimen Search page. 
-* On the results page, make sure you want to delete all specimen records listed in the table (if not, either remove records from the table using the check boxes or redo your search to limit to records that will be deleted). Select "Encumbrances" from the **Manage Menu**at the top of the results table.
-* You will be navigated to the Encumbrance page where you will see all of the specimen records that you just queried listed at the bottom of the screen. Use the fields to search for your generic "delete" encumbrance.
-* Click on the "Add all Items to this Encumbrance" hypertext
+* On the results page, make sure you want to delete all specimen records listed in the table (if not, either remove records from the table using the check boxes or redo your search to isolate the records to be deleted). Select "Encumbrances" from the **Manage Menu** at the top of the results table.
+* You will be navigated to the Encumbrance page where you will see all of the specimen records that you just queried listed at the bottom of the screen. Use the search fields to find for your generic "delete" encumbrance.
+* On the next screen, click on the "Add all Items to this Encumbrance" hypertext
 * You will now see all the records listed again, with an option to "Remove from this Encumbrance." If everything is OK, click "Return to this Encumbrance."
-* Now click the "Delete Encumbered Specimens" and they will be gone from Arctos. NOTE: records with citations or media cannot be deleted - you must first detach these objects from the record before you can delete it.
+* Now click the "Delete Encumbered Specimens" and they will be deleted from Arctos. NOTE: records with citations or media cannot be immediately deleted - you must first detach citations or media objects from the record before you can delete it.
+* **NOTE:** you can also access Encumbrances through the Specimen Detail page of a specimen record ("Encumbrances" tab). Follow the above steps to delete the individual specimen record.
