@@ -4,14 +4,13 @@ In order to delete a specimen record(s) in Arctos, you must first create an **En
 
 **Create an Encumbrance to Delete Specimen Records**
 
-* From the Encumbrances screen, click on the “Create an Encumbrance” hyperlink at the top of the page.
-* Fill in the required fields with generic information so that you can reuse this encumbrance any time you would like to delete a specimen record now or in the future:
-**Encumbering Agent** - in most cases will be you, the operator
-**Made Date** - select today's date
-select an **Expiration Date** OR an **Expiration Event** (e.g., "never," "indefinite," "per curatorial release") - you must enter data in one of these fields, but not both
-**Encumbrance** - title with a generic name ("deletes," "deleted records," etc.)
-**Encumbrance Action** - select "restrict usage"
-click the "Create Encumbrance" button
+From the Encumbrances screen, click on the “Create an Encumbrance” hyperlink at the top of the page. Fill in the required fields with generic information so that you can reuse this encumbrance any time you would like to delete a specimen record now or in the future:
+* **Encumbering Agent** - in most cases will be you, the operator
+* **Made Date** - select today's date
+* select an **Expiration Date** OR an **Expiration Event** (e.g., "never," "indefinite," "per curatorial release") - you must enter data in one of these fields, but not both
+* **Encumbrance** - title with a generic name ("deletes," "deleted records," etc.)
+* **Encumbrance Action** - select "restrict usage"
+* click the "Create Encumbrance" button
 
 **Delete Specimen Records**
 
