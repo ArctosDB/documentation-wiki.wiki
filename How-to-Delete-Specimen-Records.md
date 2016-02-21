@@ -14,7 +14,7 @@ From the Encumbrances screen, click on the “Create an Encumbrance” hyperlink
 
 **Delete Specimen Records**
 
-* Now you can search for specimen record(s) to that you would like to delete. Enter your query from the Specimen Search page. 
+* Now you can search for specimen record(s) that you would like to delete. Enter your query from the Specimen Search page. 
 * On the results page, make sure you want to delete all specimen records listed in the table (if not, either remove records from the table using the check boxes or redo your search to limit to records that will be deleted). Select "Encumbrances" from the **Manage Menu**at the top of the results table.
 * You will be navigated to the Encumbrance page where you will see all of the specimen records that you just queried listed at the bottom of the screen. Use the fields to search for your generic "delete" encumbrance.
 * Click on the "Add all Items to this Encumbrance" hypertext
