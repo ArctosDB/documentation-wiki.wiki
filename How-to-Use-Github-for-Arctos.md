@@ -17,3 +17,5 @@ Arctos uses Github for a variety of things, including the code repository. For t
 * Arctos Issues: [https://github.com/ArctosDB/arctos/issues](https://github.com/ArctosDB/arctos/issues)
 
 * Arctos Documentation and How-to Guides: [https://github.com/ArctosDB/documentation-wiki/wiki](https://github.com/ArctosDB/documentation-wiki/wiki)
+
+* Submissions for New Collections: [https://github.com/ArctosDB/jotform/issues](https://github.com/ArctosDB/jotform/issues)
