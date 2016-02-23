@@ -1,4 +1,4 @@
-If you need to create a new collecting event associated with an already existing locality, follow these steps:
+If you need to create a new collecting event associated with an already existing locality, follow these steps. More information on the specifics of how to input collecting event data into Arctos can be found in the documentation (e.g., what to do when the verbatim date says “Spring 1996”).
 
 * In Arctos go to the tab Manage Data > Location > Find Locality
 
@@ -15,9 +15,3 @@ If you need to create a new collecting event associated with an already existing
 * In the second option ("Clone Event") you will be creating a new event under the same locality. In this case, you can edit the relevant event data (e.g., verbatim locality, dates) but you still need to attach that event to a record. Once you have attached the new event to a record (specimen, observation, media), it will automatically attach the associated locality to that same record.
 
 * Note that a new collecting event ID will be created each time you create a new collecting event. You may need to record that ID in a spreadsheet if you are bulkloading data.
-
-
-
-* Note: more info on the specifics of how to input collecting event data into Arctos can be found here: http://arctosdb.org/documentation/places/collecting-event/. This page will tell you what to do when the verbatim date says “Spring 1996” for example.
-
-* An important step would be to make sure all newly created events have the associated coordinates from the locality attached to them. In order to do this, go back to the Edit Locality page (Step 3) and on the right there will be a box listing the “events using this locality.” At the bottom of the list will be a blue box labelled “Update all events to use locality coordinates”. Doing so will open a new page. Clicking on the tan button will apply the new coordinates to the events and bring you back to the Edit Locality page. You should be all set from there.
