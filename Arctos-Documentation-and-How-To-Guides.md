@@ -13,6 +13,18 @@
 
 **Authorities**
 
+**Barcoding/Object-tracking/Containers**
+
+* [How to Assign a Barcode to an Individual Specimen](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Assign-a-Barcode-to-an-Individual-Specimen)
+
+* [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
+
+* How to Assign Specimens to Positions Within a Container
+
+* [How to Install Tissue Cryovials into a Freezer Box](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)
+
+* [How to Create and Edit Containers](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-and-Edit-Containers)
+
 **Batch Updates (Manage dropdown)**
 
 **Bulkloading**
@@ -32,18 +44,6 @@
 **Collecting Event/Date**
 
 * [How to Create a New Collecting Event for a Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Collecting-Event-for-a-Locality)
-
-**Barcoding/Object-tracking/Containers**
-
-* [How to Assign a Barcode to an Individual Specimen](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Assign-a-Barcode-to-an-Individual-Specimen)
-
-* [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
-
-* How to Assign Specimens to Positions Within a Container
-
-* [How to Install Tissue Cryovials into a Freezer Box](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)
-
-* [How to Create and Edit Containers](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-and-Edit-Containers)
 
 **Data Entry**
 
