@@ -2,7 +2,7 @@ Why use Github? Arctos uses Github for a variety of things, including the code r
 
 ### **Creating a New Account**
 
-* Setting up a new (and free) account in Github is easy. Go to [http://github.com](http://github.com){:target="_blank"} and fill out the form with a username, email address, and password. Your username will be your screen name. Your email address will be used to send notifications.
+* Setting up a new (and free) account in Github is easy. Go to [http://github.com](http://github.com) and fill out the form with a username, email address, and password. Your username will be your screen name. Your email address will be used to send notifications.
 
 * Click the big green button to "Sign up for GitHub."
 
