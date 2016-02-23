@@ -31,7 +31,7 @@
 
 **Collecting Event/Date**
 
-* Verbatim Locality
+* [How to Create a New Collecting Event for a Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Collecting-Event-for-a-Locality)
 
 **Containers /Object Tracking**
 
