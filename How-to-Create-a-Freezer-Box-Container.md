@@ -20,7 +20,7 @@ There are many types of containers possible in Arctos. This guide walks you thro
 
 * Click "Create Container."
 
-* Once you create the container, you will get a window with a pane on the right that allows you to edit the container, look at positions, etc. Edit the container to make sure that the number of positions is entered (even if you enter that number in the previous steps, it doesn't always save that value so you need to enter it again). Hit "Update" to save.
+* Once you create the container, you will get a window with a pane on the right that allows you to edit the container, look at positions, etc. Edit the container to make sure that the number of positions is entered (even if you enter that number in the previous step, it doesn't always save that value so you need to enter it again). Hit "Update" to save.
 
 * The first time you create a new freezer box, click "Positions" and Arctos will prompt you to create new positions. After you do that, a window will appear that shows the freezer box grid with the empty positions you have made (the box barcode and label will display at the top of the screen).
 
