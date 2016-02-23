@@ -9,3 +9,11 @@ Arctos uses Github for a variety of things, including the code repository. For t
 * Click the big green button to "Sign up for GitHub."
 
 * Send an email to dustymc@gmail.com and/or ccicero@berkeley.edu with your Github username so that we can find you. We will need to add you to the ArctosDB Github repository before you can post issues or create new "How-to Guides."
+
+**How to Navigate ArctosDB in Github**
+
+* Arctos Code: [https://github.com/ArctosDB/arctos](https://github.com/ArctosDB/arctos)
+
+* Arctos Issues: [https://github.com/ArctosDB/arctos/issues](https://github.com/ArctosDB/arctos/issues)
+
+* Arctos Documentation and How-to Guides: [https://github.com/ArctosDB/documentation-wiki/wiki](https://github.com/ArctosDB/documentation-wiki/wiki)
