@@ -1,15 +1,16 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
-HOW TO EDIT COORDINATES FOR ONE SPECIMEN
 
-1. find the specimen record in Arctos
+Specimens may have two types of coordinates: verbatim coordinates which are part of the collecting event, and locality coordinates which may or may not have been assigned by the collector. To edit these coordinates:
 
-2. click "edit" in the geography box
+* Find the specimen record in Arctos.
 
-3. click "Edit Event" next to Collecting Event
+* Click "edit" in the upper right of the box that contains geographic information.
 
-IF the collecting event contains just that 1 specimen
+* Click "Edit Event" next to Collecting Event.
 
-4. edit the coordinates and click save. (These are verbatim coordinates, which do no map in Arctos, but are the coordinates as recorded by the collector, verbatim. You may not want to change they are as the collector recorded.)
+IF the collecting event contains just that 1 specimen:
+
+* Edit the coordinates and click save. (These are verbatim coordinates - i.e., original coordinates recorded by the collector - which do not map in Arctos. You may not want to change them because they are what the collector recorded.
 
 5. click "Edit Locality"
 
