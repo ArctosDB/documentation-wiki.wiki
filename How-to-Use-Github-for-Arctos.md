@@ -1,8 +1,8 @@
-** What is Github?**
+**What is Github?**
 
 * Github was made as a collaborative environment for developers. But don't let that scare you. People use Github for all sorts of things. You don't have to be a developer to use Github.
 
-** Why Use Github for Arctos?**
+**Why Use Github for Arctos?**
 
 * Arctos uses Github for a variety of things, including the code repository. For the general Arctos user, Github serves two important functions: (1) a place to post issues related to how Arctos functions (e.g., bugs, enhancements, etc.); and (2) a place to host the Documentation and "How-to Guides" that will help you function as an Arctos user or operator.
 
