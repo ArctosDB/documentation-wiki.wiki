@@ -8,7 +8,7 @@ There are many types of containers possible in Arctos. This guide walks you thro
 
 * Enter the dimensions of your freezer box (cm). A typical 81-position box is 13 (W) x 5.3 (H) x 13 (L).
 
-* Enter the number of positions (e.g., "81")
+* Enter the number of positions (e.g., "81"). Freezer boxes typically contain 81 or 100 positions.
 
 * Enter a description if you want (not required).
 
