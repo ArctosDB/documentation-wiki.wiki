@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+
 For most tasks, you will find yourself working to edit localities that have previously been created by another researcher or curator. Occasionally, however, you will have to create a new locality, whether to assign new events or to clean up messy data. Fortunately, the process is straightforward.
 
 * From the front page of Arctos, find the “Create Locality” button. It is nested within the “Location” tab, which is itself nested within the “Manage Data” dropdown menu. Clicking on the link will open up a pretty bare looking page. Luckily, this bareness is your signal that the rest of the process will be simple enough.
