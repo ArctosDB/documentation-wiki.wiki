@@ -1,10 +1,8 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
-THIS NEEDS EDITING
-
 Every cryovial must have its own unique barcode before assigning them to a position in a freezer box in the permanent collection. Below, you will find a short explanation on the steps to follow to complete this task.
                
-* The freezer box must already exist with a barcode in Arctos.
+* The freezer box must already exist with a barcode in Arctos. 
 
 * From the Manage Data menu, go to Object tracking/Find Container.
 
@@ -12,9 +10,7 @@ Every cryovial must have its own unique barcode before assigning them to a posit
 
 * Click on the box next to your container, a list of details will pop up in the right of the page.
 
-* Click on “Positions”.
-
-* Enter the number of positions available in the freezer box.  This is equal to the number of positions in the box, usually 81 or 100. If no positions have been created, the software will prompt the user to create new positions.
+* Click on “Positions”. This is equal to the number of positions in the box, usually 81 or 100. If no positions have been created, the software will prompt the user to create new positions.
     
 * The software will then automatically create the same number of positions indicated in its description in grid format. For example, if user indicated the presence of 81 positions, the software generate 81 positions for their slots.
 
