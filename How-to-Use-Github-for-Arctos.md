@@ -12,7 +12,7 @@ Arctos uses Github for a variety of things, including the code repository. For t
 
 **How to Navigate ArctosDB in Github**
 
-* Arctos Code: [https://github.com/ArctosDB/arctos](https://github.com/ArctosDB/arctos)
+* Arctos Code: [https://github.com/ArctosDB/arctos](https://github.com/ArctosDB/arctos) and [https://github.com/ArctosDB/DDL](https://github.com/ArctosDB/DDL)
 
 * Arctos Issues: [https://github.com/ArctosDB/arctos/issues](https://github.com/ArctosDB/arctos/issues)
 
