@@ -24,4 +24,4 @@ There are many types of containers possible in Arctos. This guide walks you thro
 
 * The first time you create a new freezer box, click "Positions" and Arctos will prompt you to create new positions. After you do that, a window will appear that shows the freezer box grid with the empty positions you have made (the box barcode and label will display at the top of the screen).
 
-* You are now ready to start scanning barcoded vials into a freezer box ([How to Install Tissue Cryovials into a Freezer Box](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)). 
+* You are now ready to start scanning barcoded vials into a freezer box (see [How to Install Tissue Cryovials into a Freezer Box](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)). 
