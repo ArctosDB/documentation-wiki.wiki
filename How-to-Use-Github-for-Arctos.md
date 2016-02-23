@@ -2,7 +2,7 @@ Why use Github?
 
 Arctos uses Github for a variety of things, including the code repository. For the general Arctos user, Github serves two important functions: (1) a place to post issues that will require Arctos development time (e.g., bugs, enhancements, etc.); and (2) a place to host the Documentation and "How-to Guides" that will help you function as an Arctos user or operator.
 
-### **Creating a New Account**
+**Creating a New Account**
 
 * Setting up a new (and free) account in Github is easy. Go to [http://github.com](http://github.com) and fill out the form with a username, email address, and password. Your username will be your screen name. Your email address will be used to send notifications.
 
