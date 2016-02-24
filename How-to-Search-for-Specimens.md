@@ -1,10 +1,10 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
-### **1. Searching for Specimens**
-
 The key to getting the most out of Arctos is learning to search effectively. More often than not, a task will specify a specimen by MVZ number, or a group of specimens by their Accession. In these cases, your search will consist of only one step. Occasionally, however, you will be asked to find a list of specimens without using these numbers. Fortunately, Arctos’ powerful search feature will help you get there.
 
-The homepage of Arctos is also its search feature. That is your signal that you will be seeing this page a lot, so you will very quickly grow familiar with it.
+The homepage of Arctos is also its search feature. That is your signal that you will be seeing this page a lot, so you will very quickly grow familiar with it. This guide explains some of the most commonly used search features.
+
+You do not need to create an account or login to search. However, there are some features (e.g., downloading records) that require you to login.
 
 * At the most basic level, Arctos has nine categories of search criteria that are analogous to the basic search feature of other sites. You can enter one criterion to execute a broad search, or you could enter multiple criteria to perform a more specific one.
 
@@ -30,9 +30,41 @@ The homepage of Arctos is also its search feature. That is your signal that you 
 
 * “Accession” is another numerical field that you can use to search for a group of specimens. Accessions are typically associated with a specific collection.
 
- * Locality
-  * Although this section provides so many fields, take heart in the fact that you will not have to fill them all out. The fields you will likely use most often is “Any Geographic Element”, which performs a broad search incorporating the other fields in this section. If for any reason, you need to be more specific, you can search in the appropriate category.
-  * Occasionally, you may be asked to survey some of the entries on Arctos to figure out how many records have been georeferenced or how precise the georeferences are. For these tasks, there are two relevant fields near the bottom of the section. The drop-down menu for “Georeferenced?” has just two options: “Is Georeferenced” and “Not Georeferenced”. To evaluate how precise existing georeferences are, you can use the fields for “Coordinate Precision”.
+**Identification and Taxonomy**
+
+* The first field in this section is "Identification" which allows you to search by anything in the scientific name (genus, species, subspecies).
+
+* Once you hit "Show More Options" to the right in the gray section header, you will see a number of other search fields. These allow you to search by higher taxonomy or other types of data in Arctos.
+
+**Locality**
+
+* As with taxonomy, this section provides a number of fields for searching (if you select "Show More Options"). However, take heart in the fact that you will not have to fill them all out. The field that you will likely use the most is "Any Geographic Element", which performs a broad search incorporating the other fields in this section. If for any reason, you need to be more specific, you can search in the appropriate category.
+
+* Arctos also allows you to search spatially by selecting a bounding box on a map. To do that, click the small box to open the spatial query tool, then move and/or adjust the bounding box until you've covered the area of interest.
+
+* Occasionally, you may be asked to survey some of the entries in Arctos to figure out how many records have been georeferenced or how precise the georeferences are. For these tasks, there are two relevant fields near the bottom of the Locality section. The drop-down menu for “Georeferenced?” has two options: "Is Georeferenced" and "Not Georeferenced". To evaluate how precise existing georeferences are, you can use the fields for “Coordinate Precision”.
+
+**Date/Collector**
+
+* This section allows you to search by a person's name (or part of the name). What you enter here must match how the person is entered into Arctos. It is often better to enter just the last name of the person, rather than try to match the full name if you do not know how it is entered in the database.
+
+* If you are interested in specimens by date, you can search by a range of years or more specific dates.
+
+* You can also search by other fields relating to the specimen event, e.g., collecting source ("captive", "wild-caught") or method ("mistnet"). Note that some of these fields are text strings, so the data my not be entered consistently (e.g., "mistnet" versus "net" or "mist net").
+
+**Biological Individual**
+
+* This section allows you to search by specific parts. For example, if you are only interested in study skins or skeletal material, you can narrow down your search by entering a part name here. When you type something into the "Part Name" field, Arctos will search the matching parts in its authority table and you can then choose one of those parts to refine the search.
+
+**Usage**
+
+* Use this section if you are interested in searching by "Basis of Citation", e.g., for type specimens.
+
+**Media**
+
+* Arctos has a lot of media associated with its records. If you are interested in records with media (images, audio, video), you can select the media type here. If you do not choose a media type, you will get records with as well as without media in your other search options.
+
+
 
 ### **2. Customizing Results of a Search**
 
