@@ -14,10 +14,8 @@ Every cryovial must have its own unique barcode before assigning them to a posit
 
 * You are now ready to scan the barcodes into the box positions.
 
-* The user may need to highlight the target slot by clicking the "Tab" or positioning the cursor in it.
+* Put your cursor in the position where you want to install a cryovial, and scan the barcode. Make sure that the correct barcode is scanned (sometimes the scanner misreads the barcode). The scanner also may scan adjacent barcodes by mistake, if you are scanning from something that has multiple barcodes; you can prevent this problem by using a piece of paper with a barcode-sized hole to block all neighboring barcodes except the one that you intend to scan.
 
-* The user should be mindful that the right barcode is put in the desired spot. This is necessary because the scanner sometimes scans adjacent barcodes.
+* Click the tab key to save and move to the next position. The user may need to highlight the target slot by clicking the "Tab" or positioning the cursor in it.
 
-* To prevent this problem, the user can use a piece of paper with a barcode sized hole in it to block all neighboring barcodes but the one the user intends to scan.
-
-* Once scanned, there will be two of the barcodes displayed in that position. One is the barcode number and the other is the label, which is usually the same as the barcode, sometimes it.
+* Once scanned, the position will show both the scanned barcode and the associated label for the cryovial, which may or may not be the same as the barcode (e.g., the label may also be the collector's initials and number as written on the vial).
