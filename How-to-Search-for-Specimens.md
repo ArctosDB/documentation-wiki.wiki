@@ -12,7 +12,7 @@ The key to getting the most out of Arctos is learning to search effectively. Mor
 
 * Note that in the grey header of each section, there’s is a button to “Show More Options”. Clicking on it will expand the section and display more fields to help you narrow down your search. Although each section has this feature, only the most relevant sections to locality edits will be discussed in this section.
 
- * Identifiers
+**Identifiers**
 
   * The list of options supplied in the field “Collection” allows you to limit your search to only one vertebrate taxon. Ignoring this field will return multiple results, each sharing the same MVZ number, but from different taxa.
   * The “Catalog Number” is about as specific as you can get since each Catalog Number is tied directly to one specimen within each collection. If this number is supplied in a task, you will not have to do any additional searching.
