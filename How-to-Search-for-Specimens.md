@@ -1,5 +1,7 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
+### **1. Conducting a Search**
+
 The key to getting the most out of Arctos is learning to search effectively. More often than not, a task will specify a specimen by MVZ number, or a group of specimens by their Accession. In these cases, your search will consist of only one step. Occasionally, however, you will be asked to find a list of specimens without using these numbers. Fortunately, Arctos’ powerful search feature will help you get there.
 
 The homepage of Arctos is also its search feature. That is your signal that you will be seeing this page a lot, so you will very quickly grow familiar with it. This guide explains some of the most commonly used search features.
@@ -11,6 +13,10 @@ You do not need to create an account or login to search. However, there are some
 * Although you are provided with these nine different options, you will find that you will use some fields more often than others. There are also some fields you may never have to use at all.
 
 * In the grey header of each section, there’s is a link to “Show More Options" all the way to the right of the header. Clicking on it will expand the section and display more fields to help narrow down your search.
+
+* At the top of the page you will see an option for "Require Tissues" - click this box if you want to limit your search to records associated with at least one tissue sample.
+
+* Likewise at the top of the page, you will see an option to limit your search to just specimens or observations (default is "any" type of record).
 
 **Identifiers**
 
@@ -63,6 +69,8 @@ You do not need to create an account or login to search. However, there are some
 **Media**
 
 * Arctos has a lot of media associated with its records. If you are interested in records with media (images, audio, video), you can select the media type here. If you do not choose a media type, you will get records with as well as without media in your other search options.
+
+### **2. Customizing Results of a Search**
 
 
 
