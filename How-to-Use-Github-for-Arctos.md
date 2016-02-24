@@ -54,6 +54,19 @@ As a 'member' of a team (User), you can view all repositories, can comment on is
 -- can't assign milestone
 -- can't assign issue to another person
 
+Members can also edit the code, but it will be saved to a new fork - they can't edit the original code. An owner CAN make changes to the original code.
+
+@username - sends email to the user
+
+*********************
+
+to give team members (e.g., users) access to specific repositories:
+
+go to the repository: https://github.com/ArctosDB/documentation-wiki
+Settings > Collaborators & Teams
+Add a team > write access  gives users the ability to edit the documentation and create a new page
+
+
 
 
 
