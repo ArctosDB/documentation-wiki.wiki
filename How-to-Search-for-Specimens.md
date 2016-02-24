@@ -1,11 +1,17 @@
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+
 ### **1. Searching for Specimens**
 
 The key to getting the most out of Arctos is learning to search effectively. More often than not, a task will specify a specimen by MVZ number, or a group of specimens by their Accession. In these cases, your search will consist of only one step. Occasionally, however, you will be asked to find a list of specimens without using these numbers. Fortunately, Arctos’ powerful search feature will help you get there.
+
 * The homepage of Arctos is also its search feature. That is your signal that you will be seeing this page a lot, so you will very quickly grow familiar with it.
+
  * At the most basic level, Arctos has nine categories of search criteria that are analogous to the basic search feature of other sites. You can enter one criterion to execute a broad search, or you could enter multiple criteria to perform a more specific one.
+
  * Although you are provided with these nine different options, you will find that you will use some fields more often than others. There are also some fields you may never have to use at all.
 
 * Note that in the grey header of each section, there’s is a button to “Show More Options”. Clicking on it will expand the section and display more fields to help you narrow down your search. Although each section has this feature, only the most relevant sections to locality edits will be discussed in this section.
+
  * Identifiers
   * The list of options supplied in the field “Collection” allows you to limit your search to only one vertebrate taxon. Ignoring this field will return multiple results, each sharing the same MVZ number, but from different taxa.
   * The “Catalog Number” is about as specific as you can get since each Catalog Number is tied directly to one specimen within each collection. If this number is supplied in a task, you will not have to do any additional searching.
