@@ -25,3 +25,22 @@
 * Arctos Documentation and How-to Guides: [https://github.com/ArctosDB/documentation-wiki/wiki](https://github.com/ArctosDB/documentation-wiki/wiki)
 
 * Submissions for New Collections: [https://github.com/ArctosDB/jotform/issues](https://github.com/ArctosDB/jotform/issues)
+
+
+
+NOTES:
+
+ArctosDB = organization
+
+To add a member to the organization:
+
+https://github.com/ArctosDB > "Invite someone" on right to add them to the organization ArctosDB
+https://github.com/orgs/ArctosDB/invitations/new
+
+Need to accept invitation
+
+default = 'member' but you can make them an 'owner'
+
+**************************
+
+
