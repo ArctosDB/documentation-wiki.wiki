@@ -23,10 +23,10 @@
  * You can also assign a person to a team. You should assign the new member to the 'users' team.
 
  * Members of the user team can view all repositories, create issues, and comment on issues. They also have access to the documentation wiki where they can create and edit documentation. Members cannot do any of the following:
-    -- label an issue
-    -- close an issue
-    -- assign an issue to another person
-    -- assign a milestone to an issue
+-- label an issue
+-- close an issue
+-- assign an issue to another person
+-- assign a milestone to an issue
 
 **How to Navigate Github for Arctos**
 
