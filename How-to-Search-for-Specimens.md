@@ -4,19 +4,32 @@
 
 The key to getting the most out of Arctos is learning to search effectively. More often than not, a task will specify a specimen by MVZ number, or a group of specimens by their Accession. In these cases, your search will consist of only one step. Occasionally, however, you will be asked to find a list of specimens without using these numbers. Fortunately, Arctos’ powerful search feature will help you get there.
 
-* The homepage of Arctos is also its search feature. That is your signal that you will be seeing this page a lot, so you will very quickly grow familiar with it.
+The homepage of Arctos is also its search feature. That is your signal that you will be seeing this page a lot, so you will very quickly grow familiar with it.
 
- * At the most basic level, Arctos has nine categories of search criteria that are analogous to the basic search feature of other sites. You can enter one criterion to execute a broad search, or you could enter multiple criteria to perform a more specific one.
+* At the most basic level, Arctos has nine categories of search criteria that are analogous to the basic search feature of other sites. You can enter one criterion to execute a broad search, or you could enter multiple criteria to perform a more specific one.
 
- * Although you are provided with these nine different options, you will find that you will use some fields more often than others. There are also some fields you may never have to use at all.
+* Although you are provided with these nine different options, you will find that you will use some fields more often than others. There are also some fields you may never have to use at all.
 
-* Note that in the grey header of each section, there’s is a button to “Show More Options”. Clicking on it will expand the section and display more fields to help you narrow down your search. Although each section has this feature, only the most relevant sections to locality edits will be discussed in this section.
+* In the grey header of each section, there’s is a link to “Show More Options" all the way to the right of the header. Clicking on it will expand the section and display more fields to help narrow down your search.
 
 **Identifiers**
 
-  * The list of options supplied in the field “Collection” allows you to limit your search to only one vertebrate taxon. Ignoring this field will return multiple results, each sharing the same MVZ number, but from different taxa.
-  * The “Catalog Number” is about as specific as you can get since each Catalog Number is tied directly to one specimen within each collection. If this number is supplied in a task, you will not have to do any additional searching.
-  * “Accession” is another numerical field that may be given by a curator. Instead of being tied to one specimen, an Accession is a group that contains multiple specimens, including those from different collections.
+* The list of options supplied in the field “Collection” allows you to limit your search to only one collection or vertebrate taxon. Ignoring this field will return results that match your search criteria from all collections.
+
+* The “Catalog Number” field is used to search for a specific specimen if you know the number. You should use this in conjunction with a collection, otherwise you will get results from multiple collections of specimens that share the same number. Each catalog number is tied directly to one specimen within each collection.
+
+* GUID is another specific way of searching for a specimen. The GUID is the three-part identifier for the specimen that includes the institution code, collection code, and catalog number (e.g., MVZ:Bird:180000). The GUID is part of the URL for the specimen.
+
+* You can also search by any type of other identifier through the "Other Identifier Type" field. This is a dropdown list of identifier types in Arctos. Select the identifier type you want and conduct your search using any other search field in addition to this identifier type.
+
+ * For example, to search for records with GenBank numbers, select "GenBank" from the dropdown list.
+
+ * When searching by another identifier, you can also enter a specific value for that identifier in the "Other Identifier" is/contains/in list field. For example, you can select the identifier type of "collector number" and enter the actual number in the "Other Identifier" field.
+
+ * If you commonly search by a particular identifier, you can customize the search by selecting a specific identifier type that will show up on the search interface each time you login. In the grey header of the Identifier section, there is a link to "Customize" that will take you to a window where you can customize your identifier. Once you save that, the "Identifier" section will always have that chosen identifier type as a search option. 
+
+* “Accession” is another numerical field that you can use to search for a group of specimens. Accessions are typically associated with a specific collection.
+
  * Locality
   * Although this section provides so many fields, take heart in the fact that you will not have to fill them all out. The fields you will likely use most often is “Any Geographic Element”, which performs a broad search incorporating the other fields in this section. If for any reason, you need to be more specific, you can search in the appropriate category.
   * Occasionally, you may be asked to survey some of the entries on Arctos to figure out how many records have been georeferenced or how precise the georeferences are. For these tasks, there are two relevant fields near the bottom of the section. The drop-down menu for “Georeferenced?” has just two options: “Is Georeferenced” and “Not Georeferenced”. To evaluate how precise existing georeferences are, you can use the fields for “Coordinate Precision”.
