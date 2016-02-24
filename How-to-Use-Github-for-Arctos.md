@@ -1,6 +1,5 @@
 **What is Github?**
 
-
 * Github was made as a collaborative environment for developers. But don't let that scare you. People use Github for all sorts of things. You don't have to be a developer to use Github.
 
 **Why Use Github for Arctos?**
