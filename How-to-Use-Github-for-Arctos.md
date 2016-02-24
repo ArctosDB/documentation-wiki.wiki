@@ -42,5 +42,19 @@ Need to accept invitation
 default = 'member' but you can make them an 'owner'
 
 **************************
+ArctosDB > Teams > Team Name (e.g., Users)
+
+Add a person, enter that person's github name (may request you to confirm password)
+
+***************************
+
+As a 'member' of a team (User), you can view all repositories, can comment on issues, can create issues
+-- can't close issue
+-- can't label issue
+-- can't assign milestone
+-- can't assign issue to another person
+
+
+
 
 
