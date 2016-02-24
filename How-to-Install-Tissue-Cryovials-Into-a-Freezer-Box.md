@@ -1,20 +1,18 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
-Every cryovial must have its own unique barcode before assigning them to a position in a freezer box in the permanent collection. Below, you will find a short explanation on the steps to follow to complete this task.
+Every cryovial must have its own unique barcode before assigning them to a position in a freezer box. This guide provides the steps needed to install (i.e., scan) barcoded vials into a freezer box.
                
-* The freezer box must already exist with a barcode in Arctos. 
+* The freezer box must already exist with a barcode in Arctos (see [How to Create a Freezer Box Container](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Freezer-Box-Container)).
 
-* From the Manage Data menu, go to Object tracking/Find Container.
+* In Arctos, go to Manage Data > Object tracking > Find Container.
 
 * Scan the freezer box's barcode into the Barcode field. Click Search.
 
-* Click on the box next to your container, a list of details will pop up in the right of the page.
+* Click on the little box next to your container, and a list of details will pop up in the right of the page.
 
-* Click on “Positions”. This is equal to the number of positions in the box, usually 81 or 100. If no positions have been created, the software will prompt the user to create new positions.
-    
-* The software will then automatically create the same number of positions indicated in its description in grid format. For example, if user indicated the presence of 81 positions, the software generate 81 positions for their slots.
+* Click on "Positions". This is equal to the number of positions in the box, usually 81 or 100. If the positions were not created when the freezer box was made, then you will be prompted to create them at this time.
 
-* At this point, the user can start to scan the barcodes into the slots.
+* You are now ready to scan the barcodes into the box positions.
 
 * The user may need to highlight the target slot by clicking the "Tab" or positioning the cursor in it.
 
