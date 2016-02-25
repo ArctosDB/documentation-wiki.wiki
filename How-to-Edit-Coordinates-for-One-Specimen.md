@@ -2,7 +2,7 @@
 
 Specimens may have two types of coordinates: verbatim locality coordinates, and specific locality coordinates. Verbatim locality coordinates are coordinates that were assigned by the original collector; they are not used to map the specimens and they are tied exclusively to the collecting event. Specific locality coordinates may or may not be assigned to the original collector; they are used to map the specimens and they are tied exclusively to the locality. In other words, the locality of a specimen as it appears on maps and the results page is that of the specific locality only.
 
-It is important to know that specimens are directly tied to collecting events, and it is the collecting events (not specimens!) that are directly tied to specific localities. As such, you can only edit verbatim locality coordinates directly through the collecting event page, at which point all specimens tied to the collecting event will also have their verbatim locality coordinates edited accordingly. If you want to edit the specific locality coordinates, you must do that through the Edit Locality page.
+It is important to know that specimens are directly tied to collecting events, and it is the collecting events (not specimens!) that are directly tied to specific localities. As such, you can only edit verbatim locality coordinates directly through the "Edit Collecting Event" page, at which point all specimens tied to the collecting event will also have their verbatim locality coordinates edited accordingly. If you want to edit the specific locality coordinates, you must do that through the "Edit Locality" page.
 
 ***
 
