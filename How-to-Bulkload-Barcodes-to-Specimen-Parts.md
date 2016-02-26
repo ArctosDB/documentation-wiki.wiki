@@ -1,5 +1,7 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
+(Based on a guide initally developed by April Payne, Northern Michigan University)
+
 This page describes how to bulkload barcodes to specimen parts. Note that the barcodes you wish to assign must first be made into containers BEFORE you assign them to specimen parts. (See the “Making Containers” page in How To Arctos). 
 
 To begin, use the Arctos drop-down menus to select Enter Data > Batch Tools > Parts >> Containers
