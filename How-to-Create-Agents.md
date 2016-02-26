@@ -1,5 +1,7 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
+(Based on a guide initally developed by April Payne, Northern Michigan University)
+
 **Making a New Agent:**
 
 Manage Data > Agents
