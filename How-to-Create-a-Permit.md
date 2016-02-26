@@ -13,6 +13,7 @@ Type all or part of the name of the agent (person or organization) issuing the p
 Type all or part of the name of the agent (person or organization) of the permitee push the TAB key. As above, an agent profile must already exist in order to populate this field.
  
 **Contact Person**
+
 Indicate an agent (person) within the organization issuing the permit.
 
 **Issued Date**
@@ -24,6 +25,7 @@ Enter the date the permit was issued (e.g., when permit activities are authorize
 Enter the date the permit was renewed. Use YYYY-MM-DD format.
 
 **Expiration Date**
+
 Enter the date on which permit activities are no longer valid. Use YYYY-MM-DD format.
 
 **Permit Number**
@@ -46,7 +48,7 @@ Select type activity authorized by permit. Code table options include:
 
 Enter any applicable remarks regarding the permit (e.g., restrictions, when annual report is due, subpermittees)
 
-Click the "Save This Permit" button.
+Click the "Save This Permit" button to create the permit in Arctos.
 
 ### Add Permits to Accession or Loan Transactions
 
