@@ -12,11 +12,11 @@ Enter the URI for a thumbnail preview of the Media object in this field. If you 
 
 **MIME Type**
 
-Specify the [MIME TYPE](https://en.wikipedia.org/wiki/Media_type), which consists of a type and subtype, (e.g., “image/jpeg). Values are controlled by a code table.
+Specify the [MIME TYPE](https://en.wikipedia.org/wiki/Media_type), which consists of a type and subtype, (e.g., “image/jpeg"). Values are controlled by a code table.
 
 **Media Type**
 
-Select the kind of media you are creating from the code table. The **Media Type** field exists to categorize media whose MIME type is not sufficiently descriptive (e.g., an HTML image viewer application would have MIME_TYPE of ‘text/html’ and MEDIA_TYPE of ‘image').
+Select the kind of media you are creating from the code table (e.g., audio, image, video). The **Media Type** field exists to categorize media whose MIME type is not sufficiently descriptive (e.g., an HTML image viewer application would have MIME_TYPE of ‘text/html’ and MEDIA_TYPE of ‘image').
 
 **License**
 Select a value from the code table that describes permissions regarding copyright, use and distribution of related media. Code table includes Creative Commons licenses, institutional policies, and an Arctos Data Ownership and Use Policy.
