@@ -1,3 +1,4 @@
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/create.permit.JPG)
 Permits are documentation authorizing activities associated with **Accession** and **Loan** transactions. In general, permits are issued by governmental agencies, but letters authorizing collecting activities on private land can also be considered permits. Permits can can authorize any number of transactions, and any number of permits may be required for a given transaction.
 
 **NAVIGATION: Manage Data Menu → Transactions Menu → Create Permit**
@@ -50,6 +51,15 @@ Enter any applicable remarks regarding the permit (e.g., restrictions, when annu
 
 Click the "Save This Permit" button to create the permit in Arctos.
 
-### Add Permits to Accession or Loan Transactions
+### Add Permits to Accession or Loan Transactions![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/add.a.permit.button.JPG)
 
-When you create or edit a Loan or Accession, you will have the option to add Permit(s) to the transaction. Click on the "Add a Permit" button in edit screen. This will navigate you to a new permit search screen where you can query the permit(s) to be added to the transaction.
+When you create or edit a Loan or Accession in Arctos, you will have the option to add Permit(s) to the transaction. Click on the "Add a Permit" button in edit screen. This will navigate you to a new permit search screen where you can query the already-created permit(s) to be added to the transaction.
+
+### View Transactions Associated with Permits
+
+Navigate to the "Find Permit" screen **(Manage Data Menu → Transactions Menu → Find Permit)** and query an existing permit using the fields provided. A table will appear that allows you to view the transactions linked to the permit in list format.
+
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/permit_table.JPG)
+
+
+
