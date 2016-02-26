@@ -1,3 +1,5 @@
+(Based on a guide initally developed by April Payne, Northern Michigan University)
+
 ### Finding Loans
 
 Use the Arctos drop-down menus to select Manage Data > Transactions > Find Loan
