@@ -46,4 +46,4 @@ Relationship values:
 
 Summarize media through the Media Labels menu (e.g., aspect, subject, made date). Values are controlled by a code table. Note that text entered into the **Description** label field will be displayed below the image/media object as a title.
 
-Click "Create Media." The image will now be available in the record(s) specified in **Media Relationships** fields (you may have to refresh the page a few times before the media displays).
+Click the "Create Media" button. The image will now be available in the record(s) specified in **Media Relationships** fields (you may have to refresh the relevant page/wait a few minutes before the media displays).
