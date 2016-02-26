@@ -1,3 +1,5 @@
+(Based on a guide initally developed by April Payne, Northern Michigan University)
+
 ### **Bulkloading Specimen Data**
 
 **Enter Data > Bulkloader > Bulkload Builder**
