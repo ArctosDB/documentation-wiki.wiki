@@ -5,27 +5,33 @@ Permits are documentation authorizing activities associated with **Accession** a
 The following fields are available on the Create Permit page. All fields highlighted in yellow are **required**:
 
 **Issued By**
+
 Type all or part of the name of the agent (person or organization) issuing the permit and push the TAB key. If the agent’s name does not appear on the pick-list, carefully query the agent name using the agent search menu to be certain the person is not already profiled in Arctos under a different preferred name. If the agent does not have an existing profile in Arctos, see How to Create Agent documentation for instructions on creating a new agent profile.
 
 **Issued To**
+
 Type all or part of the name of the agent (person or organization) of the permitee push the TAB key. As above, an agent profile must already exist in order to populate this field.
  
 **Contact Person**
 Indicate an agent (person) within the organization issuing the permit.
 
 **Issued Date**
+
 Enter the date the permit was issued (e.g., when permit activities are authorized). Use YYYY-MM-DD format.
 
 **Renewed Date**
+
 Enter the date the permit was renewed. Use YYYY-MM-DD format.
 
 **Expiration Date**
 Enter the date on which permit activities are no longer valid. Use YYYY-MM-DD format.
 
 **Permit Number**
+
 Enter the permit number (any text string) issued by the permit agency
 
 **Permit Type**
+
 Select type activity authorized by permit. Code table options include:
 
 * import
@@ -37,6 +43,7 @@ Select type activity authorized by permit. Code table options include:
 * transport
 
 **Remarks**
+
 Enter any applicable remarks regarding the permit (e.g., restrictions, when annual report is due, subpermittees)
 
 Click the "Save This Permit" button.
