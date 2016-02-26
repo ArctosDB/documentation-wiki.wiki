@@ -71,6 +71,6 @@ Click the "Add Media" hypertext to link a URL or pdf of the publication to the r
 *Identify the media using the **Media Type** menu (i.e., "text")
 * Enter text that will display below the thumbnail of the publication media in the **Description** field.
 
-Click the "Create Publication" button.
+Click the "Create Publication" button. Now you can Search Publications to call up the publication details page to edit the publication or cite specimens.
 
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/publication_detail.JPG)
