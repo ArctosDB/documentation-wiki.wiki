@@ -1,6 +1,8 @@
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/create_publication.JPG)
+
 Create a profile for a Journal Article or other Publication type. Once a publication exists in Arctos, a citation can then be created to link the publication directly to a specimen record(s). Publications can also be linked to Projects.
 
-**Navigation: Search Menu → Publications/Projects → "New Publication" hypertext**
+### **Navigation: Search Menu → Publications/Projects → "New Publication" hypertext**
 
 **Digital Object Identifier (DOI)**
 
@@ -60,8 +62,9 @@ Click the "Create Publication" button to save. If you have not entered a DOI or 
 
 ## **Add Media to a Publication**
 
-Click the "Add Media" hypertext to link a URL or pdf of the publication to the record. Several Media fields will appear in order to link a publication URL or PDF to the record.
-* Enter the URI of the publication (a link to an article hosted by a specific journal, Biodiversity Heritage Library, etc.)
+Click the "Add Media" hypertext to link a URL or pdf of the publication to the record. Several Media fields will appear.
+
+* Enter the URI of the publication (e.g., a link to an article hosted by a specific journal or Biodiversity Heritage Library)
 **OR**
 * Click the "Upload" hypertext to browse for a PDF of the publication on your computer (be careful not to violate any copyright infringements)
 *Specify file type by using the **MIME Type** menu (i.e., "text/html")
@@ -69,3 +72,5 @@ Click the "Add Media" hypertext to link a URL or pdf of the publication to the r
 * Enter text that will display below the thumbnail of the publication media in the **Description** field.
 
 Click the "Create Publication" button.
+
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/publication_detail.JPG)
