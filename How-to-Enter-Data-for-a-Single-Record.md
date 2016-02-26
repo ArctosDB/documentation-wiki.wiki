@@ -1,3 +1,5 @@
+(Based on a guide initally developed by April Payne, Northern Michigan University)
+
 **Enter Data > Data Entry**
 
 It will bring you to a page where you can choose what collection to enter data into.
