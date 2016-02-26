@@ -1,14 +1,15 @@
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/create_media.JPG)
 Digital images and associated metadata can be related to records in Arctos through the Media function. When processing large volumes of images, it may be more efficient to use the Media Bulkloader rather than manually enter each media record through the Create Media screen.
 
 **NAVIGATION: Search Menu → Media → "Create Media" hypertext**
 
 **Media URI**
 
-Enter the Uniform Resource Identifier (URI) that finds the media object on the Internet (a URL is a common type of URI). URIs should be stable in order to avoid broken links. **Or**, click the "Upload" hypertext next to the URI field to browse and upload the image file directly from your computer.
+Enter the Uniform Resource Identifier (URI) that finds the media object on the Internet (a URL is a common type of URI). URIs should be stable in order to avoid broken links. **Or**, click the "Upload" hypertext next to the URI field to browse and upload the image file directly from your computer. Filesize should not exceed 500K.
 
 **Preview URI**
 
-Enter the URI for a thumbnail preview of the Media object in this field. If you are in the "Upload" window, browse your computer for a thumbnail file, or leave the **Preview URI** field blank in order to auto-generate a thumbnail preview of the large format image.
+Enter the URI for a thumbnail preview of the Media object in this field. If you are in the "Upload" window, browse your computer for a thumbnail file, or leave the **Preview URI** field blank in order to auto-generate a thumbnail preview of the large format image. Preview filesize should be well under 10K and scale to ~120ox, previews larger than 48K will NOT be displayed.
 
 **MIME Type**
 
@@ -26,7 +27,7 @@ Select a value from the code table that describes permissions regarding copyrigh
 Link the media to specimens, agents, projects, accessions, publications, etc. by selecting the relevant **Media Relationship** from the code table. This action will bring up a search box so that you may query the specific specimen record, agent, project, accession, publication etc. in which the media will display. **For example, to link media to a Specimen Record:**
 * select "shows cataloged_item" from the Media Relationships code table
 * In the search window that appears, enter and select the catalog number of the specimen record to be linked to the media and it will automatically populate the Media Relationships field.
-* **TIP:** Add multiple relationships by clicking the blue “Add Relationship” hypertext to display additional fields so that the same image or media object can be associated with multiple records
+* **TIP:** Add multiple relationships by clicking the blue “Add Relationship” hypertext to display additional fields so that the same image or media object can be associated with multiple records. However, create only necessary relationships (e.g., an image showing a specimen should have a relationship of “shows cataloged_item” but not “shows collecting_event” or “shows locality” or “documents accn,” all of which can be derived from the relationship to the cataloged item).
 
 Relationship values:
 
@@ -47,3 +48,6 @@ Relationship values:
 Summarize media through the Media Labels menu (e.g., aspect, subject, made date). Values are controlled by a code table. Note that text entered into the **Description** label field will be displayed below the image/media object as a title.
 
 Click the "Create Media" button. The image will now be available in the record(s) specified in **Media Relationships** fields (you may have to refresh the relevant page/wait a few minutes before the media displays).
+
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/media_examples.JPG)
+
