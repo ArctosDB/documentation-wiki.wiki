@@ -17,9 +17,11 @@ Select the basis of citation (e.g., voucher, holotype, basis of illustration). V
 Indicate the page number on which the specimen was first mentioned in the publication,
 
 **Citation Remarks**
+
 Record any relevant remarks. These will be displayed.
 
 **Find a Specimen**
+
 Use the fields to search for the specimen record to be cited (GUID or catalog number). Once you click the "Find Specimen" button, a "working with specimen" link to the record queried by the search appears. The identification data associated with this specimen record is populated into the Identification fields below.
 
 **Identification**
