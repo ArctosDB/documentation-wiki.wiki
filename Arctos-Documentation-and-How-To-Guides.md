@@ -144,6 +144,7 @@
 * Code Tables        
 
 **Permits (Transactions)**
+* [How to Create a Permit] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Permit)
 
 **Projects**
 
