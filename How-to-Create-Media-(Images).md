@@ -16,16 +16,16 @@ Specify the [MIME TYPE](https://en.wikipedia.org/wiki/Media_type), which consist
 
 **Media Type**
 
-Select the kind of media you are creating from the code table (e.g., audio, image, video). The **Media Type** field exists to categorize media whose MIME type is not sufficiently descriptive (e.g., an HTML image viewer application would have MIME_TYPE of ‘text/html’ and MEDIA_TYPE of ‘image').
+Select the kind of media you are creating from the code table (e.g., audio, image, video). The Media Type field exists to categorize media whose MIME type is not sufficiently descriptive (e.g., an HTML image viewer application would have MIME_TYPE of ‘text/html’ and MEDIA_TYPE of ‘image').
 
 **License**
 Select a value from the code table that describes permissions regarding copyright, use and distribution of related media. Code table includes Creative Commons licenses, institutional policies, and an Arctos Data Ownership and Use Policy.
 
 **Media Relationships**
 
-Link the media to specimens, agents, projects, accessions, publications, etc. by selecting the relevant **Media Relationship** from the code table. This action will bring up a search box so that you may query the specific specimen record, agent, project, accession, publication etc. in which the media will display. For example, to link media to a Specimen Record:
+Link the media to specimens, agents, projects, accessions, publications, etc. by selecting the relevant **Media Relationship** from the code table. This action will bring up a search box so that you may query the specific specimen record, agent, project, accession, publication etc. in which the media will display. **For example, to link media to a Specimen Record:**
 * select "shows cataloged_item" from the Media Relationships code table
-* In the search window that appears, enter the catalog number of the specimen record to be linked to the media and it will automatically populate the Media Relationships field.
+* In the search window that appears, enter and select the catalog number of the specimen record to be linked to the media and it will automatically populate the Media Relationships field.
 * **TIP:** Add multiple relationships by clicking the blue “Add Relationship” hypertext to display additional fields so that the same image or media object can be associated with multiple records
 
 Relationship values:
