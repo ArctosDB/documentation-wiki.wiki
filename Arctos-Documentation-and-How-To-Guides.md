@@ -127,7 +127,7 @@
 
 **Media/Documents**
 
-* Images
+* [How to Create Media (Images)](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Media-(Images))
 * Audio
 * UAM ES Imaging
 * Multi-Page Documents
