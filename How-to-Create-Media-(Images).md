@@ -1,4 +1,4 @@
-Digital images and associated metadata can be related to records in Arctos through the Media function. When processing large volumes of images, it may be more efficient to use the Media Bulkloader rather than manually enter each media record in the Create Media screen.
+Digital images and associated metadata can be related to records in Arctos through the Media function. When processing large volumes of images, it may be more efficient to use the Media Bulkloader rather than manually enter each media record through the Create Media screen.
 
 **NAVIGATION: Search Menu → Media → "Create Media" hypertext**
 
