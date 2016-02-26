@@ -65,6 +65,7 @@ Click the "Create Publication" button to save. If you have not entered a DOI or 
 Click the "Add Media" hypertext to link a URL or pdf of the publication to the record. Several Media fields will appear.
 
 * Enter the URI of the publication (e.g., a link to an article hosted by a specific journal or Biodiversity Heritage Library)
+
 **OR**
 * Click the "Upload" hypertext to browse for a PDF of the publication on your computer (be careful not to violate any copyright infringements)
 *Specify file type by using the **MIME Type** menu (i.e., "text/html")
