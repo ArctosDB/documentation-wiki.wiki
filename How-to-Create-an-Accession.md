@@ -1,5 +1,7 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
+(Based on a guide initally developed by April Payne, Northern Michigan University)
+
 An accession provides a way to organize specimens into related sets. Accessions can be created for any convenient purpose, but the most common use is to make one accession that encompasses the specimens collected through a specific project or source (e.g., a single collecting expedition, all salvaged specimens acquired during a given year, specimens received from an agency, all specimens associated with a single PhD project). This allows sets of specimens to be tracked easily (e.g., for reporting). NOTE: Some institutions use Accession Number in place of Catalog Number for a specific cataloged item. In Arctos, these numbers are not the same. There may be multiple cataloged items in a single accession. 
 
 **From the Arctos drop-down menus select Manage Data > Transaction > Create Accession** 
