@@ -1,3 +1,5 @@
+(Based on a guide initally developed by April Payne, Northern Michigan University)
+
 * Search for the specimen record you wish to edit and select the record from the search results.
 
 * From the specimen's data page you can edit each section of information by either clicking the small “edit” in the top right corner of each data section or by clicking the appropriate tab from the list above the specimen data.
