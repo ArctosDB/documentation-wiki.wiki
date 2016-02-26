@@ -1,5 +1,7 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
+(Based on a guide initally developed by April Payne, Northern Michigan University)
+
 * Search for the specimen record you wish to edit and select the record from the search results.
 
 * Click the “Other IDs” tab from the list of options above the specimen information boxes.
