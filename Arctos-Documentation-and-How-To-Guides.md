@@ -43,6 +43,8 @@
 
 **Citations**
 
+* [How to Create Citations](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Citations)
+
 **Collecting Event/Date**
 
 * [How to Create a New Collecting Event for a Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Collecting-Event-for-a-Locality)
