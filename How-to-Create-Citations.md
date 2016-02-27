@@ -1,4 +1,4 @@
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/manage_citations.jpg)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/manage_citations.jpg)
 
 Attach a specimen record to a publication via citation. **NOTE:** Before a specimen is cited, the Publication profile **must** already exist in Arctos. See How to Create a Publication for tutorial.
 
@@ -31,4 +31,4 @@ Use the fields to search for the specimen record to be cited (GUID or catalog nu
 
 The citation is now created and listed at the bottom of the screen under "Existing Citations" where it can be managed (deleted, edited, cloned). After refreshing/waiting a few minutes, you should see the citation and publication information in the associated specimen record(s).
 
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/citation_specimen_record.png)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/citation_specimen_record.png)
