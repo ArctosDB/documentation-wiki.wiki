@@ -19,9 +19,9 @@
 * Save the page!
 
 ## III. Add Images:
-* Give the image a URL: Go back out to GitHub Home and go to Code, find the folder named Tutorial_images, open the folder, and click "upload files".
-* Drag and drop the image.
-* Click on the desired image and copy the URL.
+* Give the image a URL: Go to the documentation-wiki tutorial_images folder (https://github.com/ArctosDB/documentation-wiki/tree/master/tutorial_images), and click the "upload files" button.
+* Drag and drop the image or browse your computer for the image(s) and click the "commit changes" button.
+* Click on the desired image to open it and copy the URL.
 * Go to the page where you want to add the image (see above), and click on the image icon above the text box. Insert the URL. Only the URL (not the image) will show up in the text box.
 * Hit the preview button.
 * Save the page! Note: if you start an entry, and need to add an image, make sure you save your text entry before you leave to go copy the URL.
