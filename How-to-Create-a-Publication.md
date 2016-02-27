@@ -1,4 +1,4 @@
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/create_publication.JPG)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/create_publication.JPG)
 
 Create a profile for a Journal Article or other Publication type. Once a publication exists in Arctos, a citation can then be created to link the publication directly to a specimen record(s). Publications can also be linked to Projects.
 
@@ -74,4 +74,4 @@ Click the "Add Media" hypertext to link a URL or pdf of the publication to the r
 
 Click the "Create Publication" button. Now you can Search Publications to call up the publication details page to edit the publication or cite specimens (e.g., Manage Citations).
 
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/publication_detail.JPG)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/publication_detail.JPG)
