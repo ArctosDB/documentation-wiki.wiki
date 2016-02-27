@@ -1,4 +1,4 @@
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
 Specimens may have two types of coordinates: verbatim locality coordinates, and specific locality coordinates. Verbatim locality coordinates are coordinates that were assigned by the original collector; they are not used to map the specimens and they are tied exclusively to the collecting event. Specific locality coordinates may or may not be assigned to the original collector; they are used to map the specimens and they are tied exclusively to the locality. In other words, the locality of a specimen as it appears on maps and the results page is that of the specific locality only.
 
