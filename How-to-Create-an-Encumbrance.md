@@ -5,7 +5,7 @@ Encumbrances restrict certain aspects of specimen/lot records from the public vi
 
 **Create an Encumbrance**
 
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/create_encumbrance.jpg)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/create_encumbrance.jpg)
 
 * From the Encumbrances screen, click on the “Create an Encumbrance” hyperlink at the top of the page.
 * Enter the person or organization requesting an Encumbrance into the **Encumbering Agent** field (required).
