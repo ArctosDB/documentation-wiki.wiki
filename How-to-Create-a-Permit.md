@@ -60,7 +60,7 @@ When you create or edit a Loan or Accession in Arctos, you will have the option 
 
 Navigate to the "Find Permit" screen **(Manage Data Menu → Transactions Menu → Find Permit)** and query an existing permit using the fields provided. A table will appear that allows you to view the transactions linked to the permit in list format.
 
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/permit_table.JPG)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/permit_table.JPG)
 
 
 
