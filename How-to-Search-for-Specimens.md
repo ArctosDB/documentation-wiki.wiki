@@ -1,4 +1,4 @@
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
 ### **1. Conducting a Search**
 
