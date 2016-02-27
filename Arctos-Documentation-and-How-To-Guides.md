@@ -1,4 +1,4 @@
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
 **Accessions (Transactions)**
 * [How to Create an Accession](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Accession)
