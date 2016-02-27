@@ -1,4 +1,4 @@
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
 There are many types of containers possible in Arctos. This guide walks you through the steps of creating a freezer box as a new container. This is the first step before you can scan barcoded tissues into Arctos.
 
