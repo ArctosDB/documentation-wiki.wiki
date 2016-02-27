@@ -151,6 +151,7 @@
 **Projects**
 
 **Publications**
+* [How to Create a Publication] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Publication)
 
 **Relationships**
 
