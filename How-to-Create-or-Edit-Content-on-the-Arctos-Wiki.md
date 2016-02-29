@@ -1,4 +1,4 @@
-![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
 There are two kinds of content on the ArctosDB documentation-wiki site:
 1. Documentation, which describes specific data tables and/or types and defines data fields
