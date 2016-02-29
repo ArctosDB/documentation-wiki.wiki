@@ -1,12 +1,12 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
-There are two kinds of content on the ArctosDB documentation-wiki site:
+There are two kinds of content on the Arctos wiki site:
 * Documentation, which describes specific data tables and/or types and defines data fields
 * "How-to Guides," which provide step-by-step instructions on how to do specific tasks in Arctos.
 
-Arctos Documentation and "How-to Guides" can be created or edited by anyone who is a member of the ArctosDB "Users" team. That team has "write" access to the ArctosDB/documentation-wiki repository in GitHub. Anyone can view the content, but you need to be added to the "Users" team by an ArctosDB administrator in order to make changes. 
+Arctos Documentation and "How-to Guides" can be created or edited by anyone who is a member of the ArctosDB "Users" team (see "[How to Use GitHub for Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Use-Github-for-Arctos)"). That team has "write" access to the ArctosDB/documentation-wiki repository in GitHub. Anyone can view the content, but you need to be added to the "Users" team by an ArctosDB administrator in order to make changes.
 
-Curators/Collection Managers who want the ability to create or edit Documentation and "How-to Guides" should contact Carla Cicero (ccicero@berkeley.edu) and Dusty McDonald (dustymc@gmail.com) in order to be added to the "Users" team. We encourage Curators/Collection Managers to engage students in writing "How-to Guides." However, students will not be able to post them to the wiki site; instead, they will need to submit the content to a member of the ArctosDB "Users" team (e.g., their supervisor) who can then post the content.
+Curators/Collection Managers who want the ability to create or edit Documentation and "How-to Guides" should contact dustymc@gmail.com and ccicero@berkeley.edu and in order to be added to the "Users" team. We encourage Curators/Collection Managers to engage students in writing "How-to Guides." However, students will not be able to post them to the wiki site; instead, they will need to submit the content to a member of the ArctosDB "Users" team (e.g., their supervisor) who can then post the content.
 
 ## I. Create New Text:
 * Login to GitHub.
