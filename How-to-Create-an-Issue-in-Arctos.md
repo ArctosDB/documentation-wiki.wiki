@@ -1,6 +1,6 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
-**The Issue Process: How to Make Arctos Work for You
+**The Issue Process: How to Make Arctos Work for You**
 Improvements to Arctos can come from any Arctos user. Suggested improvements can include simple coding bug fixes, the addition/deletion of data fields or menu items, new forms/buttons/functions to streamline collection processes - anything that will help Arctos users better manage and access Arctos data/specimens/objects.
 
 Changes to Arctos are submitted, discussed, prioritized, and tracked to completion using [Issues in GitHub](https://github.com/ArctosDB/arctos/issues). Once an Issue is created it will be reviewed by the Arctos Working Group. Issues that do not require a discussion (bug fixes or broken forms/functions) will be resolved by Arctos programmers. An Issue requiring discussion will be considered by the Arctos Workinig Group, the Issue author, and other interested users - Issues and discussions are open to all. The discussion of an Issue occurs within the comments of the Issue.
