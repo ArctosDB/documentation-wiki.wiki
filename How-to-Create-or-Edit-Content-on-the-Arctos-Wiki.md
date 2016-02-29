@@ -1,17 +1,23 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
+There are two kinds of content on the ArctosDB documentation-wiki site: (1) Documentation, which describes specific data tables and/or types and defines data fields; and "How-to Guides," which provide step-by-step instructions on how to do specific tasks in Arctos.
+
+Arctos Documentation and "How-to Guides" can be created or edited by anyone who is a member of the ArctosDB "Users" team. That team has "write" access to the ArctosDB/documentation-wiki repository in GitHub. Anyone can view the content, but you need to be added to the "Users" team by an ArctosDB administrator in order to make changes. 
+
+Curators/Collection Managers who want the ability to create or edit Documentation and "How-to Guides" should contact Carla Cicero (ccicero@berkeley.edu) and Dusty McDonald (dustymc@gmail.com) in order to be added to the "Users" team. We encourage Curators/Collection Managers to engage students in writing "How-to Guides." However, students will not be able to post them to the wiki site; instead, they will need to submit the content to a member of the ArctosDB "Users" team (e.g., their supervisor) who can then post the content.
+
 ## I. Create New Text:
-* Login to GitHub. You Need to be a member of the "Users" team, which has access to the documentation repository. File an issue on GitHub to gain access. 
+* Login to GitHub.
 * Go to the [documentation-wiki repository](https://github.com/ArctosDB/documentation-wiki/wiki).
 * Click "Create Page" in upper right.
-* Give the page a title. All "How-to Guide" titles should start with "How to .." to distinguish tutorials from other Arctos documentation. Keep titles short and avoid punctuation or special characters because the page title is used to format the URL.
+* Give the page a title. All "How-to Guide" titles should start with "How to .." to distinguish tutorials from other Arctos documentation. Keep titles short and avoid punctuation or special characters (e.g., commas, colons, dashes, slashes, etc.) because the page title is used to format the URL.
 * Using the text box, create your new content. Use the icon edit tools and headers (h1,h2 etc) at the top of the text box. Edit mode should be "Markdown" (see [Markdown definition](https://en.wikipedia.org/wiki/Markdown) and [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). Click on the help (question mark) icon to get some suggestions for doing headers, lists etc.
 * Add the Arctos header to all new Wiki Pages by entering the Arctos banner at the top of the text page (before your content). The file is found at /github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png. See instructions below for adding an image. You can also go to a page that already has the banner, edit the page, and copy the code containing the banner file at the top of the text box. Then insert that code at the top of the text box for the new page.
 * Save the page!
-* Add a link to the new page from the "[Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides)" page (alphabetically). The linked page will automatically show up in the sidebar. The title on the guides page should be the same as the title of the new page.
+* Add a link to the new page from the "[Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides)" page (alphabetically). The linked page will automatically show up in the sidebar. The title on the index page should be the same as the title of the new page.
 
 ## II. Edit Existing Content:
-* Login to GitHub. You Need to have Owner privileges; file an issue on GitHub to gain access.
+* Login to GitHub.
 * Go to the [documentation-wiki repository](https://github.com/ArctosDB/documentation-wiki/wiki).
 * Find the page you want to edit.
 * Click on "Edit" in the upper right.
