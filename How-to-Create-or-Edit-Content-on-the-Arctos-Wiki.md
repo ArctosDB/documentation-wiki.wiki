@@ -1,7 +1,7 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
 ## I. Create New Text:
-* Login to GitHub. You Need to have Owner privileges; file an issue on GitHub to gain access. 
+* Login to GitHub. You Need to be a member of the "Users" team, which has access to the documentation repository. File an issue on GitHub to gain access. 
 * Go to the [documentation-wiki repository](https://github.com/ArctosDB/documentation-wiki/wiki).
 * Click "Create Page" in upper right.
 * Give the page a title. All "How-to Guide" titles should start with "How to .." to distinguish tutorials from other Arctos documentation. Keep titles short and avoid punctuation or special characters because the page title is used to format the URL.
