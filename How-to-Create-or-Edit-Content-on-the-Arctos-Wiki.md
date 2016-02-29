@@ -1,6 +1,8 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
-There are two kinds of content on the ArctosDB documentation-wiki site: (1) Documentation, which describes specific data tables and/or types and defines data fields; and "How-to Guides," which provide step-by-step instructions on how to do specific tasks in Arctos.
+There are two kinds of content on the ArctosDB documentation-wiki site:
+1. Documentation, which describes specific data tables and/or types and defines data fields
+2. "How-to Guides," which provide step-by-step instructions on how to do specific tasks in Arctos.
 
 Arctos Documentation and "How-to Guides" can be created or edited by anyone who is a member of the ArctosDB "Users" team. That team has "write" access to the ArctosDB/documentation-wiki repository in GitHub. Anyone can view the content, but you need to be added to the "Users" team by an ArctosDB administrator in order to make changes. 
 
