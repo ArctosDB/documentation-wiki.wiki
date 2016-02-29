@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
+
 **What is GitHub?**
 
 * GitHub was made as a collaborative environment for developers. But don't let that scare you. People use GitHub for all sorts of things. You don't have to be a developer to use GitHub.
