@@ -16,7 +16,7 @@
 
 **What You Can Do in GitHub**
 
-* Anyone can view, post, or comment on an Arctos issue (https://github.com/ArctosDB/arctos/issues). You do not need special permissions to do this. Without special permissions, however, you cannot label an issue, close an issue, assign an issue to another person, or assign a milestone to an issue.
+* Anyone can view, post, or comment on an issue (https://github.com/ArctosDB/arctos/issues). You do not need special permissions to do this. Without special permissions, however, you cannot label an issue, close an issue, assign an issue to another person, or assign a milestone to an issue.
 
 * Curators/Collection Managers may request permission to become a member of the "Users" team in order to create and/or edit [Documentation and How-to Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides). To become a member of this team, send an email with your GitHub username to dustymc@gmail.com and ccicero@berkeley.edu. See [instructions](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-or-Edit-Content-on-the-Arctos-Wiki) on how to create and/or edit content in the documentation-wiki repository.
 
