@@ -28,7 +28,11 @@
 
  * Assign an "Assignee" - When filing an issue, leave Assignee blank. It's fair game for everyone to ignore "assigned" issues.
 
- * Assign a [Milestone](https://github.com/ArctosDB/arctos/milestones). Every Issue should be assigned one of the following Milestones.
+ * Assign a [Milestone](https://github.com/ArctosDB/arctos/milestones). Every Issue should be assigned a Milestone (see Guidance below).
+
+ * Assign a Label to an Issue.
+
+ * Change the Status of an Issue. All resolved Issues should be marked as Closed.
 
 **Guidance on Assigning Milestones**
 
@@ -38,8 +42,7 @@
 * Wish List: Major development, or development requiring major funding.
 * Wont Fix: The Issue has closed without action. Leave verbose comments when using this.
 
-#### Status
-Please mark all resolved Issues as Closed.
+
 
 ### [Labels](https://github.com/ArctosDB/arctos/labels)
 Note that the some of the functionality built into Labels at Google Code has been replaced by Milestones.
