@@ -66,9 +66,9 @@
 
 * Functional Labels
 
-* Assign **Function-Thing** labels to help categorize Issues
+ * There are different kinds of "Function-Thing" labels to help categorize Issues. For example, an Issue on how Arctos functions with regard to places or events (including georeferencing) should be assigned a "Function-Locality/Event/Georeferencing" Label.
 
-#### Useful Filters
+**Useful Filters**
 
 Please note: These links are listed roughly in the order in which developers will encounter them. If your issues are not where you want them to be, add or change metadata.
 
