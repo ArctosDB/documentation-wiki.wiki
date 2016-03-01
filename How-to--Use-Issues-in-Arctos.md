@@ -30,7 +30,7 @@
 
  * Assign a [Milestone](https://github.com/ArctosDB/arctos/milestones). Every Issue should be assigned a Milestone (see Guidance below).
 
- * Assign a Label to an Issue.
+ * Assign a [Labels](https://github.com/ArctosDB/arctos/labels) to an Issue (see Guidance below).
 
  * Change the Status of an Issue. All resolved Issues should be marked as Closed.
 
@@ -42,26 +42,21 @@
 * Wish List: Major development, or development requiring major funding.
 * Wont Fix: The Issue has closed without action. Leave verbose comments when using this.
 
+**Guidance on Assigning Labels**
 
+* Priority Labels
 
-### [Labels](https://github.com/ArctosDB/arctos/labels)
-Note that the some of the functionality built into Labels at Google Code has been replaced by Milestones.
+ * Priority-Critical: Issue is causing major problems; corrupting data, crashing servers, etc.
+ * Priority-High: Issue is actively preventing progress.
+ * Priority-Normal: Standard Issue
+ * Priority-Low: Needs fixed/implemented/discussed, eventually.
 
-#### Priority Labels
+* Classification Labels
 
-* Priority-Critical: Issue is causing major problems; corrupting data, crashing servers, etc.
-* Priority-High: Issue is actively preventing progress.
-* Priority-Normal: Standard Issue
-* Priority-Low: Needs fixed/implemented/discussed, eventually.
+ * Type-Form/Function: Frontend Issue that has to do with either an interface form or specific functionality of Arctos. These types of Issues may include: Bug - defective code (e.g., the "save" button does not save); Enhancement - a request for additional or improved functionality (e.g., an idea for improving efficiency); Performance - a request for tuning (e.g., a query times out).
+ * Type-Data/Database: Backend Issue that refers either to specific data (e.g., data migration issue, code table spelling error) or the database itself (e.g., data table structure, security, etc.).
 
-#### Classification Labels
-
-* Type-Bug: Issue is related to defective existing code. Example: The "save" button does not.
-* Type-Enhancement: Issue is a request for additional or improved functionality. Example: An idea for improving efficiency; a new type of data.
-* Type-Performance: Issue is a request for tuning. Example: An important query times out.
-* Type-Data: Issue refers to data, not application. Example: A spelling error in a code table is found.
-
-#### Functional Labels
+* Functional Labels
 
 * Assign **Function-Thing** labels to help categorize Issues
 
