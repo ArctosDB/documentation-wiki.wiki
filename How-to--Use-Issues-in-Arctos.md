@@ -16,7 +16,17 @@
 
 * Use this link <https://github.com/ArctosDB/arctos/issues/> to access Arctos Issues.
 
-* Search existing Issues to be certain your Issue does not already exist. If a similar Issue already exists you can comment on it. If you want to create a new Issue...
+* Search existing Issues to be certain your Issue does not already exist. If a similar Issue already exists you can comment on it.
+
+* If you want to create a new Issue, click the green "New Issue" button in the upper right of the Issues list. Enter a short but clear title, and a description of the Issue in the text box where it says "Leave a comment." Click "Submit new issue" to assign the new Issue a number.
+
+**Managing Issues**
+
+* Anyone can submit a new Issue or comment on an existing Issue, but that's about all that they can do.
+
+* Owners of the ArctosDB organization can manage Issues, meaning that they can do one of several things:
+
+ * Assign a Label
 
 #### Assignee
 When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
