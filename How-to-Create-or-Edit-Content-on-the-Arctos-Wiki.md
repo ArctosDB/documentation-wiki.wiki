@@ -8,7 +8,8 @@ Arctos Documentation and "How-to Guides" can be created or edited by anyone who 
 
 Curators/Collection Managers who want the ability to create or edit Documentation and "How-to Guides" should contact dustymc@gmail.com and ccicero@berkeley.edu in order to be added to the "Users" team. We encourage Curators/Collection Managers to engage students in writing "How-to Guides." However, students will not be able to post them to the wiki site; instead, they will need to submit the content to a member of the ArctosDB "Users" team (e.g., their supervisor) who can then post the content.
 
-## I. Create New Text:
+**Create New Text**
+
 * Login to GitHub.
 * Go to the [documentation-wiki repository](https://github.com/ArctosDB/documentation-wiki/wiki).
 * Click "Create Page" in upper right.
