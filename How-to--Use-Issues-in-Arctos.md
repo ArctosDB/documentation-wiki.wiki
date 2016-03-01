@@ -36,8 +36,8 @@
 
 **Guidance on Assigning Milestones**
 
-* Needs Discussion: The path to implementation is unclear and requires discussion by involved parties, the Advisory Committee, and/or the Arctos Group.
-* Next Task: The development needed is well-defined and accepted; just needs code written.  __Developers are unlikely to look at anything else, so please open or participate in discussions to help get the Issues important to you categorized here.__ Everything under this Milestone should have a Priority label; please add one if necessary.
+* Needs Discussion: The path to implementation is unclear and requires discussion by involved parties, the Arctos Working Group, and/or the Arctos Group.
+* Next Task: The development needed is well-defined and accepted; just needs code written.  Please open or participate in discussions to help get the Issues important to you categorized here. Everything under this Milestone should have a Priority label; please add one if necessary.
 * Active Development: Code is being written. Use this as development begins; make sure an Assignee is listed.
 * Wish List: Major development, or development requiring major funding.
 * Wont Fix: The Issue has closed without action. Leave verbose comments when using this.
