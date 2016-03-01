@@ -50,13 +50,13 @@
 
 * Priority Labels
 
- * Priority-Critical: Issue is causing major problems; corrupting data, crashing servers, etc.
+ * _Priority-Critical_: Issue is causing major problems; corrupting data, crashing servers, etc.
 
- * Priority-High: Issue is actively preventing progress.
+ * _Priority-High_: Issue is actively preventing progress.
 
- * Priority-Normal: Standard Issue
+ * _Priority-Normal_: Standard Issue
 
- * Priority-Low: Needs fixed/implemented/discussed, eventually.
+ * _Priority-Low_: Needs fixed/implemented/discussed, eventually.
 
 * Classification Labels
 
