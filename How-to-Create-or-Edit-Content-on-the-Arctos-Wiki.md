@@ -19,7 +19,8 @@ Curators/Collection Managers who want the ability to create or edit Documentatio
 * Save the page!
 * Add a link to the new page from the "[Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides)" page (alphabetically). The linked page will automatically show up in the sidebar. The title on the index page should be the same as the title of the new page.
 
-## II. Edit Existing Content:
+**Edit Existing Content**
+
 * Login to GitHub.
 * Go to the [documentation-wiki repository](https://github.com/ArctosDB/documentation-wiki/wiki).
 * Find the page you want to edit.
@@ -27,7 +28,8 @@ Curators/Collection Managers who want the ability to create or edit Documentatio
 * Make your changes on the page. DO NOT EDIT a title because that will change the URL and thus affect linked pages.
 * Save the page!
 
-## III. Add Images:
+**Add Images**
+
 * Give the image a URL: Go to the documentation-wiki tutorial_images folder (https://github.com/ArctosDB/documentation-wiki/tree/master/tutorial_images), and click the "upload files" button.
 * Drag and drop the image or browse your computer for the image(s) and click the "commit changes" button.
 * Click on the desired image to open it and copy the URL.
@@ -35,7 +37,8 @@ Curators/Collection Managers who want the ability to create or edit Documentatio
 * Hit the preview button.
 * Save the page! Note: if you start an entry, and need to add an image, make sure you save your text entry before you leave to go copy the URL.
 
-## IV. Add Videos:
+**Add Videos**
+
 * Create a YouTube Video using the Arctos login: arctos.database@gmail.com. 
 * Email the database administrator for the password.
 * Add the link to the page.
