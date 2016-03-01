@@ -34,7 +34,7 @@
 
  * Change the Status of an Issue. All resolved Issues should be marked as Closed.
 
-**Guidance on Assigning Milestones**
+**Guidance on Assigning [Milestones](https://github.com/ArctosDB/arctos/milestones)**
 
 * _Needs Discussion_: The path to implementation is unclear and requires discussion by involved parties, the Arctos Working Group, and/or the broader Arctos Group. If an Issue is important to you, you should participate in these discussions.
 
@@ -46,7 +46,7 @@
 
 * _Wont Fix_: The Issue has closed without action. Leave verbose comments when using this.
 
-**Guidance on Assigning Labels**
+**Guidance on Assigning [Labels](https://github.com/ArctosDB/arctos/labels)**
 
 * Priority Labels
 
