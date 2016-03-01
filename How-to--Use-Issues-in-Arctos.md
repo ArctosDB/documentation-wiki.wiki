@@ -30,7 +30,7 @@
 
  * Assign a [Milestone](https://github.com/ArctosDB/arctos/milestones). Every Issue should be assigned a Milestone (see Guidance below).
 
- * Assign a [Labels](https://github.com/ArctosDB/arctos/labels) to an Issue (see Guidance below).
+ * Assign a [Label](https://github.com/ArctosDB/arctos/labels) to an Issue (see Guidance below).
 
  * Change the Status of an Issue. All resolved Issues should be marked as Closed.
 
