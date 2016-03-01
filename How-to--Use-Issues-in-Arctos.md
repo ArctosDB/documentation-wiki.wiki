@@ -2,12 +2,17 @@
 
 **The Issue Process: How to Make Arctos Work for You**
 
-Improvements to Arctos can come from any Arctos user. Suggested improvements can include simple coding bug fixes, the addition/deletion of data fields or menu items, new forms/buttons/functions to streamline collection processes - anything that will help Arctos users better manage and access Arctos data/specimens/objects.
+* Improvements to Arctos can come from any Arctos user. Suggested improvements can include simple coding bug fixes, the addition/deletion of data fields or menu items, new forms/buttons/functions to streamline collection processes - anything that will help Arctos users better manage and access Arctos data/specimens/objects.
 
-Changes to Arctos are submitted, discussed, prioritized, and tracked to completion using [Issues in GitHub](https://github.com/ArctosDB/arctos/issues). Once an Issue is created it will be reviewed by the Arctos Working Group. Issues that do not require a discussion (bug fixes or broken forms/functions) will be resolved by Arctos programmers. An Issue requiring discussion will be considered by the Arctos Workinig Group, the Issue author, and other interested users - Issues and discussions are open to all. The discussion of an Issue occurs within the comments of the Issue.
+* Changes to Arctos are submitted, discussed, prioritized, and tracked to completion using [Issues in GitHub](https://github.com/ArctosDB/arctos/issues). Once an Issue is created it will be reviewed by the Arctos Working Group. 
 
-#### How to File an Issue
-To file an Issue you will need to create a username and login to Github. Login to GitHub and use this link <https://github.com/ArctosDB/arctos/issues/> to access Arctos Issues. Search existing Issues to be certain your Issue does not already exist.
+* Issues that do not require a discussion (bug fixes or broken forms/functions) will be resolved by Arctos programmers. 
+
+* An Issue requiring discussion will be considered by the Arctos Workinig Group, the Issue author, and other interested users - Issues and discussions are open to all. The discussion of an Issue occurs within the comments of the Issue.
+
+**How to File an Issue**
+
+* To file an Issue you will need to create a username and login to Github (see "[How to Use GitHub for Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Use-Github-for-Arctos)"). Login to GitHub and use this link <https://github.com/ArctosDB/arctos/issues/> to access Arctos Issues. Search existing Issues to be certain your Issue does not already exist.
 
 If a similar Issue already exists you can comment on it. If you want to create a new Issue...
 
