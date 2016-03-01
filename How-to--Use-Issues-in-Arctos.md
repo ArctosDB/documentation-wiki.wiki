@@ -30,7 +30,7 @@
 
  * Assign a [Milestone](https://github.com/ArctosDB/arctos/milestones). Every Issue should be assigned one of the following Milestones.
 
-** Guidance on Assigning Milestones**
+**Guidance on Assigning Milestones**
 
 * Needs Discussion: The path to implementation is unclear and requires discussion by involved parties, the Advisory Committee, and/or the Arctos Group.
 * Next Task: The development needed is well-defined and accepted; just needs code written.  __Developers are unlikely to look at anything else, so please open or participate in discussions to help get the Issues important to you categorized here.__ Everything under this Milestone should have a Priority label; please add one if necessary.
