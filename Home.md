@@ -5,6 +5,6 @@
 
 ### [How to Create or Edit Content on the Arctos Wiki](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-or-Edit-Content-on-the-Arctos-Wiki)
 
-### How to Make Arctos Work for You: Create an Issue
+### [How to Use Issues in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to--Use-Issues-in-Arctos)
 
 ### [Index to Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides)
