@@ -26,10 +26,12 @@
 
 * Owners of the ArctosDB organization can manage Issues, meaning that they can do one of several things:
 
- * Assign a Label
+ * Assign an "Assignee"
+
+  * When filing an issue, leave Assignee blank. It's fair game for everyone to ignore "assigned" issues.
 
 #### Assignee
-When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
+
 
 #### [Milestones](https://github.com/ArctosDB/arctos/milestones)
 Assign one of the following Milestones to every Issue. Adding Milestones to Issues lacking them should be a priority for everyone.
