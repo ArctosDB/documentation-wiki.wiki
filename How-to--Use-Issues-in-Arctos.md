@@ -24,13 +24,11 @@
 
 * Anyone can submit a new Issue or comment on an existing Issue, but that's about all that they can do.
 
-* Owners of the ArctosDB organization can manage Issues, meaning that they can do one of several things:
+* Owners of the ArctosDB organization can manage Issues, meaning that they can do one of several things: 
 
- * Assign an "Assignee"
+ * Assign an "Assignee" - When filing an issue, leave Assignee blank. It's fair game for everyone to ignore "assigned" issues.
 
-  * When filing an issue, leave Assignee blank. It's fair game for everyone to ignore "assigned" issues.
-
-#### Assignee
+ * Assign a [Milestone](https://github.com/ArctosDB/arctos/milestones)
 
 
 #### [Milestones](https://github.com/ArctosDB/arctos/milestones)
