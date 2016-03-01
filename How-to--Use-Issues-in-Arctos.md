@@ -30,11 +30,13 @@
 
  * Assign a [Milestone](https://github.com/ArctosDB/arctos/milestones). Every Issue should be assigned one of the following Milestones.
 
-1. Needs Discussion: The path to implementation is unclear and requires discussion by involved parties, the Advisory Committee, and/or the Arctos Group.
-1. Next Task: The development needed is well-defined and accepted; just needs code written.  __Developers are unlikely to look at anything else, so please open or participate in discussions to help get the Issues important to you categorized here.__ Everything under this Milestone should have a Priority label; please add one if necessary.
-1. Active Development: Code is being written. Use this as development begins; make sure an Assignee is listed.
-1. Wish List: Major development, or development requiring major funding.
-1. Wont Fix: The Issue has closed without action. Leave verbose comments when using this.
+** Guidance on Assigning Milestones**
+
+* Needs Discussion: The path to implementation is unclear and requires discussion by involved parties, the Advisory Committee, and/or the Arctos Group.
+* Next Task: The development needed is well-defined and accepted; just needs code written.  __Developers are unlikely to look at anything else, so please open or participate in discussions to help get the Issues important to you categorized here.__ Everything under this Milestone should have a Priority label; please add one if necessary.
+* Active Development: Code is being written. Use this as development begins; make sure an Assignee is listed.
+* Wish List: Major development, or development requiring major funding.
+* Wont Fix: The Issue has closed without action. Leave verbose comments when using this.
 
 #### Status
 Please mark all resolved Issues as Closed.
