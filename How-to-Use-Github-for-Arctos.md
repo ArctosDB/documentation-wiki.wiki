@@ -6,7 +6,7 @@
 
 **Why Use GitHub for Arctos?**
 
-* Arctos uses GitHub for a variety of things, including the code repository. For the general Arctos user, GitHub serves two important functions: (1) a place to post issues related to how Arctos functions (e.g., bugs, enhancements, etc.); and (2) a place to host the Documentation and "How-to Guides" that will help you function as an Arctos user or operator.
+* Arctos uses GitHub for a variety of things, including the code repository. For the general Arctos user, GitHub serves two important functions: (1) a place to post Issues related to how Arctos functions (e.g., bugs, enhancements, etc.); and (2) a place to host the Documentation and "How-to Guides" that will help you function as an Arctos user or operator.
 
 * Another reason to use GitHub is to receive notifications from [VertNet](http://vertnet.org). Arctos records can be searched through the [VertNet portal](http://portal.vertnet.org/search), and each record detail has a "Submit Data Issue" option. If a user clicks on this button, the issue will be posted to GitHub and the collection contact for that record will be notified via email. The contact can then respond to the issue either directly in email or via GitHub. **IMPORTANT NOTE:** In order to receive these notifications, your GitHub account needs to be added to the VertNet repository for your collection. For more information on GitHub and VertNet, read the [VertNet Guide to Issue Tracking](http://vertnet.org/resources/issuetrackingguide.html).
 
@@ -18,7 +18,7 @@
 
 **What You Can Do in GitHub**
 
-* Anyone can view, post, or comment on an issue (https://github.com/ArctosDB/arctos/issues). You do not need special permissions to do this. Without special permissions, however, you cannot label an issue, close an issue, assign an issue to another person, or assign a milestone to an issue.
+* Anyone can view, post, or comment on an Issue (https://github.com/ArctosDB/arctos/issues). You do not need special permissions to do this. Without special permissions, however, you cannot label an issue, close an issue, assign an issue to another person, or assign a milestone to an issue.
 
 * Curators/Collection Managers may request permission to become a member of the "Users" team in order to create and/or edit [Documentation and How-to Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides). To become a member of this team, send an email with your GitHub username to dustymc@gmail.com and ccicero@berkeley.edu. See [instructions](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-or-Edit-Content-on-the-Arctos-Wiki) on how to create and/or edit content in the documentation-wiki repository.
 
