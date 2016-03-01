@@ -12,9 +12,11 @@
 
 **How to File an Issue**
 
-* To file an Issue you will need to create a username and login to Github (see "[How to Use GitHub for Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Use-Github-for-Arctos)"). Login to GitHub and use this link <https://github.com/ArctosDB/arctos/issues/> to access Arctos Issues. Search existing Issues to be certain your Issue does not already exist.
+* You need to create a username and login to Github (see "[How to Use GitHub for Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Use-Github-for-Arctos)") to file an Issue.
 
-If a similar Issue already exists you can comment on it. If you want to create a new Issue...
+* Use this link <https://github.com/ArctosDB/arctos/issues/> to access Arctos Issues.
+
+* Search existing Issues to be certain your Issue does not already exist. If a similar Issue already exists you can comment on it. If you want to create a new Issue...
 
 #### Assignee
 When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
