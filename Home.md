@@ -10,4 +10,3 @@
 
 ### [Index to Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Arctos-Documentation-and-How-To-Guides)
 
-If you are looking for Documentation and other information on Arctos Collaborative Collection Management Solution, visit our extensive [Arctosdb.org](Arctosdb.org) site. 
