@@ -64,7 +64,7 @@
 **Documentation**
 
 **Educational Resources**
-*[AIM-UP Modules](https://github.com/ArctosDB/documentation-wiki/wiki/How-To-Access-AIM-UP-Educational-Modules)
+* [AIM-UP Modules](https://github.com/ArctosDB/documentation-wiki/wiki/How-To-Access-AIM-UP-Educational-Modules)
 * Beringian Plant Distributions Activity
 
 **Georeferencing**
