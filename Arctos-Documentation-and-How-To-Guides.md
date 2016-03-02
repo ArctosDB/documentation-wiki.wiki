@@ -82,6 +82,7 @@
 **Identifiers**
 
 * [How to Edit Catalog Numbers for Individual Specimens](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Catalog-Numbers-for-Individual-Specimens)
+* [How to choose the proper other identifier type](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-choose-the-proper-other-identifier-type)
 
 * GUID
 
