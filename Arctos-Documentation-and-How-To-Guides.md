@@ -79,6 +79,8 @@
 
 **Identifications**
 
+* [How to use complex Identifications](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-use-complex-Identifications)
+
 **Identifiers**
 
 * [How to Edit Catalog Numbers for Individual Specimens](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Catalog-Numbers-for-Individual-Specimens)
