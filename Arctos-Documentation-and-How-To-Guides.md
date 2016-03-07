@@ -184,7 +184,7 @@
 
 * [How to Find and Edit Loans](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Find-and-Edit-Loans)
     
-* Permits
+* [How to Create a Permit] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Permit)
 
 **Troubleshooting/ Errors - Understanding Arctos**
 
