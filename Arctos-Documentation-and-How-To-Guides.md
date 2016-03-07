@@ -142,9 +142,7 @@
 
 **Parts**
 
-* Add
-
-* Edit
+* [How to Create and Edit Parts] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-and-Edit-Parts)
 
 * Bulkload
 
