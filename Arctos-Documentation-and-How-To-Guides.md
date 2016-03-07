@@ -11,6 +11,8 @@
 
 **Attributes**
 
+* [How to Create and Edit Attributes](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-and-Edit-Attributes)
+
 **Authorities**
 
 **Barcoding/Object-tracking/Containers**
