@@ -92,7 +92,7 @@
 
 **Issue Creation and Tracking**
 
-* How to Make Arctos Work for You: Create an Issue
+* [How to Create and Manage Issues in GitHub] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to--Use-Issues-in-Arctos)
 
 **Labels**
 
