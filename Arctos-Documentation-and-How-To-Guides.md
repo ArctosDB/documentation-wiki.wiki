@@ -146,7 +146,7 @@
 
 * Bulkload
 
-* Code Tables        
+* [Part Code Tables] (http://arctos.database.museum/info/ctDocumentation.cfm?table=CTSPECIMEN_PART_NAME)      
 
 **Permits (Transactions)**
 * [How to Create a Permit] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Permit)
