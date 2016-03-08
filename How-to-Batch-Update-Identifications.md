@@ -8,7 +8,7 @@ Batch update specimen identifications using the Manage Menu. The Manage Menu is 
 
 Query the records to be edited. ALL records that appear in the search results list will be batch-updated. Be sure to double-check the results and isolate only the records you wish to update, narrowing your search parameters if need be.
 
-# **Manage Identifications**
+## **Manage Identifications**
 
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/manage_identification_2.jpg)
 
