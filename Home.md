@@ -17,6 +17,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 
 **Accessions (Transactions)**
 * [How to Create an Accession](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Accession)
+* [How to Batch Update Accessions] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Accessions)
 
 **Agent**
 
@@ -40,8 +41,9 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
 **Batch Updates (Manage dropdown)**
-* [How to Batch Update Identifications] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Identifications)
+* [How to Batch Update Accessions] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Accessions)
 * [How to Batch Update Agents] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Agents)
+* [How to Batch Update Identifications] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Identifications)
 
 **Bulkloading**
 
