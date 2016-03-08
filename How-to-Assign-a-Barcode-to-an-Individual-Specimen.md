@@ -2,7 +2,7 @@
 
 * Search for the specimen record you wish to edit and select the record from the search results.
 
-* From the specimen's data page you can edit each section of information by either clicking the small “edit” in the top right corner of each data section or by clicking the Parts tab from the list above the specimen data.
+* From the specimen's detail page you can edit each section of information by either clicking the small “edit” in the top right corner of each data section or by clicking the Parts tab on the detail page above the specimen data.
 
 * Enter the edit window for the Parts section. 
 
