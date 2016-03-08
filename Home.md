@@ -21,7 +21,6 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Agent**
 
 * [How to Create Agents](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents)
-
 * How to Create an Agent Address
 
 **Attributes**
@@ -33,15 +32,10 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Barcoding/Object-tracking/Containers**
 
 * [How to Assign a Barcode to an Individual Specimen](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Assign-a-Barcode-to-an-Individual-Specimen)
-
 * How to Assign Specimens to Positions Within a Container
-
 * [How to Create a Freezer Box Container](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Freezer-Box-Container)
-
 * [How to Create and Edit Containers](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-and-Edit-Containers)
-
 * [How to Install Tissue Cryovials into a Freezer Box](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)
-
 * [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
 **Batch Updates (Manage dropdown)**
