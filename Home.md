@@ -44,13 +44,9 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Bulkloading**
 
 * [How to Bulkload Specimen Data](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Specimen-Data)
-
 * [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
-
 * Relationships
-
 * Media
-
 * Other
 
 **Citations**
@@ -60,13 +56,12 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Collecting Event/Date**
 
 * [How to Create a New Collecting Event for a Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Collecting-Event-for-a-Locality)
+* [How to Edit Verbatim Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Verbatim-Locality)
 
 **Data Entry**
 
 * [How to Bulkload Specimen Data](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Specimen-Data)
-
 * [How to Enter Specimens in the Field](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Enter-Specimens-in-the-Field)
-
 * [How to Enter Data for a Single Record](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Enter-Data-for-a-Single-Record)
 
 **Delete/Encumber Records**
@@ -81,12 +76,9 @@ Here you will find documentation on how to make Arctos work better for you. We e
 
 **Georeferencing**
 
-* How to Create New Coordinates
-    
-* [How to Edit Coordinates and Max Error for a Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Coordinates-and-Max-Error-of-a-Locality)
-    
-* [How to Edit Coordinates for One Specimen](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Coordinates-for-One-Specimen)
-    
+* How to Create New Coordinates    
+* [How to Edit Coordinates and Max Error for a Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Coordinates-and-Max-Error-of-a-Locality)    
+* [How to Edit Coordinates for One Specimen](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Coordinates-for-One-Specimen)    
 * How to Use GEOLocate
 
 **Identifications**
@@ -98,49 +90,34 @@ Here you will find documentation on how to make Arctos work better for you. We e
 
 * [How to Edit Catalog Numbers for Individual Specimens](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Catalog-Numbers-for-Individual-Specimens)
 * [How to choose the proper other identifier type](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-choose-the-proper-other-identifier-type)
-
 * GUID
-
-**Issue Creation and Tracking**
-
-* [How to Create and Manage Issues in GitHub] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to--Use-Issues-in-Arctos)
 
 **Labels**
 
 **Locality**
 
-* Geology
-    
-* How to Use Google Fusion Tables
-    
+* Geology    
+* How to Use Google Fusion Tables    
 * Higher Geography
-
-* [How to Create a New Specific Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Specific-Locality)
-    
+* [How to Create a New Specific Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Specific-Locality)    
 * How to Edit a Specific Locality
-
 * [How to Merge Duplicate Localities](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Merge-Duplicate-Localities)
-
 * [How to Reassign Specimens to Another Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Reassign-Specimens-to-Another-Locality)
-
-* Verbatim Locality
+* [How to Edit Verbatim Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Verbatim-Locality)
 
 **Loans (Transactions)**
 
 * [How to Create a New Loan](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Loan)
-
 * [How to Find and Edit Loans](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Find-and-Edit-Loans)
 
 **Linking Data (External Links)**
 
 * GenBank
-
 * Redirects
 
 **Management Tools**
 
 * Specimen Record
-
 * Batch Updates
 
 **Media/Documents**
@@ -154,12 +131,11 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Parts**
 
 * [How to Create and Edit Parts] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-and-Edit-Parts)
-
 * Bulkload
-
-* [Part Code Tables] (http://arctos.database.museum/info/ctDocumentation.cfm?table=CTSPECIMEN_PART_NAME)      
+* [Part Code Tables] (http://arctos.database.museum/info/ctDocumentation.cfm?table=CTSPECIMEN_PART_NAME)  
 
 **Permits (Transactions)**
+
 * [How to Create a Permit] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Permit)
 
 **Projects**
@@ -174,27 +150,20 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Specimen Event**
 
 * How to Add Unaccepted Coordinates to Specimen Event
-
 * How to Clone a Specimen Event and a Locality
 
 **Specimen Search**
 
 * [How to Search for Specimens](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Search-for-Specimens)
-
 * Refine Widget
-
-* Taxonomy
-   
+* Taxonomy   
 * Identifications
 
 **Transactions**
 
 * [How to Create an Accession](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Accession)
-
 * [How to Create a New Loan](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Loan)
-
-* [How to Find and Edit Loans](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Find-and-Edit-Loans)
-    
+* [How to Find and Edit Loans](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Find-and-Edit-Loans)    
 * [How to Create a Permit] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Permit)
 
 **Troubleshooting/ Errors - Understanding Arctos**
@@ -202,7 +171,5 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Users** 
 
 * [How to Invite an Operator](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Invite-an-Operator)
-
-* Delete a User
-    
+* Delete a User    
 * User Role
