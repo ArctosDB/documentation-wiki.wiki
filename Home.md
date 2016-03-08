@@ -104,7 +104,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * How to Use Google Fusion Tables    
 * Higher Geography
 * [How to Create a New Specific Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Specific-Locality)    
-* How to Edit a Specific Locality
+* [How to Edit a Specific Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-a-Specific-Locality)
 * [How to Merge Duplicate Localities](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Merge-Duplicate-Localities)
 * [How to Reassign Specimens to Another Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Reassign-Specimens-to-Another-Locality)
 * [How to Edit a Verbatim Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-a-Verbatim-Locality)
