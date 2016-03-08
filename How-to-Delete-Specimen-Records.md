@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
+
 In order to delete a specimen record(s) in Arctos, you must first create an **Encumbrance**
 
 **NAVIGATION: Manage Date Menu → Metadata Menu → Encumbrances**
