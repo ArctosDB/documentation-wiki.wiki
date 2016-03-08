@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
+
 Batch update specimen identifications using the Manage Menu. The Manage Menu is an efficient alternative to using the "Taxa Tab" found in individual specimen records when needing to update multiple records at once. Query the specimen records in need of updating and use the **Manage... Identifications** tool to alter all specimen records returned in the search results. This action will add the new identification to each record as the current (accepted) determination and will display all previous identifications as a determination history list.
 
 **NOTE:** Only 1000 or so records may be managed in a single batch. Use this feature with caution before making large-scale changes to records in the database. 
