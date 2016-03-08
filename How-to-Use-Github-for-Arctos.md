@@ -22,7 +22,7 @@
 
 * Only people with administrative permissions can add new members. To do that, go to https://github.com/ArctosDB and click on "Invite someone" at the bottom of the People pane on the right of the window. Search by the person's GitHub username and enter it where prompted. Select the person to add. He/she will need to accept the membership invitation in order to become a member. When you invite someone, the default role is 'member' versus 'owner' which has more administrative privileges. 
 
-* Members who are assigned to the 'Users' team have access to the documentation wiki where they can create and edit Documentation and How-to Guides. They cannot invite other members, however, without additional administrative privileges.
+* Members who are assigned to the 'Users' team have access to the documentation wiki where they can create and edit [Documentation and How-to Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Index-to-Arctos-Documentation-and-How-To-Guides). They cannot invite other members, however, without additional administrative privileges.
 
 * If you want to receive notifications (e.g., data issues) from VertNet, your GitHub account needs to be added to the VertNet repository for your collection. For more information, read the [VertNet Guide to Issue Tracking](http://vertnet.org/resources/issuetrackingguide.html).
 
