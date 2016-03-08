@@ -26,17 +26,4 @@
 
 * If you want to receive notifications (e.g., data issues) from VertNet, your GitHub account needs to be added to the VertNet repository for your collection. For more information, read the [VertNet Guide to Issue Tracking](http://vertnet.org/resources/issuetrackingguide.html).
 
-**How to Navigate GitHub for Arctos**
-
-Github can have organizations and repositories. The Github organization that contains Arctos is called ArctosDB. Within that organization, there are multiple repositories that contain the code, issue list, and documentation. 
-
-* Arctos Code: [https://github.com/ArctosDB/arctos](https://github.com/ArctosDB/arctos) and [https://github.com/ArctosDB/DDL](https://github.com/ArctosDB/DDL)
-
-* Arctos Issues: [https://github.com/ArctosDB/arctos/issues](https://github.com/ArctosDB/arctos/issues)
-
-* Arctos Documentation and How-to Guides: [https://github.com/ArctosDB/documentation-wiki/wiki](https://github.com/ArctosDB/documentation-wiki/wiki)
-
-* Submissions for New Collections: [https://github.com/ArctosDB/jotform/issues](https://github.com/ArctosDB/jotform/issues)
-
-
 
