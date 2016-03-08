@@ -45,6 +45,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
 **Batch Updates (Manage dropdown)**
+* [How to Batch Update Identifications] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Identifications)
 
 **Bulkloading**
 
