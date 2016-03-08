@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
+
 Batch update Agents (collectors and preparators) using the Manage Menu. The Manage Menu is an efficient alternative to using the "Agents Tab" found in individual specimen records when needing to update multiple records at once. Agents can be added, deleted, or re-ordered using this feature. **Note:** Other types of agents (donors, determiners, loan contacts, etc.) cannot be globally edited, and must be individually updated record-by-record.
 
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/manage_agents_1.jpg)
