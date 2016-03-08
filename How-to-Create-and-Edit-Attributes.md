@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
+
 Create or Edit attributes within a specimen record.
 
 **NAVIGATION: from the specimen record, click on the Attributes Tab OR the "Edit" hypertext in the corner of the Attributes detail**
