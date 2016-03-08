@@ -12,17 +12,17 @@ Query the records to be edited. ALL records that appear in the search results li
 
 **Add Agents**
 
-* Add agents to the records listed by typing all or part of the agent name in the **Name** field and pushing the TAB key to generate the agent name pick-list. Select the desired agent from the pick list, and the name will be auto-populated into the Name field.
+* Add agents to the records listed by typing all or part of the agent name in the **Name** field and pushing the TAB key to generate the agent name pick-list. Select the desired agent from the pick-list, and the agent will populate into the Name field.
 * Indicate the agent **Role** from the drop-down menu ("collector" or "preparator").
-* Select the agent **Order** from the drop-down menu ("first" or "last"). This controls the order in which the names will be displayed in the specimen record and throughout the database.
+* Select the agent **Order** from the drop-down menu ("first" or "last"). This action controls the order in which the names will be displayed in the specimen record and search results screens.
 * Click the "Insert Agent" button and the agent name will be immediately added to the records listed below.
-* Repeat this process as many times as necessary to insert additional agent names in the records.
+* Repeat this process as many times as necessary to insert additional agent names into the records.
 
 **Remove Agents**
 
-* Remove agents from the records listed by typing in all or part of the agent name in the **Name** field, pushing the TAB key, and selecting the desired name to be removed from the po-up pick list.
+* Remove agents from the records listed by typing in all or part of the agent name in the **Name** field, pushing the TAB key, and selecting the desired name to be removed from the pop-up pick-list.
 * Ignore the **Role** and **Order** menus (when removing agents)
-* Click the "Remove Agent" button and the agent name will be immediately deleted from the records listed below. of 
+* Click the "Remove Agent" button and the agent name will be immediately deleted from the records listed below.
 * Repeat this process as many times as necessary to remove additional agent names from the records.
 
 **Ordering Agents**
