@@ -20,6 +20,7 @@ As noted on the page, "Add Identification For All specimens listed below":
 * Select a Nature of ID from the drop-down menu.
 * Record any pertinent Remarks (often for taxonomic revisions it is useful to include the citation)
 * Click the "Add Identification to all listed specimens" button and the ID will be immediately added to the records listed at the bottom of the page (refresh the page to confirm the update).
+**TIP:** Use the tools in the "Special Magic Sauce" box to carry over data from previous determinations (taxon names, determiners, determination dates, and nature of identification).
 
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/manage_identification_3.jpg)
-* **NOTE:** For specimen records with ID histories numbering greater than two determinations, the order of identifications can be modified via the "Taxa Tab" in individual specimen records if necessary. Determinations are displayed in the order in which they are added (most recent listed first, oldest determination at the bottom).
+**NOTE:** For specimen records with ID histories numbering greater than two determinations, the order of identifications can be modified via the "Taxa Tab" in individual specimen records if necessary. Determinations are displayed in the order in which they are added (most recent listed first, oldest determination at the bottom).
