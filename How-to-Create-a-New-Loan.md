@@ -1,4 +1,4 @@
-(Based on a guide initally developed by April Payne, Northern Michigan University)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
 Before initiating a loan you must ensure that the recipient of the loan is an Agent within Arctos.  If they are not already an Agent (use Manage Data > Agents to search for them in the Agents database) then you will need to create an Agent for them.
 
