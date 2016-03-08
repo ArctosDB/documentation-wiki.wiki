@@ -8,11 +8,9 @@
 
 ### [How to Use Issues in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to--Use-Issues-in-Arctos)
 
-
 ***
 
-
-### Index to Arctos Documentation and How-To Guides:
+### **Index to Arctos Documentation and How-To Guides**:
 
 **Accessions (Transactions)**
 * [How to Create an Accession](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Accession)
