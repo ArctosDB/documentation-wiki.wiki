@@ -2,9 +2,11 @@
 
 **Why Use GitHub for Arctos?**
 
-* Arctos uses GitHub for a variety of things, including the code repository. For the general Arctos user, GitHub serves two important functions: (1) a place to post Issues related to how Arctos functions (e.g., code, bugs, enhancements, etc.) at [Arctos Issue Tracking](https://github.com/ArctosDB/arctos/issues) ; and (2) a place to host the Documentation and "How-to Guides" that will help you function as an Arctos user or operator, at the [Arctos Documentation Wiki](https://github.com/ArctosDB/documentation-wiki/wiki). A third GitHub repository at [Arctos New Collections Forum](https://github.com/ArctosDB/jotform/issues) provides a forum for submitting and processing incoming collections requests.
+* GitHub is the place to go for [Arctos Documentation and How-to Guides](https://github.com/ArctosDB/documentation-wiki/wiki) that will help you function as an Arctos user or operator. 
 
-* Another reason to use GitHub is to receive notifications from [VertNet](http://vertnet.org). Arctos records can be searched through the [VertNet portal](http://portal.vertnet.org/search), and each record detail has a "Submit Data Issue" option. If a user clicks on this button, the issue will be posted to GitHub and the collection contact for that record will be notified via email. The contact can then respond to the issue either directly in email or via GitHub. **IMPORTANT NOTE:** In order to receive these notifications, your GitHub account needs to be added to the VertNet repository for your collection. For more information on GitHub and VertNet, read the [VertNet Guide to Issue Tracking](http://vertnet.org/resources/issuetrackingguide.html).
+* If you have an Arctos Issue, post it on the [Issues](https://github.com/ArctosDB/arctos/issues) site. There you can also view and comment on open issues.
+
+* Developers who are interested in Arctos code can view it in the [ArctosDB/arctos](https://github.com/ArctosDB/arctos) and [ArctosDB/DDL](https://github.com/ArctosDB/DDL) repositories.
 
 **How to Get Started in GitHub**
 
@@ -22,6 +24,8 @@
 
 * Members who are assigned to the 'Users' team have access to the documentation wiki where they can create and edit Documentation and How-to Guides. They cannot invite other members, however, without additional administrative privileges.
 
+* If you want to receive notifications (e.g., data issues) from VertNet, your GitHub account needs to be added to the VertNet repository for your collection. For more information, read the [VertNet Guide to Issue Tracking](http://vertnet.org/resources/issuetrackingguide.html).
+
 **How to Navigate GitHub for Arctos**
 
 Github can have organizations and repositories. The Github organization that contains Arctos is called ArctosDB. Within that organization, there are multiple repositories that contain the code, issue list, and documentation. 
@@ -33,7 +37,6 @@ Github can have organizations and repositories. The Github organization that con
 * Arctos Documentation and How-to Guides: [https://github.com/ArctosDB/documentation-wiki/wiki](https://github.com/ArctosDB/documentation-wiki/wiki)
 
 * Submissions for New Collections: [https://github.com/ArctosDB/jotform/issues](https://github.com/ArctosDB/jotform/issues)
-
 
 
 
