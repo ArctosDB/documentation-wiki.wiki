@@ -1,4 +1,4 @@
-(Based on a guide initally developed by April Payne, Northern Michigan University)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
 ### **Bulkloading Specimen Data**
 
