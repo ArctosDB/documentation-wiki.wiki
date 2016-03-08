@@ -1,5 +1,10 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
+### Welcome to the Arctos Wiki!
+Here you will find documentation on how to make Arctos work better for you. We encourage feedback and input.
+
+***
+
 ### [How to Use Github for Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Use-Github-for-Arctos)
 
 ### [How to Create or Edit Content on the Arctos Wiki](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-or-Edit-Content-on-the-Arctos-Wiki)
