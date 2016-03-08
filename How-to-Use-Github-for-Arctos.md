@@ -1,9 +1,5 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
-**What is GitHub?**
-
-* GitHub was made as a collaborative environment for developers. But don't let that scare you. People use GitHub for all sorts of things. You don't have to be a developer to use GitHub.
-
 **Why Use GitHub for Arctos?**
 
 * Arctos uses GitHub for a variety of things, including the code repository. For the general Arctos user, GitHub serves two important functions: (1) a place to post Issues related to how Arctos functions (e.g., code, bugs, enhancements, etc.) at [Arctos Issue Tracking](https://github.com/ArctosDB/arctos/issues) ; and (2) a place to host the Documentation and "How-to Guides" that will help you function as an Arctos user or operator, at the [Arctos Documentation Wiki](https://github.com/ArctosDB/documentation-wiki/wiki). A third GitHub repository at [Arctos New Collections Forum](https://github.com/ArctosDB/jotform/issues) provides a forum for submitting and processing incoming collections requests.
