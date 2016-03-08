@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
+
 Attach a specimen record to a publication via citation. **NOTE:** Before a specimen is cited, the Publication profile **must** already exist in Arctos. See How to Create a Publication for tutorial.
 
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/manage_citations.jpg)
