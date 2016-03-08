@@ -10,6 +10,8 @@ Query the records to be edited. ALL records that appear in the search results li
 
 **Manage Identifications**
 
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/manage_identification_2.jpg)
+
 As noted on the page, "Add Identification For All specimens listed below":
 * Select the appropriate value from the ID Formula drop-down menu. If the new determination does not contain any modifiers (i.e., "sp.", "cf.", "x", "?", etc.), keep the default formula value ("A"). For redeterminations that involve more than one taxon (e.g., hybrids, "and", "or"), an additional field will appear when the appropriate formula is selected ("Taxon B"). 
 * Enter the new identification in the Taxon field(s). **TIP:** After typing the first few characters of the taxon name in the field, click "Tab" to bring up a pop-up list and select the desired name to populate the field. 
@@ -18,8 +20,6 @@ As noted on the page, "Add Identification For All specimens listed below":
 * Select a Nature of ID from the drop-down menu.
 * Record any pertinent Remarks (often for taxonomic revisions it is useful to include the citation)
 * Click the "Add Identification to all listed specimens" button and the ID will be immediately added to the records listed at the bottom of the page (refresh the page to confirm the update).
-
-![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/manage_identification_2.jpg)
 
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/manage_identification_3.jpg)
 * **NOTE:** For specimen records with ID histories numbering greater than two determinations, the order of identifications can be modified via the "Taxa Tab" in individual specimen records if necessary. Determinations are displayed in the order in which they are added (most recent listed first, oldest determination at the bottom).
