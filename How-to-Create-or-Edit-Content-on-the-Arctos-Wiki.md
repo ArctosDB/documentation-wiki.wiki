@@ -42,3 +42,5 @@ Curators/Collection Managers who want the ability to create or edit Documentatio
 * Create a YouTube Video using the Arctos login: arctos.database@gmail.com. 
 * Email the database administrator for the password.
 * Add the link to the page.
+
+If you really want to learn more, visit [http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/](http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/)
