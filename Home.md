@@ -98,6 +98,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Identifications**
 
 * [How to use complex Identifications](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-use-complex-Identifications)
+* [How to Batch Update Identifications] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Identifications)
 
 **Identifiers**
 
