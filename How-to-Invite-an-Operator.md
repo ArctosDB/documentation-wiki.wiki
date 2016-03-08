@@ -2,7 +2,7 @@ Help and a list of collection roles may be found at http://arctosdb.org/how-to/u
 
 Operators are people who can manipulate data in Arctos; they must be both users and agents before they may become an Operator.
 
-Creating Operators
+**Creating Operators**
 
 New user must first:
 
