@@ -1,4 +1,4 @@
-(Based on a guide initally developed by April Payne, Northern Michigan University)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
 **This guide will walk you through the procedure of setting up a spreadsheet to enter specimens while in the field.**
 **Be sure you are familiar with Arctos and how to enter specimens BEFORE attempting to do this in the field.**
