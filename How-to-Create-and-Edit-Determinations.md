@@ -8,7 +8,7 @@ Edit or Add a determination to a specimen record. A specimen record can hold mul
 
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/edit_identification_2.jpg)
 
-* In the Add New Determination box, select the appropriate value from the ID Formula drop-down menu. If the new determination does not contain any modifiers (i.e., "sp.", "cf.", "x", "?", etc.), keep the default formula value ("A"). For redeterminations that involve more than one taxon (e.g., hybrids, "and", "or"), an additional field will appear when the appropriate formula is selected ("Taxon B").
+* In the Add New Determination box, select the appropriate value from the **ID Formula** drop-down menu. If the new determination does not contain any modifiers (i.e., "sp.", "cf.", "x", "?", etc.), keep the default formula value ("A"). For redeterminations that involve more than one taxon (e.g., hybrids, "and", "or"), an additional field will appear when the appropriate formula is selected ("Taxon B").
 * Enter the new identification in the **Taxon** field(s). **TIP:** After typing the first few characters of the taxon name in the field, click "Tab" to bring up a pop-up list and select the desired name to populate the field.
 * Enter the determiner in the **ID By** field.
 * Enter the **Date** the redetermination was made.
@@ -22,5 +22,5 @@ Edit or Add a determination to a specimen record. A specimen record can hold mul
 
 * Make desired edits in the available fields and click the "Save Changes" button to commit updates.
 * Use the "Accepted?" drop-down menu to order the determination history for a specimen record. "Yes" indicates that the current determination is the accepted taxon name, and will prioritize the "accepted" name as the display name for the record. As there can only be one valid ID for a specimen record, the other determination(s) will default to "accepted?" = "no." You may need to play around with deleting and adding identifications to achieve the desired determination history order.
-* To "Delete" an erroneous determination, change the "accepted?" status to "no" and click the "Delete" hypertext, then click the "Save Changes" button to commit edits. It is appropriate to include previous, incomplete, and/or now-obsolete references for record-keeping purposes.
+* To delete an erroneous determination, change the "accepted?" status to "no" and click the red-highlighted "Delete" hypertext. Click the "Save Changes" button to commit edits. It is appropriate to include previous, incomplete, and/or now-obsolete references for record-keeping purposes rather than deleting/overwriting these IDs with current nomenclature.
 
