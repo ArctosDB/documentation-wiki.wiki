@@ -12,7 +12,7 @@ Collectors may make mistakes in their field notes, such as typos, coordinates, n
 
 * Occasionally, you may also need to go back and revise a Verbatim Locality based on access to the original field notes.
 
-**From Specimen Search **
+**From Specimen Search**
 
 * Search for the specimen and click on its GUID to go to the specimen detail page.
 
