@@ -18,4 +18,16 @@ If you need to create a new collecting event associated with an already existing
 
 * Note that a new collecting event ID will be created each time you create a new collecting event. You may need to record that ID in a spreadsheet if you are bulkloading data.
 
+**What to Enter for Each Collecting Event**
+
+* Verbatim Locality - see guide on [How to Edit Verbatim Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-Verbatim-Locality)
+
+* Verbatim Date - this is a text field that contains the date as recorded by the collector or observer
+
+* Begin Date/Time and End Date/Time - these are fields in [ISO date format](https://en.wikipedia.org/wiki/ISO_8601)
+
+* Collecting Event Remark and Collecting Event Nickname - optional
+
+* Verbatim Coordinates - enter them if you have them, along with the Coordinate Units and the Datum 
+
 More information on the specifics of how to input collecting event data into Arctos can be found in the documentation (e.g., what to do when the verbatim date says “Spring 1996”).
