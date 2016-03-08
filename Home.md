@@ -1,6 +1,6 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
-## Welcome to the Arctos Wiki!
+# Welcome to the Arctos Wiki!
 Here you will find documentation on how to make Arctos work better for you. We encourage feedback and input.
 
 ***
