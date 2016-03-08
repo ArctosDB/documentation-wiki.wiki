@@ -2,7 +2,7 @@ Encumbrances restrict certain aspects of specimen/lot records from the public vi
 
 **NAVIGATION: Manage Date Menu → Metadata Menu → Encumbrances**
 
-**Create an Encumbrance**
+## **Create an Encumbrance**
 
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/create_encumbrance.jpg)
 
@@ -17,7 +17,7 @@ Encumbrances restrict certain aspects of specimen/lot records from the public vi
 * Click “Create New Encumbrance.”
 
 
-**Attach Specimen Record(s) to an Encumbrance**
+## **Attach Specimen Record(s) to an Encumbrance**
 
 In order to link records to a newly created or existing Encumbrance, perform a Specimen Search for the record(s). **TIP:** If multiple records are to be Encumbered, enter catalog number ranges into the search field so that these records can be encumbered at the same time rather than individually.
 
@@ -29,7 +29,7 @@ In order to link records to a newly created or existing Encumbrance, perform a S
 * A message noting that "All items listed below have been encumbered" will appear as well as an orange button used to "Remove the Encumbrance." The Encumbrance is now saved.
 
 
-**Review Encumbrance**
+## **Review Encumbrance**
 
 Use the Encumbrance Search Results page to access several management tools to modify or review an Encumbrance:
 
