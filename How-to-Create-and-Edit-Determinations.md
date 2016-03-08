@@ -2,7 +2,7 @@ Edit or Add a determination to a specimen record. A specimen record can hold mul
 
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/edit_identification_1.jpg)
 
-**Navigation: from the specimen record, click on the Identification Tab OR the "Edit" hypertext in the corner of the Identification detail
+**Navigation: from the specimen record, click on the Identification Tab OR the "Edit" hypertext in the corner of the Identification detail**
 
 ## Add a Determination
 
