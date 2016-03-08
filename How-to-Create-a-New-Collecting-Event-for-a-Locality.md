@@ -4,7 +4,7 @@ If you need to create a new collecting event associated with an already existing
 
 * In Arctos go to the tab Manage Data > Location > Find Locality (or otherwise navigate to the edit locality form)
 
-* Type in your locality ID (or search terms) into the appropriate fields and you should get a results page that has columns for "Geog", "Locality", and "Map".
+* Type in your locality ID or search terms into the appropriate fields and you should get a results page that has columns for "Geog", "Locality", and "Map".
 
 * Click on "Edit [locality ID #]", which will bring you to the edit page. Scroll to the bottom of the page and you should see an option to "Add Collecting Event" as well as an option to "Find all Collecting Events" that are associated with that locality.
 
