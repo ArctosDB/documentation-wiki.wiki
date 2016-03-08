@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
+
 **From Specimen Search**
 
 * Search for the specimen record you wish to edit and select the record from the search results. 
