@@ -40,7 +40,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * [How to Install Tissue Cryovials into a Freezer Box](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)
 * [How to Bulkload Barcodes to Specimens Parts](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
-**Batch Updates (Manage dropdown)**
+**Batch Updates (Manage Menu)**
 * [How to Batch Update Accessions] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Accessions)
 * [How to Batch Update Agents] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Agents)
 * [How to Batch Update Identifications] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Identifications)
