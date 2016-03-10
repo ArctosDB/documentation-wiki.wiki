@@ -164,6 +164,10 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * Taxonomy   
 * Identifications
 
+**Taxonomy**
+
+* [How to manage taxonomic classifications](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-manage-taxonomic-classifications)
+
 **Transactions**
 
 * [How to Create an Accession](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Accession)
