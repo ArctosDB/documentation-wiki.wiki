@@ -29,4 +29,4 @@ If there are no classifications, or no suitable classifications, you may click "
 ## There's a homonym or hemi-homonym (two names spelled the same but not sharing higher taxonomy)
 
 * If there's no classification in your collection's preferred classification, see **The name I want to use exists, there's no classification in "my" preferred taxonomy**. Names may have multiple "definitions" in multiple classifications.
-* If there's a homonym among collections using a shared classification, us the contact button on the bottom of any Arctos page for help. Examples: Philometra is a butterfly under the Arctos classification, you also use the Arctos classification and need to catalog Philometra-the-nematode.
+* If there's a homonym among collections using a shared classification, us the contact button on the bottom of any Arctos page for help. Example: Philometra is a lepidopteran under the Arctos classification, you also use the Arctos classification and need to catalog Philometra-the-nematode.
