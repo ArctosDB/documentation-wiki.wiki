@@ -63,10 +63,10 @@ Example Usage is follows.
 
 *   Desired accession: MVZ:Birds 14508
 *   New Specimen: MVZ:Bird 183000 - Value to enter for Accession: 14508
-*   New Specimen: _MVZ:Mamm_ 250000 - Value to enter for Accession: [MVZ:Bird]14508
-*   New Specimen: _MVZObs:Bird_ 10 - Value to enter for Accession: [MVZ:Bird]14508
+*   New Specimen: MVZ:Mamm 250000 - Value to enter for Accession: [MVZ:Bird]14508
+*   New Specimen: MVZObs:Bird 10 - Value to enter for Accession: [MVZ:Bird]14508
 
-*   Desired accession: _MSB:Para_ 2012.123.Para
-*   New Specimen: _MSB:Host_:9876
-*   Default accession: _MSB:Host_ 2012.123 (Does not and should not exist)
+*   Desired accession: MSB:Para 2012.123.Para
+*   New Specimen: MSB:Host:9876
+*   Default accession: MSB:Host 2012.123 (Does not and should not exist)
 *   Value to enter for Accession: [MSB:Para]2012.123.Para
