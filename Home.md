@@ -15,7 +15,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 
 ### **Index to Arctos Documentation and How-To Guides**:
 
-**[Accessions](https://github.com/ArctosDB/documentation-wiki/wiki/Accessions) (Transactions)**
+**[Accession](https://github.com/ArctosDB/documentation-wiki/wiki/Accession) (Transactions)**
 * [How to Create an Accession](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Accession)
 * [How to Batch Update Accessions] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Accessions)
 
