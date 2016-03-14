@@ -1,8 +1,7 @@
 An accession is a transaction that conveys a specimen, or (commonly) a group of specimens received from one source at one time, to a collection.  As an administrative (rather than biological) entity, an accession can be delimited by administrative criteria such as previous title, applicable [permits](../permit), or association with a particular [project](../projects/).  In general, accessioning is the first step of incorporating specimens into a collection and indicates that the museum has accepted custody of (if not title to) the accessioned material. Accessioning generally precedes cataloging.  Therefore, it is unnecessary to have specimen data in order to create an accession.  Nevertheless, the nature and disposition of the specimen data should be recorded in order to assure that the data can eventually be located for purposes of cataloging.<a class="infoLink" name="accn_number"></a>
 
-**Accession Number**
+**Accession Number** (Accn . accn_number VARCHAR2(60) not null)
 
-Accn . accn_number VARCHAR2(60) not null
 Accession Number is a text string assigned to identify the specific accession.  This is under revision at this writing.<a class="infoLink" name="accn_status"></a>
 
 **Status**
