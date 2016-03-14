@@ -1,13 +1,11 @@
 An accession is a transaction that conveys a specimen, or (commonly) a group of specimens received from one source at one time, to a collection.  As an administrative (rather than biological) entity, an accession can be delimited by administrative criteria such as previous title, applicable [permits](../permit), or association with a particular [project](../projects/).  In general, accessioning is the first step of incorporating specimens into a collection and indicates that the museum has accepted custody of (if not title to) the accessioned material. Accessioning generally precedes cataloging.  Therefore, it is unnecessary to have specimen data in order to create an accession.  Nevertheless, the nature and disposition of the specimen data should be recorded in order to assure that the data can eventually be located for purposes of cataloging.<a class="infoLink" name="accn_number"></a>
 
-### Accession Number
+**Accession Number**
 Accn . accn_number VARCHAR2(60) not null
+Accession Number is a text string assigned to identify the specific accession.  This is under revision at this writing.<a class="infoLink" name="accn_status"></a>
 
-**Accession Number** is a text string assigned to identify the specific accession.  This is under revision at this writing.<a class="infoLink" name="accn_status"></a>
-
-<div class="fldDef">Accn . accn_status VARCHAR2(20) not null</div>
-
-**Status** indicates whether or not the accession is cataloged or not.  "Complete" indicates that the disposition of specimens can be determined from individual specimen records.  "In process" indicates that at least some of the material is still being stored and labeled by accession number. <a class="infoLink" name="public"></a>The Public? flag allows accession data to be displayed in a public (open to non-operators) page, currently linked to from Specimen Results. This is useful for displaying accession-level Media, such an UAM Earth Science accession and locality card scans.<a class="infoLink" name="agent_type"></a>
+**Status**
+Status indicates whether or not the accession is cataloged or not.  "Complete" indicates that the disposition of specimens can be determined from individual specimen records.  "In process" indicates that at least some of the material is still being stored and labeled by accession number. <a class="infoLink" name="public"></a>The Public? flag allows accession data to be displayed in a public (open to non-operators) page, currently linked to from Specimen Results. This is useful for displaying accession-level Media, such an UAM Earth Science accession and locality card scans.<a class="infoLink" name="agent_type"></a>
 
 <div class="fldDef">Accn . accn_type VARCHAR2(35) not null [ctAccn_Type](http://arctos.database.museum/info/ctDocumentation.cfm?table=ctAccn_Type)</div>
 
