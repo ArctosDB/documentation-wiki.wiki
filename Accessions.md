@@ -2,7 +2,6 @@ An accession is a transaction that conveys a specimen, or (commonly) a group of 
 
 ### Accession Number
 Accn . accn_number VARCHAR2(60) not null
-
 **Accession Number** is a text string assigned to identify the specific accession.  This is under revision at this writing.<a class="infoLink" name="accn_status"></a>
 
 <div class="fldDef">Accn . accn_status VARCHAR2(20) not null</div>
