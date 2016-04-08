@@ -128,6 +128,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Media/Documents**
 
 * [How to Create Media (Images)](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Media-(Images))
+* [How to understand locality media](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-understand-locality-media)
 * Audio
 * UAM ES Imaging
 * Multi-Page Documents
