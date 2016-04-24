@@ -1,11 +1,12 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
-![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/create_media.JPG)
 Digital images and associated metadata can be related to records in Arctos through the Media function. When processing large volumes of images, it may be more efficient to use the Media Bulkloader rather than manually enter each media record through the Create Media screen.
 
 Media should be uploaded first to TACC where they are accessible on a web server (see [How to Upload Media to TACC](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Upload-Media-to-TACC))
 
 **NAVIGATION: Search Menu → Media → "Create Media" hypertext**
+
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/create_media.JPG)
 
 **Media URI**
 
