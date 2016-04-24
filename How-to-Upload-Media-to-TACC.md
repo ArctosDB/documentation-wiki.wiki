@@ -1,7 +1,8 @@
 The Texas Advanced Computing Center (TACC) offers media hosting for Arctos users through an Arctos Project allocation. If you want to upload a lot of large media files (e.g., 100s or 1000s of images, audio, video), and/or if you have specific processing needs, you should first contact [Chris Jordan](https://www.tacc.utexas.edu/about/directory/chris-jordan) and an Arctos administrator to discuss space allocations. However, most users can follow these instructions:
 
 * Create a TACC User account through the [TACC User Portal](http://portal.tacc.utexas.edu)
- * Direct link to requesting a TACC User Account: [https://portal.tacc.utexas.edu/account-request](https://portal.tacc.utexas.edu/account-request)
+ * Direct link to requesting a TACC User Account:
+[https://portal.tacc.utexas.edu/account-request](https://portal.tacc.utexas.edu/account-request)
 
 * Once you have created a new account, it may take 24 hours or so for the account to become active
  * You should receive an email when your account is approved and ready
