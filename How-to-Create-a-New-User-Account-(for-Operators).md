@@ -1,0 +1,20 @@
+Arctos Operators have permissions that allow them to access specific collections and data. To create a new User Account as an Operator, follow these steps:
+
+* Go to [http://arctos.database.museum/](http://arctos.database.museum/) and enter a username and password, then hit "Create Account" (do not hit the return key or it will think you are trying to login with an account that doesn't exist yet)
+
+ * DO NOT INCLUDE periods in your username (e.g., arctos.database is not a valid username)
+ * Passwords should be at least 8 characters long and include at least one letter, one number, and a special character such as "!"
+
+* Once you have created an account and are logged in, go to the "My Stuff" tab at the top, then click on "Profile"
+
+* Enter your First, Middle (if applicable,, initial ok), and Last names in the appropriate fields
+
+* Enter your Affiliation (e.g., "MVZ" or "MSB")
+
+* Enter a valid email address.
+ * This is important because you cannot be invited as an Operator without a valid email address.
+
+* Save your Profile and you are done. However, there are other options that you can set here, including:
+
+ * Preferred file format for downloading data
+ * Preferred other identifier (e.g., "collector number") - if you select something here, it will always show up on your Specimen Search page when you are logged in.
