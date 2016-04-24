@@ -180,6 +180,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 
 **Users** 
 
+* [How to Create a New User Account (for Operators)](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-User-Account-(for-Operators))
 * [How to Invite an Operator](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Invite-an-Operator)
 * Delete a User    
 * User Role
