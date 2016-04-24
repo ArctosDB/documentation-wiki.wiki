@@ -10,11 +10,11 @@ Media should be uploaded first to TACC where they are accessible on a web server
 
 **Media URI**
 
-Enter the Uniform Resource Identifier (URI) that finds the media object on the Internet (a URL is a common type of URI). URIs should be stable in order to avoid broken links. **Or**, click the "Upload" hypertext next to the URI field to browse and upload the image file directly from your computer. Filesize should not exceed 500K.
+Enter the Uniform Resource Identifier (URI) that finds the media object on the Internet (a URL is a common type of URI). URIs should be stable in order to avoid broken links - If your files are at TACC, enter the TACC url here. **Or**, click the "Upload" hypertext next to the URI field to browse and upload the image file directly from your computer. Filesize should not exceed 500K.
 
 **Preview URI**
 
-Enter the URI for a thumbnail preview of the Media object in this field. If you are in the "Upload" window, browse your computer for a thumbnail file, or leave the **Preview URI** field blank in order to auto-generate a thumbnail preview of the large format image. Preview filesize should be well under 10K and scale to ~120ox, previews larger than 48K will NOT be displayed.
+Enter the URI for a thumbnail preview of the Media object in this field. If you are in the "Upload" window, browse your computer for a thumbnail file, or leave the **Preview URI** field blank in order to auto-generate a thumbnail preview of the large format image - If your files are at TACC and processed into thumbnails there, enter the TACC url here. Preview filesize should be well under 10K and scale to ~120ox, previews larger than 48K will NOT be displayed.
 
 **MIME Type**
 
