@@ -1,4 +1,5 @@
-![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/create_media.JPG)
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
+
 The Texas Advanced Computing Center (TACC) offers media hosting for Arctos users through an Arctos Project allocation. Media must first be uploaded to TACC and accessible on the web server before creating media in Arctos
  * See [How to Create Media in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Media-(Images))
 
