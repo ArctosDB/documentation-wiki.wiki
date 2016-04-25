@@ -2,6 +2,8 @@
 
 Arctos Operators have permissions that allow them to access specific collections and data. To create a new User Account as an Operator, follow these steps:
 
+#Setting up an Account
+
 * Go to [http://arctos.database.museum](http://arctos.database.museum) and enter a username and password, then hit "Create Account" (do not hit the return key or it will think you are trying to login with an account that doesn't exist yet)
 
  * DO NOT INCLUDE periods in your username (e.g., arctos.database is not a valid username)
@@ -20,6 +22,8 @@ Arctos Operators have permissions that allow them to access specific collections
 
  * Preferred file format for downloading data
  * Preferred other identifier (e.g., "collector number") - if you select something here, it will always show up on your Specimen Search page when you are logged in.
+
+#Operator Invitation and Authentication
 
 * Once you have done this, contact an Arctos administrator who can then invite you as an Operator (see [How to Invite an Operator](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Invite-an-Operator) tutorial)
 
