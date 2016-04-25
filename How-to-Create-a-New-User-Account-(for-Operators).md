@@ -28,5 +28,7 @@ Arctos Operators have permissions that allow them to access specific collections
 * Once you have done this, contact an Arctos administrator who can then invite you as an Operator (see [How to Invite an Operator](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Invite-an-Operator) tutorial)
 
 * After you have received the invitation to be an Operator, login to Arctos with your username and go to My Stuff ---> Profile
- * You will see a field where you are asked to re-enter your password; if your password complies with Oracle rules, an "Authenticate" button will appear - click on that
- * Once you are authenticated, the Arctos administrator can give you the appropriate permissions for your collection(s)
+ * You will see a field where you are asked to enter your password; erase the password (visible as a series of dots) in that field, then re-enter your password
+* If your password complies with Oracle rules, an "Authenticate" button will appear - click on that
+* Once you are authenticated, the Arctos administrator can give you the appropriate permissions for your collection(s)
+* After you have been granted permissions, you will see your collection(s) in the "Collection" ("Select options") dropdown on the [Specimen Search](http://arctos.database.museum/SpecimenSearch.cfm) page each time you login to the database
