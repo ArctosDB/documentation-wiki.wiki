@@ -1,3 +1,5 @@
+![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
+
 Arctos Operators have permissions that allow them to access specific collections and data. To create a new User Account as an Operator, follow these steps:
 
 * Go to [http://arctos.database.museum](http://arctos.database.museum) and enter a username and password, then hit "Create Account" (do not hit the return key or it will think you are trying to login with an account that doesn't exist yet)
