@@ -25,6 +25,8 @@ If you want to upload a lot of large media files (e.g., 100s or 1000s of images,
  * Password: enter your TACC portal account password
  * Port number is 22
 
+![TACC Corral Login Screen](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/TACC_corral_login_screenshot.jpg)
+
 * Once you are connected, go up to the root directory and then select corral-tacc ---> tacc ---> arctos
 
 * Each institution should have a directory for their media, e.g, /corral-tacc/tacc/arctos/mvz
