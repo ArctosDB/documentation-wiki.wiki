@@ -26,4 +26,4 @@
 
 * If you want to receive notifications (e.g., data issues) from VertNet, your GitHub account needs to be added to the VertNet repository for your collection. For more information, read the [VertNet Guide to Issue Tracking](http://vertnet.org/resources/issuetrackingguide.html).
 
-
+TIP: Documentation pages are written in Markdown, which is dead simple to learn. [Here's a cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
