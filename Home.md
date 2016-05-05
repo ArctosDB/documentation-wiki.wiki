@@ -62,6 +62,11 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * [How to Create a New Collecting Event for a Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-New-Collecting-Event-for-a-Locality)
 * [How to Edit a Verbatim Locality](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Edit-a-Verbatim-Locality)
 
+**Collections**
+
+*How to Create a New Collection*
+*How to Manage a Collection*
+
 **Data Entry**
 
 * [How to Bulkload Specimen Data](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Specimen-Data)
