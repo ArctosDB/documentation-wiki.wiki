@@ -31,7 +31,7 @@ Operators are people who can manipulate data in Arctos; they must be both users 
  * There are two sets of roles: (1) collection - assign the user only to the collection(s) for which you want to grant permission; and (2) data - assign the user only to the specific types of data for which you want to grant that user permission
  * All users should have PUBLIC and COLDFUSION_USER roles
  * DATA_ENTRY is required for anyone who is entering data.
- * As a general rule, students should not have permission to manage TAXONOMY, AGENTS, or GEOGRAPHY - this should be reserved for Curators or Collection Managers
+ * As a general rule, students should not have permission to manage COLLECTION, TAXONOMY, AGENTS, or GEOGRAPHY - this should be reserved for Curators or Collection Managers
  * The most restrictive roles are for CODETABLES and GLOBAL ADMIN. 
 
 
