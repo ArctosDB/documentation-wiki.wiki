@@ -12,9 +12,8 @@ The Manage Collection form in Arctos allows new or existing collections to creat
 
 * **Loan Policy URL:** A direct link to the loan policy for that collection or institution (if one exists).
 
-* **Catnum Format:** A dropdown that specifies the format of catalog numbers for the collection. NOTE: Catalog numbers in integer format are preferred for ease of data discovery.
+* **Catnum Format:** A dropdown that specifies the format of catalog numbers for the collection. NOTE: Catalog numbers in integer format are preferred for ease of data discovery. Options are:
 
-Options are:
  * integer
  * prefix-integer-suffix
  * string
