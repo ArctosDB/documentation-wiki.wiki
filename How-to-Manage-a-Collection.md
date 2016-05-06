@@ -12,13 +12,11 @@ The Manage Collection form in Arctos allows new or existing collections to creat
 
 * **Loan Policy URL:** A direct link to the loan policy for that collection or institution (if one exists).
 
-* **Catnum Format:** A dropdown that specifies the format of catalog numbers for the collection. Options are:
+* **Catnum Format:** A dropdown that specifies the format of catalog numbers for the collection. NOTE: Catalog numbers in integer format are preferred for ease of data discovery. Options are:
 
  * integer
  * prefix-integer-suffix
  * string
-
-NOTE: Catalog numbers in integer format are preferred for ease of data discovery.
 
 * **License:** A dropdown that contains options for licensing _data_ (not media) from that collection. Choices included Creative Commons licenses or specific institutional "licenses" that describe authorized uses of the data. Any data published to GBIF must have a [Creative Commons](http://creativecommons.org) license, which is machine-readable and downloaded with every record. The same license chosen for Arctos data is used when publishing records to data aggregators. For guidance on licensing data, read the [VertNet Guide to Copyright and Licenses for Data Publication](http://vertnet.org/resources/datalicensingguide.html).
 
