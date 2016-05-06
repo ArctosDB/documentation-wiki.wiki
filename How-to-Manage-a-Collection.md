@@ -10,7 +10,7 @@ The Manage Collection form in Arctos allows new or existing collections to creat
 
 * **Link Text:** The text that is linked to the list of institutional collections through the [Arctos collections portal](http://arctos.database.museum/home.cfm) (e.g., MVZ Collections).
 
-* **Loan Policy URL:** A direct link to the loan policy for that collection or institution.
+* **Loan Policy URL:** A direct link to the loan policy for that collection or institution (if one exists).
 
 * **Catnum Format:** A dropdown that specifies the format of catalog numbers for the collection. Options are:
 
