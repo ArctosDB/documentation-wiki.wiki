@@ -2,7 +2,7 @@
 
 The Manage Collection form in Arctos allows new or existing collections to create/edit metadata about their collection (except for some field values that are set when the collection is created). Users will need to have Manage_Collection permission for that collection in order to do this. Access this form through the following steps in the Arctos dropdown menu: Manage Data ---> Metadata ---> Manage Collection ---> Find Collection.
 
-* **Description:** Enter a description for the collection. This information be sufficiently detailed that it provides a user with information about the size and scope of the collection, as well as any special holdings. The Arctos description should match the collection description in the [GRBIO](http://grbio.org) registry of the collection.
+* **Description:** Enter a description for the collection. This information should be sufficiently detailed that it provides a user with information about the size and scope of the collection, as well as any special holdings. The Arctos description should match the collection description in the [GRBIO](http://grbio.org) registry of the collection.
 
 * **Citation:** This should indicate how the collection should be cited. It may include the specific collection, or just the institution. For example, "Museum of Vertebrate Zoology (MVZ), University of California, Berkeley" or "Bird Collection of the Museum of Vertebrate Zoology (MVZ), University of California, Berkeley."
 
