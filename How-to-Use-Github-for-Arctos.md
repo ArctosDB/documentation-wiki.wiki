@@ -2,7 +2,7 @@
 
 **Why Use GitHub for Arctos?**
 
-* GitHub is the place to go for [Arctos Documentation and How-to Guides](https://github.com/ArctosDB/documentation-wiki/wiki) that will help you function as an Arctos user or operator. 
+* GitHub is the place to go for [Arctos Documentation and How-to Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Index-to-Arctos-Documentation-and-How-To-Guides) that will help you function as an Arctos user or operator. 
 
 * If you have an Arctos Issue, post it on the [Issues](https://github.com/ArctosDB/arctos/issues) site. There you can also view and comment on open issues.
 
