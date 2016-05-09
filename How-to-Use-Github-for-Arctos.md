@@ -6,7 +6,7 @@
 
 * If you have an Arctos Issue, post it on the [Issues](https://github.com/ArctosDB/arctos/issues) site. There you can also view and comment on open issues.
 
-* Guide to How to Use Issues in Arctos: (https://github.com/ArctosDB/documentation-wiki/wiki/How-to--Use-Issues-in-Arctos)
+* Guide to [How to Use Issues in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Use-Github-for-Arctos)
 
 * Developers who are interested in Arctos code can view it in the [ArctosDB/arctos](https://github.com/ArctosDB/arctos) and [ArctosDB/DDL](https://github.com/ArctosDB/DDL) repositories.
 
