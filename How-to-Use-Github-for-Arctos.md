@@ -1,5 +1,7 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
+_Stable link to this page: http://dx.doi.org/10.7299/X75B02M5_
+
 **Why Use GitHub for Arctos?**
 
 * GitHub is the place to go for [Arctos Documentation and How-to Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Index-to-Arctos-Documentation-and-How-To-Guides) that will help you function as an Arctos user or operator. 
