@@ -6,7 +6,7 @@ Arctos Operators have permissions that allow them to access specific collections
 
 * Go to [http://arctos.database.museum](http://arctos.database.museum) and enter a username and password, then hit "Create Account" (do not hit the return key or it will think you are trying to login with an account that doesn't exist yet)
 
- * Do not hit "Create Account" before entering a username and password, or you will get a warning.
+ * Do not hit "Create Account" before entering a username and password.
  * DO NOT INCLUDE periods in your username (e.g., arctos.database is not a valid username)
  * Passwords should be at least six characters, start with a letter, contain only A-Z, a-z, 0-9, and !$%&()`*+,-/:;?_., not contain the username, and consist of at least one letter, number, and special character
 
