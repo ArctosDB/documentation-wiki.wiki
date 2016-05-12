@@ -72,6 +72,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * [How to Bulkload Specimen Data](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Bulkload-Specimen-Data)
 * [How to Enter Specimens in the Field](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Enter-Specimens-in-the-Field)
 * [How to Enter Data for a Single Record](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Enter-Data-for-a-Single-Record)
+* [How to approve records entered with Data Entry form](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-approve-records-entered-with-Data-Entry-form)
 
 **Delete/Encumber Records**
 * [How to Create an Encumbrance] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-an-Encumbrance)
