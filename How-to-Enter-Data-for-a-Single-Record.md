@@ -89,3 +89,4 @@ Data Entry Breakdown…
 **All finished!**
 * Now you will want to click on “Save This As A New Record” in the bottom left hand side of the page in the blue box. 
 * Your data sheet will then be put into the bulkloader and await approval.
+* To approve the records for upload to Arctos see [How to approve records entered with Data Entry form](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-approve-records-entered-with-Data-Entry-form)
