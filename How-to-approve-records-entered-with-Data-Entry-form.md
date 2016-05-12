@@ -27,8 +27,8 @@ Close the page and wait for the files to upload.
 
 Use this option if you need to make tweaks to individual fields in individual records.  In order to accomplish this, perform the following:
 
-**NEED DIRECTIONS**
+<span style="color:red;">NEED DIRECTIONS</span>
 
 **CSV**
 
-**NEED MORE INFORMATION**
+<span style="color:red;">NEED MORE INFORMATION</span>
