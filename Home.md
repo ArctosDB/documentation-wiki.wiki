@@ -153,6 +153,8 @@ Here you will find documentation on how to make Arctos work better for you. We e
 
 **Projects**
 
+* [How to understand Project Funding] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-understand-Project-Funding)
+
 **Publications**
 * [How to Create a Publication] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Publication)
 
