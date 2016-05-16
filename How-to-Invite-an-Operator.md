@@ -16,7 +16,7 @@ Operators are people who can manipulate data in Arctos; they must be both users 
  * In the Agent's detail page, add a new name to the Agent with the name type of "login" - the login name must match the Arctos username
 
 * The next step is to invite the user to be an Operator.
- * Manage Arctos > Roles/Permissions > Ardtos Users
+ * Manage Arctos > Roles/Permissions > Arctos Users
  * Search by the Arctos username
  * Click Invite
  * An E-mail will be sent to the user inviting them to become an Operator
