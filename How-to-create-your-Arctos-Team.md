@@ -12,3 +12,10 @@ Once your account is created, you will be taken directly to the Arctos search sc
 Select the “Save Profile” button.
 
 You are now an official Arctos User.  Welcome to the community!  Now email ______________________ (your name and email address) with your username.  You will soon be contacted with instructions for authenticating your account as an Arctos Operator.
+
+### 2.	Attach each team member’s username to their Agent
+
+* Go to http://arctos.database.museum/
+* Select “Manage Data” then “Agents” from the drop down menu at the top of the page.  
+* Search for the name of the user.  If not found, you must create the Agent (see [How to create an Agent](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents))
+
