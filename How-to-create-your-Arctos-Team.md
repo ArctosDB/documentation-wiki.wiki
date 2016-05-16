@@ -15,13 +15,15 @@ You are now an official Arctos User.  Welcome to the community!  Now email _____
 
 ### 2.	Attach each team member’s username to their Agent
 
-* Go to http://arctos.database.museum/
-* Select “Manage Data” then “Agents” from the drop down menu at the top of the page.  
-* Search for the name of the user.  If not found, you must create the Agent (see [How to create an Agent](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents))
-* Select the correct agent from the list.  The agent record will pop up on the right side of the screen.
-* In the Agent Names box of the agent record, pick the name type “login” and enter the user’s username.
-* Select “Save All Changes” at the bottom of the screen.
-* You may now exit the Agent's record, your changes have been saved.
+Once a user has created their user account and given you their username, complete the following steps to attach their username to an Agent:
+
+ * Go to http://arctos.database.museum/
+ * Select Manage Data>Agents from the drop down menu at the top of the page.  
+ * Search for the name of the user.  If not found, you must create the Agent (see [How to create an Agent](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents))and repeat this process.
+ * Select the correct agent from the list.  The agent record will pop up on the right side of the screen.
+ * In the Agent Names box of the Agent record, pick the name type “login” and enter the user’s username.
+ * Select “Save All Changes” at the bottom of the screen.
+ * You may now exit the Agent's record, your changes have been saved.
 
 ### 4.	Invite your user to become an Operator
 
@@ -31,8 +33,8 @@ Now that you are an Arctos user, I am going to invite you to become an Arctos Op
 
 Call me if this doesn’t make sense or if you have any questions during the authentication process.
 
-* Complete the following to invite your new team member:
-    * Manage Arctos > Roles/Permissions > Ardtos Users
+* Complete the following to invite your new team member to be an Operator:
+    * Select Manage Arctos > Roles/Permissions > Arctos Users from the drop down menu at the top of the page
     * Search by the Arctos username
     * Click Invite
     * An E-mail will be sent to the user inviting them to become an Operator
