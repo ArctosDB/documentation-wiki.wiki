@@ -195,3 +195,5 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * User Role
 
 **Workflows**
+
+* [How to create your Arctos Team](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-create-your-Arctos-Team)
