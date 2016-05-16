@@ -195,3 +195,7 @@
 * Delete a User
     
 * User Role
+
+**Workflows**
+
+* [How to create your Arctos Team](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-create-your-Arctos-Team)
