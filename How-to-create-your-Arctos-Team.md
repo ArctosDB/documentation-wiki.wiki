@@ -18,4 +18,24 @@ You are now an official Arctos User.  Welcome to the community!  Now email _____
 * Go to http://arctos.database.museum/
 * Select “Manage Data” then “Agents” from the drop down menu at the top of the page.  
 * Search for the name of the user.  If not found, you must create the Agent (see [How to create an Agent](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents))
+* Select the correct agent from the list.  The agent record will pop up on the right side of the screen.
+* In the Agent Names box of the agent record, pick the name type “login” and enter the user’s username.
+* Select “Save All Changes” at the bottom of the screen.
+* You may now exit the Agent's record, your changes have been saved.
+
+### 4.	Invite your user to become an Operator
+
+* Send each of the team members you will invite to be Operators the following email:
+
+Now that you are an Arctos user, I am going to invite you to become an Arctos Operator.  You will receive an email from Arctos with instructions for authenticating your account for Operator status.  PLEASE NOTE: After you select the link in the email, you will need to log in to Arctos, then select “My Stuff” and “Profile” from the main Arctos menu in order to see the Authentication form.  Once you have completed the authentication, I will get a notification and then I will add some permissions to your profile so that you will be able to enter and edit data for the __________ collection.
+
+Call me if this doesn’t make sense or if you have any questions during the authentication process.
+
+* Complete the following to invite your new team member:
+    * Manage Arctos > Roles/Permissions > Ardtos Users
+    * Search by the Arctos username
+    * Click Invite
+    * An E-mail will be sent to the user inviting them to become an Operator
+    * The user should follow the instructions and links in the email to accept responsibilities
+
 
