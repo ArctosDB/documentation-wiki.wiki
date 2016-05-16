@@ -11,4 +11,4 @@ In order to enter or edit data in the Arctos environment, you must first become 
 Once your account is created, you will be taken directly to the Arctos search screen.  Select “My Stuff”, then “Profile” from the drop down menu at the top of the page.  Enter your First, Last and Middle name in the appropriate fields, “_______________________________(name of your institution)” in the Affiliation Field, and your email address in the email field. **You must have an email address in your Profile in order to become an Arctos Operator and manage data.**
 Select the “Save Profile” button.
 
-You are now an official Arctos User.  Welcome to the community!  Now email ______________________ with your username.  You will soon be contacted with instructions for authenticating your account as an Arctos Operator.
+You are now an official Arctos User.  Welcome to the community!  Now email ______________________ (your name and email address) with your username.  You will soon be contacted with instructions for authenticating your account as an Arctos Operator.
