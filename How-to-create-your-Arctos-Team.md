@@ -19,7 +19,7 @@ Once a user has created their user account and given you their username, complet
 
  * Go to http://arctos.database.museum/
  * Select Manage Data>Agents from the drop down menu at the top of the page.  
- * Search for the name of the user.  If not found, you must create the Agent (see [How to create an Agent](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents))and repeat this process.
+ * Search for the name of the user.  If not found, you must create the Agent (see [How to create an Agent](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents)) and repeat this process.
  * Select the correct agent from the list.  The agent record will pop up on the right side of the screen.
  * In the Agent Names box of the Agent record, pick the name type “login” and enter the user’s username.
  * Select “Save All Changes” at the bottom of the screen.
