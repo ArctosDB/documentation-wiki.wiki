@@ -40,4 +40,27 @@ Call me if this doesn’t make sense or if you have any questions during the aut
     * An E-mail will be sent to the user inviting them to become an Operator
     * The user should follow the instructions and links in the email to accept responsibilities
 
+### 5.	Assign your Operators Roles and Permissions
 
+* Follow the instructions for [How to assign Operator roles and permissions](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-assign-Operator-roles-and-permissions)
+
+* Send each of the team members you will invite to be Operators the following email, adjusted for the collections and roles that you have assigned them:
+
+You have been given access to the Arctos ____________ Collection and assigned the following roles:
+
+DATA_ENTRY – allows access to Data Entry
+MANAGE_SPECIMENS – allows access to most “one-per-specimen” forms.
+MANAGE_COLLECTION – allows setting bulkloader.loaded to NULL, updating collection and collection agents, deleting Identifications, managing Annotations
+MANAGE_TRANSACTIONS – allows access to create/edit/delete loans, accessions, and borrows, rank agents, manage permits, manage shipments.
+
+**PLEASE NOTE:  The following are shared roles.**  The changes that you make in any of these areas can affect other collections, so always proceed with caution when working in them and follow the instructions which can be found at https://arctosdb.org/documentation/ and https://github.com/ArctosDB/documentation-wiki/wiki.  Do not hesitate to contact me if you have questions.
+
+MANAGE_MEDIA – allows create/update/delete of Media.
+MANAGE_GEOGRAPHY – full access to geog_auth_rec.
+MANAGE_CONTAINER – full access to containers. Not necessary to “barcode specimens.” 
+MANAGE_AGENTS – full access to agents and agent names
+MANAGE_LOCALITY – allows full access to Locality, Collecting Event, and Coordinates data.
+MANAGE_PUBLICATIONS – allows full access to publications, projects, and citations.
+MANAGE_TAXONOMY – full access to taxonomy and common names.
+
+I will get back to you with further instruction when we get ready to work on the data.
