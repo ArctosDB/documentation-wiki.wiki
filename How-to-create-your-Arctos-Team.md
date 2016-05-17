@@ -77,4 +77,5 @@ I will get back to you with further instruction when we get ready to work on the
 
 ---
 
-### Congratulations! You now have a team of Operators who can assist you with data entry and management.  Next up, get them trained!
+### Congratulations!
+You now have a team of Operators who can assist you with data entry and management.  Next up, get them trained!
