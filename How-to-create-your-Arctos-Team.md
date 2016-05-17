@@ -2,7 +2,7 @@
 
 If you are organizing users/operators to assist you with data entry and collection data management.  This document provides a workflow for getting your team members on Arctos as Operators with the appropriate roles and permissions to get their share of the work done.  It also offers helpful templates of instructions to your new team members as you guide them through the process.
 
-### 1.	Each member of the team must create a user account in Arctos
+### 1.	Have each team member create an Arctos user account
 
 * Send each of your new team members the following email:
 
