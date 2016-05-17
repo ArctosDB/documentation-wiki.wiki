@@ -10,7 +10,7 @@ There are two types of “roles” in Arctos: Collection roles and access roles.
 
 Some objects (taxonomy, media, agents, places) are shared amongst collections. **People who have access to these data must fully understand that Arctos is a shared system, and must always consider the implications of working in a shared system.**  So be careful when assigning roles to shares access tables.
 
-For a description of the roles available see the "User Roles" section of the [USERS](https://arctosdb.org/how-to/users/) page of the Arctos documentation site.
+For a description of the roles available see the "User Roles" section of the [Users](https://arctosdb.org/how-to/users/) page of the Arctos documentation site.
 
 ### Assigning permission to Collections and Roles
 
