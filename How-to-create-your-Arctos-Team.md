@@ -12,7 +12,9 @@ Once your account is created, you will be taken directly to the Arctos search sc
 Select the “Save Profile” button.
 
 You are now an official Arctos User.  Welcome to the community!  Now email ______________________ (your name and email address) with your username.  You will soon be contacted with instructions for authenticating your account as an Arctos Operator.
+
 ---
+
 ### 2.	Attach each team member’s username to their Agent
 
 Once a user has created their user account and given you their username, complete the following steps to attach their username to an Agent:
