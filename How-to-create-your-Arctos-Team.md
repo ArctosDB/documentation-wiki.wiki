@@ -64,3 +64,5 @@ MANAGE_PUBLICATIONS – allows full access to publications, projects, and citati
 MANAGE_TAXONOMY – full access to taxonomy and common names.
 
 I will get back to you with further instruction when we get ready to work on the data.
+
+### Congratulations! You now have a team of Operators who can assist you with data entry and management.  Next up, get them trained!
