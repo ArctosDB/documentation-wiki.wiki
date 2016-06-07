@@ -1,10 +1,10 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
-"The locality model" consists of 4 primary tables. This document describes their primary function and interaction.
+The core Arctos locality model consists of 4 primary tables. This document describes their primary function and interaction.
 
 **Specimen_Event**
 
-Specimen-Event is the link from specimens to localities. Specimen-Event is not shared; a unique instance exists for every specimen<--->locality link, so a specimen with multiple encounters or unaccepted coordinates will have multiple specimen-events.
+Specimen-Event is the link from specimens to localities. Specimen-Event is not shared; a unique instance exists for and establishes every specimen<--->locality link, so a specimen with multiple encounters or unaccepted coordinates will have multiple specimen-events.
 
 * SPECIMEN_EVENT_ID is the primary key
 *  COLLECTION_OBJECT_ID is the foreign key to specimens
@@ -20,42 +20,42 @@ Specimen-Event is the link from specimens to localities. Specimen-Event is not s
 
 **Collecting_Event**
 
-Collecing Event adds verbatim data plus dates. Collecting events are shared; one collecting_event may be parent to any number of specimen_events. In the case of co-collected specimens (_e.g._, hosts and parasites) maintaining one collecting event for multiple specimen-events is doubly critical.
+Collecting Event adds verbatim data plus dates. Collecting events are shared; one collecting_event may be parent to any number of specimen_events. In the case of co-collected specimens (_e.g._, hosts and parasites) maintaining one collecting event for multiple specimen-events is doubly critical.
 
 * COLLECTING_EVENT_ID is the primary key
-*  LOCALITY_ID is a foreign key to Locality
-*  VERBATIM_DATE is the date as provided by the collector, and may include values such as "before 1942" or "2/3/86."
-*  VERBATIM_LOCALITY is the descriptive locality data as provided by the collector
-*  COLL_EVENT_REMARKS is any remarks concerning the collecting event. This field is a denormalizer; use with caution.
-*  BEGAN_DATE is an ISO8601 date field describing the start of the event
-*  ENDED_DATE is an ISO8601 date field describing the end of the event
-*  VERBATIM_COORDINATES are the coordinates as provided by the collector. Data entry is partitioned into coordinate components
-*  DATUM is the horizontal datum in which the original coordinates were provided, and is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTDATUM)
-*  COLLECTING_EVENT_NAME is a "human-readable primary key" allowing the unambiguous sharing of events among specimens, and adding stability to the event
+* LOCALITY_ID is a foreign key to Locality
+* VERBATIM_DATE is the date as provided by the collector, and may include values such as "before 1942" or "2/3/86."
+* VERBATIM_LOCALITY is the descriptive locality data as provided by the collector
+* COLL_EVENT_REMARKS is any remarks concerning the collecting event. This field is a denormalizer; use with caution.
+* BEGAN_DATE is an ISO8601 date field describing the start of the event
+* ENDED_DATE is an ISO8601 date field describing the end of the event
+* VERBATIM_COORDINATES are the coordinates as provided by the collector. Data entry is partitioned into coordinate components
+* DATUM is the horizontal datum in which the original coordinates were provided, and is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTDATUM)
+* COLLECTING_EVENT_NAME is a "human-readable primary key" allowing the unambiguous sharing of events among specimens, and adding stability to the event
 
 **Locality**
 
 Locality adds formality and vertical spatial data to collecting events. Localities are shared; one locality may be parent to any number of collecting_events.
 
 * LOCALITY_ID is the primary key
-*  GEOG_AUTH_REC_ID is the foreign key to geography
-*  SPEC_LOCALITY is a standardization of verbatim_locality, intended to decrease entropy and provide data which can be understood by services such as GeoLocate. For example, verbatim locality "5 m n hwy 15 brg" might be "interpreted" to specific locality "5 miles north of Highway 15 bridge."
-*  DEC_LAT decimal latitude calculated from verbatim_coordinates
-*  DEC_LONG decimal longitude calculated from verbatim_coordinates
-*  MINIMUM_ELEVATION is maximum possible elevation of the collecting event
-*  MAXIMUM_ELEVATION is minimum possible elevation of the collecting event
-*  ORIG_ELEV_UNITS is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTORIG_ELEV_UNITS)
-*  MIN_DEPTH is minimum possible depth of the collecting event
-*  MAX_DEPTH is maximum possible depth of the collecting event
-*  DEPTH_UNITS is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTDEPTH_UNITS)
-*  MAX_ERROR_DISTANCE is the radius of the total spatial uncertainty of the event
-*  MAX_ERROR_UNITS is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTLAT_LONG_ERROR_UNITS)
-*  DATUM is repeated from collecting_event.DATUM; we will eventually convert everything to a standard format
-*  LOCALITY_REMARKS is any remarks regarding the locality. This field is a denormalizer; use with caution.
-*  GEOREFERENCE_SOURCE is the source of the spatial information. This field is a denormalizer; use with caution.
-*  GEOREFERENCE_PROTOCOL is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTGEOREFERENCE_PROTOCOL)							    VARCHAR2(255)
-*  LOCALITY_NAME is a "human-readable primary key" allowing the unambiguous sharing of localities among specimens, and adding stability to the locality
-*  WKT_POLYGON is the [well-known text](https://en.wikipedia.org/wiki/Well-known_text) polygon of the locality
+* GEOG_AUTH_REC_ID is the foreign key to geography
+* SPEC_LOCALITY is a standardization of verbatim_locality, intended to decrease entropy and provide data which can be understood by services such as GeoLocate. For example, verbatim locality "5 m n hwy 15 brg" might be "interpreted" to specific locality "5 miles north of Highway 15 bridge."
+* DEC_LAT decimal latitude calculated from verbatim_coordinates
+* DEC_LONG decimal longitude calculated from verbatim_coordinates
+* MINIMUM_ELEVATION is maximum possible elevation of the collecting event
+* MAXIMUM_ELEVATION is minimum possible elevation of the collecting event
+* ORIG_ELEV_UNITS is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTORIG_ELEV_UNITS)
+* MIN_DEPTH is minimum possible depth of the collecting event
+* MAX_DEPTH is maximum possible depth of the collecting event
+* DEPTH_UNITS is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTDEPTH_UNITS)
+* MAX_ERROR_DISTANCE is the radius of the total spatial uncertainty of the event
+* MAX_ERROR_UNITS is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTLAT_LONG_ERROR_UNITS)
+* DATUM is repeated from collecting_event.DATUM; we will eventually convert everything to a standard format
+* LOCALITY_REMARKS is any remarks regarding the locality. This field is a denormalizer; use with caution.
+* GEOREFERENCE_SOURCE is the source of the spatial information. This field is a denormalizer; use with caution.
+* GEOREFERENCE_PROTOCOL is documented in a [code table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTGEOREFERENCE_PROTOCOL)
+* LOCALITY_NAME is a "human-readable primary key" allowing the unambiguous sharing of localities among specimens, and adding stability to the locality
+* WKT_POLYGON is the [well-known text](https://en.wikipedia.org/wiki/Well-known_text) polygon of the locality
 
 
 **Geography**
