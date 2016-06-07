@@ -1,6 +1,8 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
-Arctos Operators have permissions that allow them to access specific collections and data. To assign your Operator roles and permissions take the following steps:
+Arctos Operators have permissions that allow them to access specific collections and data - see [list of user roles and their descriptions](http://arctos.database.museum/Admin/user_roles.cfm).
+
+To assign your Operator roles and permissions take the following steps:
 
 ### Caution
 
@@ -9,8 +11,6 @@ Before you can assign Permissions/Roles to a user, they MUST be an Operator.  Fo
 There are two types of “roles” in Arctos: Collection roles and access roles. Collection roles provide access to specific collections, and access roles provide access to specific tables.  Actual access is at the intersection of roles. A user with UAM:MAMM collection role and DATA_ENTRY access role can only enter data for the UAM:Mamm collection.
 
 Some objects (taxonomy, media, agents, places) are shared amongst collections. **People who have access to these data must fully understand that Arctos is a shared system, and must always consider the implications of working in a shared system.**  So be careful when assigning roles to shares access tables.
-
-For a description of the roles available see the "User Roles" section of the [Users](https://arctosdb.org/how-to/users/) page of the Arctos documentation site.
 
 ### Assigning permission to Collections and Roles
 
