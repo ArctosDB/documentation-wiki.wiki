@@ -106,7 +106,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 **Labels**
 
 **Locality**
-
+* [How to understand the Arctos Locality Model](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-understand-the-Arctos-Locality-Model)    
 * Geology    
 * How to Use Google Fusion Tables    
 * Higher Geography
