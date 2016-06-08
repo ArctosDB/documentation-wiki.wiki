@@ -35,7 +35,7 @@ Collecting Event adds verbatim data plus dates. Collecting events are shared; on
 
 **Locality**
 
-Locality adds formality and vertical spatial data to collecting events. Localities are shared; one locality may be parent to any number of collecting_events.
+Locality adds formality and vertical spatial data to collecting events. Localities are shared; one locality may be parent to any number of collecting_events. 
 
 * LOCALITY_ID is the primary key
 * GEOG_AUTH_REC_ID is the foreign key to geography
@@ -71,6 +71,10 @@ Geography adds formalized descriptive data to locality. Geography is shared; one
 **Not Included**
 
 In addition to the primary tables listed above, [geology_attributes](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTGEOLOGY_ATTRIBUTE) adds any number of hierarchical geology determinations to localities, table GEOG_SEARCH_TERM adds discovery data (such as old or local placenames, or placenamess in local charactersets) to geography, and several service-populate fields in Locality add automated georeference and reverse-georeference data which aids in discoverability and provides editing suggestions.
+
+**The Locality Stack**
+
+"A specimen's locality" or can be viewed as everything from one record in collecting_event, locality (potentially including geology), and geog_auth_rec, while specimen_event is the glue which attaches "the locality" to specimens. Note that all Arctos keys are bit-wise, and very minor differences in the data (error distance or units, punctuation in remarks, etc.) can force into existence new and (slightly) different data objects. (Arctos provides "fuzzy" merger tools.) In addition to inconsequential differences, localities (which are simultaneously descriptive and/or spatial) often differ from similar localities by specific locality, coordinate point, coordinate error distance, elevation, depth, or the choice of higher geography. That is, there is not necessarily one correct interpretation of "Fairbanks, Alaska." Collecting events often differ by the format of verbatim date or locality. Finally, the choice of higher geography is often somewhat arbitrary. All of these factors must be considered when attempting to ensure that a specimen shares a locality stack with other specimens. Collection_event_id and collecting_event_name serve as proxies to the locality stack and may be used in the bulkloader or data entry screens to select existing "places."
 
 **Hierarchy**
 
