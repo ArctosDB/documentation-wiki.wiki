@@ -1,6 +1,8 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
-The core Arctos locality model consists of 4 primary tables. This document describes their primary function and interaction.
+The core Arctos locality model consists of 4 primary tables. This guide and the following illustration describe their primary function and interaction.
+
+![Arctos Locality Stack Diagram](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/Arctos_locality_stack.png)
 
 **Specimen_Event**
 
