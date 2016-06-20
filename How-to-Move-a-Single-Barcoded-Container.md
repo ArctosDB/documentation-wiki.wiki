@@ -1,10 +1,11 @@
 ![](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/arctoscolorbanner.png)
 
 Every barcoded container has a hierarchical position in Arctos, and each level in the hierarchy has a parent-child relationship. Take a tissue vial as an example. A tissue vial is inserted into a position in a box, which goes into a slot in a rack, which has a position in a freezer, which is located in a room. The parent-child relationship looks like this:
-Room (parent) <---> Freezer (child)
-Freezer (parent) <---> Rack (child)
-Rack (parent) <---> Slot (child)
-Slot (parent) <---> Box (child)
+
+* Room (parent) <---> Freezer (child)
+* Freezer (parent) <---> Rack (child)
+* Rack (parent) <---> Slot (child)
+* Slot (parent) <---> Box (child)
 
 When you first create a barcoded container, it goes into a container labeled the Arctos 'Universe', e.g.,
 
