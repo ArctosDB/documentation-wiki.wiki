@@ -8,8 +8,7 @@ Slot (parent) <---> Box (child)
 
 When you first create a barcoded container, it goes into a container labeled the Arctos 'Universe', e.g.,
 
-
-
+![Freezer Box in Arctos Universe](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/freezerbox_in_universe.PNG)
 
 To move a barcoded container from the 'Universe' to another location such as a barcoded slot in a rack, go to:
 Manage Data ---> Object Tracking ---> Move Container
