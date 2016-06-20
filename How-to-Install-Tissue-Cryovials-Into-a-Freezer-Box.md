@@ -21,3 +21,5 @@ Every cryovial must have its own unique barcode before assigning them to a posit
 * Click the tab key to save and move to the next position. The user may need to highlight the target slot by clicking the "Tab" or positioning the cursor in it.
 
 * Once scanned, the position will show both the scanned barcode and the associated label for the cryovial, which may or may not be the same as the barcode (e.g., the label may also be the collector's initials and number as written on the vial).
+
+![Barcoded Box  Positions](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/barcoded_box_positions.PNG)
