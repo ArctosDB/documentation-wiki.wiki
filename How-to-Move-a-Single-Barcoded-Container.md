@@ -14,7 +14,9 @@ When you first create a barcoded container, it goes into a container labeled the
 To move a barcoded container from the 'Universe' to another location such as a barcoded slot in a rack, go to:
 Manage Data ---> Object Tracking ---> Move Container
 
-The simplest thing is to move one container at a time. Simply scan the barcode for the parent in the 'Parent Barcode' field, and the barcode for the child in the 'Child Barcode' field. Click on 'Move Container' and that's it.
+The simplest thing is to move one container at a time. Simply scan the barcode for the parent in the 'Parent Barcode' field, and the barcode for the child in the 'Child Barcode' field. Click on 'Move Container' and that's it. Now when you search for that container in Arctos (Manage Data ---> Object Tracking ---> Find Container), it will appear in its position in the hierarchy, e.g.:
+
+![Barcoded Container Hierarchy](https://github.com/ArctosDB/documentation-wiki/blob/master/tutorial_images/barcoded_container_hierarchy.PNG)
 
 
 
