@@ -6,7 +6,7 @@ There are several steps that need to happen before you can actually do anything 
 
 ### Registering your Institution/Collection(s) at GRBIO
 
-GRBio is an online registry of biological collections in natural history museums, herbaria, and other biorepositories. In addition to providing descriptions about collections, this registry is a central source for standardized collection metadata including contacts, addresses, and Darwin Core identifiers for institutions (institutionCode) and collections (collectionCode). To register your collections, go to [http://grbio.org](http://grbio.org) and follow these steps:
+GRBio [http://grbio.org](http://grbio.org) is an online registry of biological collections in natural history museums, herbaria, and other biorepositories. In addition to providing descriptions about collections, this registry is a central source for standardized collection metadata including contacts, addresses, and Darwin Core identifiers for institutions (institutionCode) and collections (collectionCode). To register your collections, follow these steps:
 
 **Register your Institution:**
 * Go to http://grbio.org/node/add/register-biorepository
