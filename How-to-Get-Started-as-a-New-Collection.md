@@ -2,7 +2,16 @@
 
 If you are joining Arctos, welcome! 
 
-There are several steps that need to happen before you can actually do anything in Arctos. These involve registering your institution and collection(s) in the Global Registry of Biological Repositories (GRBIO, http://grbio.org), and creating the new institution/collection(s) in Arctos.
+There are several steps that need to happen before you can actually do anything in Arctos. These involve registering your institution and collection(s) in the Global Registry of Biological Repositories (GRBIO), and creating the new institution/collection(s) in Arctos.
 
-### Registering your Institution/Collection9s) at GRBIO
+### Registering your Institution/Collection(s) at GRBIO
 
+GRBio is an online registry of biological collections in natural history museums, herbaria, and other biorepositories. In addition to providing descriptions about collections, this registry is a central source for standardized collection metadata including contacts, addresses, and Darwin Core identifiers for institutions (institutionCode) and collections (collectionCode). To register your collections, go to [http://grbio.org](http://grbio.org) and follow these steps:
+
+** Register your Institutions:**
+
+
+** Register Staff Members:** 
+* Go to http://grbio.org/node/add/register-staff-member
+* Enter the person's information in the fields provided (just a few fields are required, but enter as much information as possible)
+* Hit the "Save" button
