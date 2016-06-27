@@ -8,10 +8,10 @@ There are several steps that need to happen before you can actually do anything 
 
 GRBio ([http://grbio.org](http://grbio.org)) is an online registry of biological collections in natural history museums, herbaria, and other biorepositories. In addition to providing descriptions about collections, this registry is a central source for standardized collection metadata including contacts, addresses, and Darwin Core identifiers for institutions (institutionCode) and collections (collectionCode). To register your collections, follow these steps:
 
-**Register your Institution:**
+**Register Your Institution:**
 * Go to http://grbio.org/node/add/register-biorepository
 * Enter the institutional information in the fields provided (just a few fields are required, but enter as much information as possible including the institutional URL(s) and a description about the institution).
-* You are required to enter InstitutionCode here, which must be globally unique and should be a short alphabetic code (preferably four characters or less, numbers and special characters are not allowed); InstitutionCode will be used for Arctos, VertNet, iDigBio, GBIF, and other Darwin Core-based biodiversity portals.
+* You are required to enter an InstitutionCode here, which must be globally unique and should be a short alphabetic code (preferably four characters or less, numbers and special characters are not allowed); InstitutionCode will be used for Arctos, VertNet, iDigBio, GBIF, and other Darwin Core-based biodiversity portals.
 * You must enter a primary contact for the institution; if the contact doesn't yet exist in the GRBIO registery, you will need to register him/her (see next section).
 * Hit the "Save" button.
 
@@ -19,3 +19,8 @@ GRBio ([http://grbio.org](http://grbio.org)) is an online registry of biological
 * Go to http://grbio.org/node/add/register-staff-member
 * Enter the person's information in the fields provided (just a few fields are required, but enter as much information as possible)
 * Hit the "Save" button
+
+**Register Your Institutional Collection(s):**
+* Go to http://grbio.org/node/add/register-institution-collection
+* Enter as much information as possible about the collection that you are registering, including URLs and a description about the specific collection.
+* You are required to enter a CollectionCode here, which must be unique within the institution. Collection codes should follow those for other similar types of collections in Arctos (e.g., 'Bird' for bird collections). View a list of [existing collection codes in Arctos](http://arctos.database.museum/info/ctDocumentation.cfm?table=ctcollection_cde).
