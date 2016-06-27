@@ -24,3 +24,9 @@ GRBio ([http://grbio.org](http://grbio.org)) is an online registry of biological
 * Go to http://grbio.org/node/add/register-institution-collection
 * Enter as much information as possible about the collection that you are registering, including URLs and a description about the specific collection.
 * You are required to enter a CollectionCode here, which must be unique within the institution. Collection codes should follow those for other similar types of collections in Arctos (e.g., 'Bird' for bird collections). View a list of [existing collection codes in Arctos](http://arctos.database.museum/info/ctDocumentation.cfm?table=ctcollection_cde).
+* Each unique collection within an institution must be registered separately; once you register the first collection, hit "Save" and then repeat with each collection.
+
+### Adding Your Institution and Collection to Arctos
+
+
+
