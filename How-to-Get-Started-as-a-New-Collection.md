@@ -30,6 +30,10 @@ GRBio ([http://grbio.org](http://grbio.org)) is an online registry of biological
 
 ### Adding Your Institution and Collection(s) to Arctos
 
+* Once you have registered with GRBIO, the next step is to create the institutional and collection records in Arctos. The Arctos programmer or database administrator will take care of this for you.
+
+* After your collections are added to Arctos, you will need to add metadata about each collection in Arctos. Follow these [instructions on How to Manage a Collection in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Manage-a-Collection-in-Arctos).
+
 
 
 
