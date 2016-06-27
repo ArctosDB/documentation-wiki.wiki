@@ -2,7 +2,7 @@
 
 If you are joining Arctos, welcome! 
 
-There are several steps that need to happen before you can actually do anything in Arctos. These involve registering your institution and collection(s) in the Global Registry of Biological Repositories (GRBIO), and creating the new institution/collection(s) in Arctos.
+There are several steps that need to happen before you can actually do anything in Arctos. These involve registering your institution and collection(s) in the Global Registry of Biological Repositories (GRBIO), and creating the new institution/collection(s) in Arctos. _All of this assumes that you have already completed the initial questionnaire, been in contact with Arctos about joining, and have a signed Memorandum of Understanding between your institution and Arctos._
 
 ### Registering your Institution/Collection(s) at GRBIO
 
