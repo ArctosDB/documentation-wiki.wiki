@@ -13,6 +13,7 @@ GRBio ([http://grbio.org](http://grbio.org)) is an online registry of biological
 * Enter the institutional information in the fields provided (just a few fields are required, but enter as much information as possible including the institutional URL(s) and a description about the institution).
 * You are required to enter InstitutionCode here, which must be globally unique and should be a short alphabetic code (preferably four characters or less, numbers and special characters are not allowed); InstitutionCode will be used for Arctos, VertNet, iDigBio, GBIF, and other Darwin Core-based biodiversity portals.
 * You must enter a primary contact for the institution; if the contact doesn't yet exist in the GRBIO registery, you will need to register him/her (see next section).
+* Hit the "Save" button.
 
 **Register Staff Members:** 
 * Go to http://grbio.org/node/add/register-staff-member
