@@ -34,9 +34,20 @@ Once you have registered with GRBIO and are ready to migrate  your data to Arcto
 
 Required fields are in **bold**:
 
+* **Institution Name**: The name of the institution along with it's acronym. Copy the format in the "Collection" dropdown list on the [Arctos Specimen Search](http://arctos.database.museum) page.
+Example: University of Alaska Museum (UAM)
+
 * **Institution Acronym**: This standardized acronym conforms with the entry in GRBIO.
 Example: UAM
 
-* **Collection Code**: Pick one for each collection from the [Arctos Collection Code Table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTCOLLECTION_CDE). Codes must be standardized - e.g., all bird collections should have the same collection code 'Bird' - and conform with the entry in GRBIO.
+* **Collection Code**: Pick one for each collection from the [Arctos Collection Code Table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTCOLLECTION_CDE). Codes must be standardized - e.g., all  collections of the same type should have the same collection code - and conform with the entry in GRBIO.
+Example: Mamm
+
+* **Collection Name**: This is a standardized short description of the collection type – Standardized across Arctos Institutions. For new collection types, copy the format of the “outgroup” values in the “pick collection” list on SpecimenSearch.
+Example: Mammal Specimens
+
+* **Description**: Enter a description for the collection that provides information on the size and scope of the collection, as well as any special holdings. Keep it under 4,000 characters.
+
+
 
 * After your collections are added to Arctos, you will need to add metadata about each collection in Arctos. Follow the instructions on [How to Manage a Collection in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Manage-a-Collection-in-Arctos).
