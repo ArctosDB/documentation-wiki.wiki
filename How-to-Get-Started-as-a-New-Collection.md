@@ -32,7 +32,7 @@ GRBio ([http://grbio.org](http://grbio.org)) is an online registry of biological
 
 Once you have registered with GRBIO and are ready to migrate  your data to Arctos, we will help with the process. The first step is to create the new collection in the database, which involves filling out a [web form](http://www.jotform.us/form/43147289690161) that we will use to add the following information about the collection into Arctos. The same information will be used to create metadata for publishing the collection’s data to [VertNet](http://vertnet.org), [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org), [Integrated Digitized Biocollections (iDigBio)](https://www.idigbio.org), and other external portals.
 
-The metadata you enter here should match your entries in GRBIO. Required fields are in **bold**:
+The metadata you enter here should match your entries in GRBIO. **Required fields are in bold**:
 
 * **Institution Name**: The name of the institution along with it's acronym. Copy the format in the "Collection" dropdown list on the [Arctos Specimen Search](http://arctos.database.museum) page.
 Example: University of Alaska Museum (UAM)
