@@ -32,7 +32,7 @@ GRBio ([http://grbio.org](http://grbio.org)) is an online registry of biological
 
 Once you have registered with GRBIO and are ready to migrate  your data to Arctos, we will help with the process. The first step is to create the new collection in the database, which involves filling out a [web form](http://www.jotform.us/form/43147289690161) that we will use to add the following information about the collection into Arctos. The same information will be used to create metadata for publishing the collection’s data to [VertNet](http://vertnet.org), [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org), [Integrated Digitized Biocollections (iDigBio)](https://www.idigbio.org), and other external portals.
 
-Required fields are in **bold**:
+Required fields in the ware in **bold**:
 
 * **Institution Name**: The name of the institution along with it's acronym. Copy the format in the "Collection" dropdown list on the [Arctos Specimen Search](http://arctos.database.museum) page.
 Example: University of Alaska Museum (UAM)
@@ -46,8 +46,19 @@ Example: Mamm
 * **Collection Name**: This is a standardized short description of the collection type – Standardized across Arctos Institutions. For new collection types, copy the format of the “outgroup” values in the “pick collection” list on SpecimenSearch.
 Example: Mammal Specimens
 
-* **Description**: Enter a description for the collection that provides information on the size and scope of the collection, as well as any special holdings. Keep it under 4,000 characters.
+* **Collection Description**: A description for the collection that provides information on the size and scope of the collection, as well as any special holdings. Keep it under 4,000 characters.
 
+* **Contact Name for Collection Data**: The primary person responsible for managing the data for this  collection. If there is more than one contact, you will need to add any additional people under the [Manage Collection](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Manage-a-Collection-in-Arctos) function once the collection is created in Arctos.
+
+* **Contact Email for Collection Data**: A valid email address for the primary contact for collection data.
+
+* **Contact Name for Collection Loans**: The primary person responsible for managing loans for this collection. If there is more than one contact, you will need to add any additional people under the [Manage Collection](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Manage-a-Collection-in-Arctos) function once the collection is created in Arctos.
+
+* Contact Email for Collection Data: A valid email address for the primary contact for collection loans.
+
+* Web Link: A http(s) link to the main collection web page.
+
+* Web Link Text:
 
 
 * After your collections are added to Arctos, you will need to add metadata about each collection in Arctos. Follow the instructions on [How to Manage a Collection in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Manage-a-Collection-in-Arctos).
