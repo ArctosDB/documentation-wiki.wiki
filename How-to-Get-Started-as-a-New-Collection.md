@@ -30,6 +30,11 @@ GRBio ([http://grbio.org](http://grbio.org)) is an online registry of biological
 
 ### Adding Your Institution and Collection(s) to Arctos
 
-* Once you have registered with GRBIO, the next step is to create the institutional and collection records in Arctos. The Arctos programmer or database administrator will take care of this for you.
+Once you have registered with GRBIO and are ready to migrate  your data to Arctos, we will help with the process. The first step is to create the new collection in the database, which involves filling out a [web form](http://www.jotform.us/form/43147289690161) that we will use to add the following information about the collection into Arctos. The same information will be used to create metadata for publishing the collection’s data to [VertNet](http://vertnet.org), [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org), [Integrated Digitized Biocollections (iDigBio)](https://www.idigbio.org), and other external portals.
+
+Required fields are in **bold**:
+
+* **Institution Acronym**: This standardized acronym conforms with the entry in GRBIO.
+Example: UAM
 
 * After your collections are added to Arctos, you will need to add metadata about each collection in Arctos. Follow the instructions on [How to Manage a Collection in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Manage-a-Collection-in-Arctos).
