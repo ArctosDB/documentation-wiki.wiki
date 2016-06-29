@@ -37,4 +37,6 @@ Required fields are in **bold**:
 * **Institution Acronym**: This standardized acronym conforms with the entry in GRBIO.
 Example: UAM
 
+* **Collection Code**: Pick one for each collection from the [Arctos Collection Code Table](http://arctos.database.museum/info/ctDocumentation.cfm?table=CTCOLLECTION_CDE). Codes must be standardized - e.g., all bird collections should have the same collection code 'Bird' - and conform with the entry in GRBIO.
+
 * After your collections are added to Arctos, you will need to add metadata about each collection in Arctos. Follow the instructions on [How to Manage a Collection in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Manage-a-Collection-in-Arctos).
