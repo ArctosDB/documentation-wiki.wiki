@@ -64,7 +64,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 
 **Collections**
 
-* How to Get Started as a New Collection
+* [How to Get Started as a New Collection](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Get-Started-as-a-New-Collection-in-Arctos)
 * [How to Manage a Collection in Arctos](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Manage-a-Collection-in-Arctos)
 
 **Data Entry**
