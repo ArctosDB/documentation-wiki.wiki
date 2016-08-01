@@ -8,7 +8,7 @@ Arctos Documentation and "How-to Guides" can be created or edited by anyone who 
 
 Curators/Collection Managers who want the ability to create or edit Documentation and "How-to Guides" should contact dustymc@gmail.com and ccicero@berkeley.edu in order to be added to the "Users" team. We encourage Curators/Collection Managers to engage students in writing "How-to Guides." However, students will not be able to post them to the wiki site; instead, they will need to submit the content to a member of the ArctosDB "Users" team (e.g., their supervisor) who can then post the content.
 
-**Create New Text**
+### Create New Text
 
 * Login to GitHub.
 * Go to the [documentation-wiki repository](https://github.com/ArctosDB/documentation-wiki/wiki).
@@ -19,7 +19,7 @@ Curators/Collection Managers who want the ability to create or edit Documentatio
 * Save the page!
 * Add a link to the new page from the "[Arctos Documentation and How-To Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Index-to-Arctos-Documentation-and-How-To-Guides)" page (alphabetically). The linked page will automatically show up in the sidebar. The title on the index page should be the same as the title of the new page.
 
-**Edit Existing Content**
+### Edit Existing Content
 
 * Login to GitHub.
 * Go to the [documentation-wiki repository](https://github.com/ArctosDB/documentation-wiki/wiki).
@@ -28,7 +28,11 @@ Curators/Collection Managers who want the ability to create or edit Documentatio
 * Make your changes on the page. DO NOT EDIT a title because that will change the URL and thus affect linked pages.
 * Save the page!
 
-**Add Images**
+### Add a Table
+
+* In the page where you want to insert a table, follow the guide for [Organizing Data into Tables in Github](https://help.github.com/articles/organizing-information-with-tables)
+
+### Add Images
 
 * Give the image a URL: Go to the documentation-wiki tutorial_images folder (https://github.com/ArctosDB/documentation-wiki/tree/master/tutorial_images), and click the "upload files" button.
 * Drag and drop the image or browse your computer for the image(s) and click the "commit changes" button.
@@ -37,10 +41,12 @@ Curators/Collection Managers who want the ability to create or edit Documentatio
 * Hit the preview button.
 * Save the page! Note: if you start an entry, and need to add an image, make sure you save your text entry before you leave to go copy the URL.
 
-**Add Videos**
+### Add Videos
 
 * Create a YouTube Video using the Arctos login: arctos.database@gmail.com. 
 * Email the database administrator for the password.
 * Add the link to the page.
+
+
 
 If you really want to learn more, visit [http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/](http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/)
