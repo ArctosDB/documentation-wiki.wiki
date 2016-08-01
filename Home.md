@@ -189,7 +189,7 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * [How to Find and Edit Loans](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Find-and-Edit-Loans)    
 * [How to Create a Permit] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-a-Permit)
 
-**Troubleshooting/ Errors - Understanding Arctos**
+**[Troubleshooting Errors - Understanding Arctos - Community Guide to Solutions](https://github.com/ArctosDB/documentation-wiki/wiki/Troubleshooting-Arctos---Guide-to-Errors)**
 
 **Users** 
 
