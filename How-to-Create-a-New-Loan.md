@@ -9,6 +9,7 @@ The following fields will be visible on the Initiate a Loan page:
 * **Collection**- Here you will indicate the collection from which specimens will be loaned. Select this from the drop-down menu.
 
 * **Loan Number** - Here you will assign a unique identifier to the loan. On the right side of the screen there should be a box titled “Next Available Loan Number” that provides a list of loan identifiers by collection. To populate the Loan Number field, click on the identifier that corresponds to the relevant collection. The result should be an identifier in the following format: year..collection (e.g., 2016..Mamm). To complete the Loan Number you will need to enter an appropriate value between the two periods (year.#.collection).  For example, the first loan of 2016 from the mammal collection would be denoted 2016.1.Mamm. 
+NOTE: Adding a zero in front of the loan number, as in 2016.01.Mamm, is recommended if your institution issues 10 or more loans per year, so that the Find Loan tab displays results in the correct numerical order.
 
 * **Authorized By** - Indicate the Agent name for the curator or other individual who is responsible for authorizing the loan.
 
