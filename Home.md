@@ -24,6 +24,9 @@ Here you will find documentation on how to make Arctos work better for you. We e
 * [How to Create Agents](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-Agents)
 * How to Create an Agent Address
 * [How to Batch Update Agents] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Batch-Update-Agents)
+* [How to deal with Agent Bulkloader results] (https://github.com/ArctosDB/documentation-wiki/wiki/How-to-deal-with-Agent-Bulkloader-results)
+
+
 
 **Attributes**
 
