@@ -45,13 +45,15 @@
 
 * _Wish List_: Major development, or development requiring major funding.
 
-* _Wont Fix_: The Issue has closed without action. Leave verbose comments when using this.
+* _Wont Fix_: We have chosen to close the Issue without action. Leave verbose comments when using this.
+
+* _Abandoned_: Use this to close Issues that have been awaiting feedback for ~months.
 
 **Guidance on Assigning [Labels](https://github.com/ArctosDB/arctos/labels)**
 
 * Priority Labels
 
- * _Priority-Critical_: Issue is causing major problems; corrupting data, crashing servers, etc.
+ * _Priority-Critical_: Issue is causing major problems for multiple users; corrupting data, crashing servers, etc.
 
  * _Priority-High_: Issue is actively preventing progress.
 
@@ -79,5 +81,6 @@
     * [Low](https://github.com/ArctosDB/arctos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Next+Task%22+label%3APriority-Low)
 * ["Needs Discussion" Issues](https://github.com/ArctosDB/arctos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Needs+Discussion%22) are those which sufficient information to proceed is not available. Please add a comment to the label as a means of discussion.
 * [WishList Issues](https://github.com/ArctosDB/arctos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Wish+List%22) are those which, at the time of last evaluation, we don't have resources to develop.
+* [Abandoned Issues](https://github.com/ArctosDB/arctos/issues?q=is%3Aissue+milestone%3A%22Abandoned%22) are those which we did not receive enough information to proceed. Please re-open and comment!
 * [uncategorized Issues](https://github.com/ArctosDB/arctos/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone) require a Milestone.
  
