@@ -4,7 +4,7 @@ _Stable link to this page: http://dx.doi.org/10.7299/X75B02M5_
 
 **Why Use GitHub for Arctos?**
 
-* GitHub is the place to go for [Arctos Documentation and How-to Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Index-to-Arctos-Documentation-and-How-To-Guides) that will help you function as an Arctos user or operator. 
+* GitHub hosts Arctos Documentation and How-to Guides, which are published as the [Arctos Handbook](http://handbook.arctosdb.org/). These will help you function as an Arctos user or operator. 
 
 * If you have an Arctos Issue, post it on the [Issues](https://github.com/ArctosDB/arctos/issues) site. There you can also view and comment on open issues.
 
@@ -22,7 +22,7 @@ _Stable link to this page: http://dx.doi.org/10.7299/X75B02M5_
 
 * Anyone can view, post, or comment on an Issue (https://github.com/ArctosDB/arctos/issues). You do not need special permissions to do this. Without special permissions, however, you cannot label an issue, close an issue, assign an issue to another person, or assign a milestone to an issue.
 
-* Curators/Collection Managers may request permission to become a member of the "Users" team in order to create and/or edit [Documentation and How-to Guides](https://github.com/ArctosDB/documentation-wiki/wiki/Index-to-Arctos-Documentation-and-How-To-Guides). To become a member of this team, send an email with your GitHub username to dustymc@gmail.com and ccicero@berkeley.edu. See [instructions](https://github.com/ArctosDB/documentation-wiki/wiki/How-to-Create-or-Edit-Content-on-the-Arctos-Wiki) on how to create and/or edit content in the documentation-wiki repository.
+* Curators/Collection Managers may request permission to become a member of the "Users" team in order to create and/or edit [Documentation and How-to Guides](http://handbook.arctosdb.org/how_to/How-to-Contribute-Content-to-Arctos-Handbook.html). To become a member of this team, send an email with your GitHub username to dustymc@gmail.com and ccicero@berkeley.edu. 
 
 * Only people with administrative permissions can add new members. To do that, go to https://github.com/ArctosDB and click on "Invite someone" at the bottom of the People pane on the right of the window. Search by the person's GitHub username and enter it where prompted. Select the person to add. He/she will need to accept the membership invitation in order to become a member. When you invite someone, the default role is 'member' versus 'owner' which has more administrative privileges. 
 
