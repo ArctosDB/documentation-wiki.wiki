@@ -1,3 +1,9 @@
+---
+title: How to Print Labels
+layout: default_toc
+author: Emily Braker
+date: 2019-05-02
+---
 # How to Print Labels
 
 **Print specimen/object labels by querying the desired records and using the Manage Menu to "Print Any Report." From there, select the relevant report template to generate a PDF.**
